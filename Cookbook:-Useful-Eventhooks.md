@@ -1,4 +1,4 @@
-This node's purpose is to collect useful [event hooks](https://github.com/foosel/OctoPrint/wiki/Available-Events) in the form of shell or gcode commands to execute that you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) in the `events > systemCommandTrigger` or `events > gcodeCommandTrigger` sections to fulfill certain tasks. Feel free to contribute!
+This node's purpose is to collect useful [event hooks](https://github.com/foosel/OctoPrint/wiki/Available-Events) in the form of shell or gcode commands to execute that you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) in the `events > systemCommandTrigger` or `events > gcodeCommandTrigger` sections (**devel**: `events > subscriptions`) to fulfill certain tasks. Feel free to contribute!
 
 ## Automatically upload timelapses to YouTube
 
@@ -14,17 +14,22 @@ You'll need to install `youtube-upload` first. Assuming you are on a Pi, this ca
 
 After that, you'll need to add the following event subscription to `events > systemCommandTrigger` in your `config.yaml`
 
-    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" --title="Timelapse: %(filename)s" --description="Timelapse of %(filename)s, printed and recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "%(data)s"'
+    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" 
+        --title="Timelapse: %(filename)s" --description="Timelapse of %(filename)s, printed and 
+        recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "%(data)s"'
       event: MovieDone
 
 Substitute `<yourUser>` and `<yourPassword>` with your YouTube username and password respectively. If you are using Google's two factor authentication, you'll need to create an [application password](https://accounts.google.com/b/0/IssuedAuthSubTokens#accesscodes) to use here. If you want to make your movie unlisted, add `--unlisted` after the `keywords`, if you want to make it private, add `--private`.
 
 ----
 
-Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
+Version for `devel` branch ([different placeholders & structure](https://github.com/foosel/OctoPrint/wiki/Available-Events#devel-branch)) to add to `events > subscriptions`:
 
-    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "{movie}"'
+    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" 
+        --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and 
+        recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "{movie}"'
       event: MovieDone
+      type: system
 
 ----
 
@@ -48,16 +53,19 @@ Modify `/etc/ssmtp/ssmtp.conf` according to the settings needed to send mail via
 Add the following line to your [system command triggers](https://github.com/foosel/OctoPrint/wiki/Configuration#events) in `config.yaml`, substituting `<your mail address>` with your email address where you'd like to get the mail sent to.
 
     - event: PrintDone
-      command: curl -o /tmp/printDone.jpg "http://localhost:8080/?action=snapshot" && mpack -s "Print of %(filename)s finished" /tmp/printDone.jpg <your mail address>
+      command: curl -o /tmp/printDone.jpg "http://localhost:8080/?action=snapshot" 
+        && mpack -s "Print of %(filename)s finished" /tmp/printDone.jpg <your mail address>
 
 This will send you an email with a subject of "Print of `<printed gcode file>` finished" and a webcam snapshot of the webcam attached each time a print finishes.
 
 ----
 
-Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
+Version for `devel` branch ([different placeholders & structure](https://github.com/foosel/OctoPrint/wiki/Available-Events#devel-branch)) to add to `events > subscriptions`:
 
     - event: PrintDone
-      command: curl -o /tmp/printDone.jpg "http://localhost:8080/?action=snapshot" && mpack -s "Print of {file} finished" /tmp/printDone.jpg <your mail address>
+      command: curl -o /tmp/printDone.jpg "http://localhost:8080/?action=snapshot" 
+        && mpack -s "Print of {file} finished" /tmp/printDone.jpg <your mail address>
+      type: system
 
 ----
 
@@ -69,17 +77,28 @@ You'll need to register for an account and install the app. Then register a new 
 
 The event hook will just do a simple CURL request:
 
-    - command:  curl -s -F "token=API_TOKEN" -F "user=USER_TOKEN" -F "message=Completed %(filename)s" -F "title=OctoPrint" https://api.pushover.net/1/messages.json
-      event: PrintDone
-
+    - event: PrintDone
+      command:  curl -s 
+        -F "token=API_TOKEN" 
+        -F "user=USER_TOKEN" 
+        -F "message=Completed %(filename)s" 
+        -F "title=OctoPrint" 
+        https://api.pushover.net/1/messages.json
+      
 The printer will send a notification to all phones logged in to your account. If you've got a Pebble smartwatch, you can enable the app to relay the notification there too.
 
 ----
 
 Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
 
-    - command:  curl -s -F "token=API_TOKEN" -F "user=USER_TOKEN" -F "message=Completed {file}" -F "title=OctoPrint" https://api.pushover.net/1/messages.json
-      event: PrintDone
+    - event: PrintDone
+      command: curl -s 
+        -F "token=API_TOKEN" 
+        -F "user=USER_TOKEN" 
+        -F "message=Completed {file}" 
+        -F "title=OctoPrint" 
+        https://api.pushover.net/1/messages.json
+      type: system
 
 ----
 
@@ -89,12 +108,8 @@ Pushover is nice, but not free.
 
 Set up a iCloud email address and use the following code to get instant email alerts to your iDevice, make sure your account is set to push.
 
-    events:
-      systemCommandTrigger:
-        enabled: true
-        subscriptions:
-        - command: mail -s "3DPrint of %(filename)s DONE!" YOUR_EMAIL@me.com < /dev/null
-          event: PrintDone
+    - command: mail -s "3DPrint of %(filename)s DONE!" YOUR_EMAIL@me.com < /dev/null
+      event: PrintDone
 
 If you prefer a slightly quicker alert then change 'PrintDone' to 'Alert' and put a M300 command at the start of your end code.
 
@@ -104,13 +119,10 @@ Make sure you install sstmp and edit the config with your email account informat
 
 ----
 
-Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
+Version for `devel` branch ([different placeholders & structure](https://github.com/foosel/OctoPrint/wiki/Available-Events#devel-branch)) to add to `events > subscriptions`:
 
-    events:
-      systemCommandTrigger:
-        enabled: true
-        subscriptions:
-        - command: mail -s "3DPrint of {file} DONE!" YOUR_EMAIL@me.com < /dev/null
-          event: PrintDone
+    - command: mail -s "3DPrint of {file} DONE!" YOUR_EMAIL@me.com < /dev/null
+      event: PrintDone
+      type: system
 
 ----

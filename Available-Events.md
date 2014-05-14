@@ -1,16 +1,18 @@
 ----
 
-**Note**: The payload available on OctoPrint's events has been modified significantly in the `devel` branch. I'm still still looking into an automatic conversion from the old to the new format, until then, sorry for the breaking changes, but the existing approach was not flexible enough for future development. 
+**Note**: Both the configuration structure for event subscriptions and the payload available on OctoPrint's events has been modified significantly in the `devel` branch. The old configuration format will be automatically migrated to the new one with recent `devel` builds, but you should nevertheless take a look after first startup to make sure everything looks good. 
 
 You can find a documentation of the new payload and placeholder format [below](https://github.com/foosel/OctoPrint/wiki/Available-Events#devel-branch).
 
 ----
 
+## Master branch
+
 There are two types of event handlers at the moment:
   * `systemCommandTrigger`: invokes an external (shell) command without waiting for the result
   * `gcodeCommandTrigger`: sends some GCODE to the printer. Separate multiple commands with a comma
 
-## Configuration example
+### Configuration example
 
     events:
         systemCommandTrigger:
@@ -30,7 +32,7 @@ There are two types of event handlers at the moment:
 
 See furthermore [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks)
 
-## Placeholders
+### Placeholders
 
   * `%(data)s`: the data associated with the event (not all events have data, when they do, it's often a filename)
   * `%(filename)s`: filename of the current print (not always the same as data filename), "NO FILE" if not available
@@ -38,7 +40,7 @@ See furthermore [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrin
   * `%(currentZ)s`: the current Z position of the head if known, -1 if not available
   * `%(now)s`: the date and time of the event in ISO 8601
 
-## Events
+### Events
 
   * `Startup`: the server has started
   * `Connected`: the server has connected to the printer (data is port and baudrate)
@@ -71,7 +73,44 @@ See furthermore [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrin
 
 ## Devel Branch
 
-In the current `devel` branch, the payload data has been harmonized, it is now a key-value-map for all events. Additionally, the format of the placeholders in both system command and gcode command triggers has been changed to accommodate for this new format. The following section describes how you must format your event hooks to function properly on the `devel` branch and what data is available for which events.
+In the current `devel` branch, the payload data has been harmonized, it is now a key-value-map for all events. Additionally, the format of the placeholders in both system command and gcode command triggers has been changed to accommodate for this new format. Last but not least, the way of specifying event hooks has changed, OctoPrint no longer separates hooks into two sections (`gcodeCommandTrigger` and `systemCommandTrigger`) but instead event hooks are now typed to indicate what to do with the `command` contained. 
+
+The following section describes how you must format your event hooks to function properly on the `devel` branch and what data is available for which events.
+
+### Configuration
+
+Event hooks are now contained in a `subscriptions` list located directly under the `events` node. The `command` node has been changed to accept either a single string or a list of strings so that multiple commands can be executed in one go. Each hook now carries an additional node `type` that must be either `gcode` (for commands to be sent to the printer based on the event) or `system` (for commands to be executed on the system OctoPrint is running on).
+
+All event hooks can be disabled completely by settings `event > enabled` to `false`. You can also disable individual hooks by setting the (optional) node `enabled` to `false`, see the example below.
+
+  * `event`: The name of the event to which to subscribe
+  * `type`: The type of hook, either `gcode` for sending GCODE to the printer or `system` for executing system commands
+  * `command`: Command(s) to execute, may be either a single string or a list of strings
+  * `enabled`: Whether this hook is active or not, set this to `false` to individually disable single hooks, defaults to `true` if not available
+
+#### Example
+
+    events:
+      enabled: True
+      subscriptions:
+      - event: Disconnected
+        command: python ~/growl.py -t mygrowlserver -d "Lost connection to printer" -a OctoPrint -i http://raspi/Octoprint_logo.png
+        type: system
+        enabled: false
+      - event: PrintStarted
+        command: python ~/growl.py -t mygrowlserver -d "Starting {file}" -a OctoPrint -i http://raspi/Octoprint_logo.png
+        type: system
+      - event: PrintDone
+        command: python ~/growl.py -t mygrowlserver -d "Completed {file}" -a OctoPrint -i http://raspi/Octoprint_logo.png
+        type: system
+      - event: Connected
+        command: 
+        - M115
+        - M117 printer connected!
+        - G28
+        type: gcode
+
+See furthermore [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks)
 
 ### Placeholders
 

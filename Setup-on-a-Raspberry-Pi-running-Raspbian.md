@@ -119,6 +119,7 @@ When your using a PS3 Eye you need to force the YUV mode, by using the following
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 
 If you want to use the official RaspberryPi Camera Module you need to run
+
     ./mjpg_streamer -i "./input_raspicam.so -y" -o "./output_http.so" 
 
 If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps. (If you get an error message about missing files or directories calling the output plugin with -o "./output_http.so -w ./www" should help.)

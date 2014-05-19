@@ -38,7 +38,7 @@ If you don't have access to the UI you can find out both via the command line as
 
 In most cases it will also be necessary to take a look at a log of what happened on your end (if you are unsure if that might be relevant, please include a log nevertheless). The following section explains where you can find the two most important logs to please **always include** and an optional third one you may include right from the beginning to make things easier.
 
-**BE AWARE THAT BUG REPORTS NOT PROVIDING THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown to large to still be manageable.
+**BE AWARE THAT BUG REPORTS NOT PROVIDING THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
 
 ## Where can I find those log files you keep talking about?
 

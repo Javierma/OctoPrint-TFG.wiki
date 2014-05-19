@@ -1,3 +1,9 @@
+***
+
+### If you want to get OctoPrint up and running as fast as possible, it is highly recommended to take a look at [OctoPi](https://github.com/guysoft/OctoPi), which is an SD card image based on Raspbian already prepared with OctoPrint, Webcamsupport, HAProxy and SSL. Just download it, flash it to an SD card and you are good to go.
+
+***
+
 **Important:** This guide expects you to have a basic grasp of the Linux command line. In order to follow it you'll need to know
 
   * how to issue commands on the shell,

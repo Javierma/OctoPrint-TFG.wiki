@@ -18,6 +18,8 @@ Now with that being out of the way, you'll need to create a port forwarding on y
 
 You'll also want to make sure you'll be able to reach your router/home network without having to know your current IP address. For this you'll want to use a Dynamic DNS service like http://www.noip.com/ or http://www.dnsdynamic.org. Those are services that will give you a named address like "yourName.no-ip.org". You'll need to get your router to update the address every time your IP changes (look for a "Dynamic DNS" setting in the router settings). If your router can't do it, you can also install ``ddclient`` on your RPi (see [here](http://www.ronnutter.com/raspberry-pi-ddns-client/)).
 
+Another way of doing this is to use a service such as [ngrok](https://ngrok.com) or [Pagekite](https://pagekite.net). See each service's docs for specific instructions on tunneling ports.
+
 ----
 
 ### Does OctoPrint support Makerbot printers?

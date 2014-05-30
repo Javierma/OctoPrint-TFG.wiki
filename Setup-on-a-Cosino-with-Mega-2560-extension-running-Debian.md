@@ -11,11 +11,11 @@ Ideally you'll also know:
 * how to get access to the serial console by using `minicom` (or similar programs) and
 * how to use Git.
 
-This is **not** a "Linux for Beginners guide", those can be found for example [here](http://www.cosino.it/index.php/cosino-documentation) and [here](http://linuxcommand.org/learning_the_shell.php). For some Git basics please take a look [here](http://rogerdudler.github.io/git-guide/).
+This is **not** a "Linux for Beginners guide", those can be found for example [here](http://www.cosino.io/learning) and [here](http://linuxcommand.org/learning_the_shell.php). For some Git basics please take a look [here](http://rogerdudler.github.io/git-guide/).
 
 ***
 
-I currently run OctoPrint on a Cosino board with Mega 2560 extension running Debian (see [here](http://www.cosino.it/cosino-documentation/miscellaneous/76-running-debian-on-cosino.html) if you still haven't it).
+I currently run OctoPrint on a [Cosino board with Mega 2560 extension](http://www.cosino.io/product/cosino-mega-2560-developer-kit) running Debian (see [here](http://www.cosino.io/booting-debian-from-a-microsd-352) if you still haven't it).
 
 I use a maximum baudrate of 115200 baud in my printer firmware (maybe you can use 250000 baud too, but **this featured is not tested yet!** So you are warned).
 
@@ -81,7 +81,7 @@ The stable branch is `master`, the development branch is `devel`, feature branch
 
 # Setting up the Mega 2560
 
-if you are using the [Cosino's preformatted micro SD card](http://www.cosino.it/index.php/buy/tools/preconfigured-microsd-detail) you can skip this part, otherwise you need to install the `avrdude` program and `mega2560.sh` script into your running distribution. See this [page](http://www.cosino.it/index.php/cosino-documentation/extensions/mega-2560) at section  _Accessing to Mega 2560's CPU_.
+if you are using the [Cosino's preformatted micro SD card](http://www.cosino.io/product/preconfigured-microsd) you can skip this part, otherwise you need to install the `avrdude` program and `mega2560.sh` script into your running distribution. See this [page](http://www.cosino.io/cosino-mega-2560-644#Accessing_to_Mega_25608242s_CPU) at section  _Accessing to Mega 2560's CPU_.
 
 By running command:
 

@@ -152,7 +152,14 @@ Automatic start up
 
 ----
 
-Until I (or someone else) come around to creating a initscript, you'll have to add the startup commands to `/etc/rc.local` in order to make OctoPrint start up on boot. Create a script `/home/pi/bin/octoprint` with the following contents: 
+Copy the script files to their respective folders
+
+    sudo cp scripts/octoprint.init /etc/init.d/octoprint
+    sudo cp scripts/octoprint.default /etc/default/octoprint
+
+Then add the script to autostart using `sudo update-rc.d octoprint defaults`
+
+Create a script `/usr/bin/octoprint` with the following contents: 
 
     #!/bin/sh
     OCTOPRINT_HOME=/home/pi/OctoPrint
@@ -164,12 +171,7 @@ Until I (or someone else) come around to creating a initscript, you'll have to a
     # start the webui
     $OCTOPRINT_HOME/run --daemon start
 
-make it executable (`sudo chmod +x /home/pi/bin/octoprint`) and then add
-
-    sudo -u pi /home/pi/bin/octoprint
-
-to `/etc/rc.local`.
-
+make it executable (`sudo chmod +x /usr/bin/octoprint`)
 System commands
 ---------------
 

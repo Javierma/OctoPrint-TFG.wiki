@@ -2,6 +2,18 @@
 2. Install Cura on your Raspberry Pi
 
 *Hint: If you use a stable raspbian, you will have to update your gcc/g++ to a version from the testing repositories because CuraEngine uses -std=c++11.* **THIS IS ESSENTIAL!!** You will need to update it from the jessie repo, not the wheezy repo. You need gcc 3.8 as a minimum.
+
+3. Updating gcc/g++
+```
+sudo nano /etc/apt/sources.list
+```
+There should only be one line. "deb http://mirrordirector.raspbian.org/raspian/ wheezy main contrib non-free rpi", without quotes. Change wheezy to jessie. save and exit
+```
+sudo apt-get update
+sudo apt-get install -y gcc g++
+```
+Change back to wheezy after the install. Now you can run make on CuraEngine.
+
 ```
 cd  
 sudo apt-get install python-wxgtk2.8  

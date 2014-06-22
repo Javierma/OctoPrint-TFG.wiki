@@ -35,3 +35,14 @@ Download here: [Octoprint Mac app](https://www.dropbox.com/s/5fislp419q702ug/Oct
 ## Issues
 
 Mac executable file only routes to the default IP and port. I am working on an executable that can accept args.
+
+Some users experience an error that is being looked into. It looks like this:
+
+`Traceback (most recent call last):
+  File "/Downloads/OctoPrint.app/Contents/Resources/script", line 21, in <module>
+    import octoprint
+  File "/Downloads/OctoPrint.app/Contents/Resources/src/octoprint/__init__.py", line 4, in <module>
+    from octoprint.server import Server
+  File "/Downloads/OctoPrint.app/Contents/Resources/src/octoprint/server/__init__.py", line 5, in <module>
+    from sockjs.tornado import SockJSRouter
+ImportError: No module named sockjs.tornado`

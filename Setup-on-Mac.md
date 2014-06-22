@@ -23,7 +23,7 @@ Download here: [Octoprint Mac app](https://www.dropbox.com/s/5fislp419q702ug/Oct
 
 ### Python mac
 
-1. Start Mac terminal and navigate to the Octoprint folder (where run.py is located)
+1. Start Mac terminal and navigate to the Octoprint folder (where run file is located)
 
 2. Navigate to the Octoprint directory in finder and rename `run` to `run.py`
 

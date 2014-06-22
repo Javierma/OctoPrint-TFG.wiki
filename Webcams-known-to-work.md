@@ -26,6 +26,12 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Microsoft Lifecam HD-3000, tested by Wade Hovind (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work) `./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "./output_http.so -p 8080"` tested by [neurohide] and restart the Rpi.
 * Microsoft Lifecam VX-3000 on a Raspberry Pi, tested by [cjmarzano](https://github.com/cjmarzano) @cjmarzano, please share your settings. VX-3000 does not work by default for me. [I-AM-EXFOLIATING] (https://github.com/I-AM-EXFOLIATING) (use `"$MJPEG_STREAMER_HOME/input_uvc.so -r VGA -f 10" -o "$MJPEG_STREAMER_HOME/output_http.so" &` to start)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` to start)
+* NOTE: (Added by OCybress)for the PlayStation Eye you may need to run a few commands to get it running.
+'''
+sudo -s
+rpi-update
+reboot
+'''
 * Rocketfish 720p HD on Raspberry Pi with Occidentalis, tested by [jwygralak67](https://github.com/jwygralak67) (only tested at 640x480 resolution, so far)
 * Gigaware - 25-496 (1.3MP) on a Rasberry Pi, tested by [engunneer](https://github.com/engunneer) (use `./mjpg_streamer -i "./input_uvc.so -y -r 640x480 -f 10" -o "./output_http.so -w www"` to start)
 * Hama PC-Webcam "AC-150" on Raspberry Pi, tested by [StefanBurger](https://github.com/StefanBurger) (use `./mjpg_streamer -o output_http.so -w ./www -i input_uvc.so -y -r 640x480 -f 10` to start)

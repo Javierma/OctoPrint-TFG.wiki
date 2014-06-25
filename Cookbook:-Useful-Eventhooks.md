@@ -58,6 +58,18 @@ Add the following line to your [system command triggers](https://github.com/foos
 
 This will send you an email with a subject of "Print of `<printed gcode file>` finished" and a webcam snapshot of the webcam attached each time a print finishes.
 
+If you want to have a certain email address as sender (a.e. to send mails to ifttt) you have to specify an alias in `/etc/ssmtp/revaliases` (for user pi):
+
+     pi:email@mydomain.de
+
+In `/etc/ssmtp/ssmtp.conf`you have to add:
+
+     rewriteDomain=mydomain.de
+     hostname=mydomain.de
+     FromLineOverride=NO
+
+(not sure about hostname, maybe it's ok just to have rewriteDomain)
+
 ----
 
 Version for `devel` branch ([different placeholders & structure](https://github.com/foosel/OctoPrint/wiki/Available-Events#devel-branch)) to add to `events > subscriptions`:

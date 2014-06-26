@@ -41,6 +41,8 @@ Tested and works
    * tested by [bstag](https://github.com/bstag), BeagleBone Black under Ubuntu, Marlin Firmware with baudrate of 250000
 * Printrbot Simple (Beta/Final)
    * tested by [the-kenny](https://github.com/the-kenny), Raspberry Pi under Raspbian, Marlin Firmware with baudrate of 250000
+* Printrbot Simple Metal
+   * tested by [bitli](https://github.com/bitli), Raspberry Pi under Octopi, Marlin Firmware with baudrate of 250000
 * Bukobot
    * tested by [whosawhatsis](https://github.com/whosawhatsis), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * MakerGear Prusa

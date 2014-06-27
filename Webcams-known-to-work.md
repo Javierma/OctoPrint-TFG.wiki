@@ -17,6 +17,8 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner)
 * Logitech Webcam C500 on a Raspberry Pi, tested by [mattgolt](https://github.com/mattgolt)
 ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"`
+* Logitech Webcam C615 on a Raspberry Pi, tested by [gmit2](https://github.com/gmit2)
+` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"`
 * Logitech 1080p Webcam Pro C910 on a Raspberry Pi, tested by [alexncus] (https://github.com/alexncus)
 * Logitech Webcam C920 on a Raspberry Pi, tested by [ryanturner](http://github.com/ryanturner)
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)

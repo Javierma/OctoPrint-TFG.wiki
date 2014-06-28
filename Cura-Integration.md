@@ -29,7 +29,7 @@ chmod +x cura.sh
 ```
 3. On another computer with Cura installed, adjust the settings as needed and save them as CuraConfig.ini by going to File > Save Profile.  
 4. Copy CuraConfig.ini to the Raspberry Pi and save it as /home/Pi/Cura/config/CuraConfig.ini
-5. On another computer with Cura, set you machine settings as needed. Then copy the the file preferences.ini (located under ~/.cura/[version]/ if using Linux) to /home/pi/.cura/dev/preferences.ini
+5. On another computer with Cura, set you machine settings as needed. Then copy the file preferences.ini (located under ~/.cura/[version]/ if using Linux) to /home/pi/.cura/dev/preferences.ini
 6. Start Octoprint as normal
 7. Open the Settings
 8. Under "Features" there is now a "Cura" tab

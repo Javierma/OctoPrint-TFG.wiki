@@ -2,7 +2,7 @@ Nearly all printers come with no power switch included. In any case getting up f
 
 ## What you need:
 * Raspberry Pi with Octoprint already installed
-* a relay board ([Amazon](http://www.amazon.com/SainSmart-4-Channel-Relay-Module-Arduino/dp/B0057OC5O8/ref=sr_1_1?ie=UTF8&qid=1375974375&sr=8-1&keywords=relay+board) or  [DealExtreme](http://dx.com/s/relay+board) for example)
+* a relay board ([Amazon](http://www.amazon.com/SainSmart-4-Channel-Relay-Module-Arduino/dp/B0057OC5O8) or  [DealExtreme](http://dx.com/s/relay+board) for example)
 * a 3D-printer (of course...)
 
 The rest of this tutorial assumes that you bought the one from Amazon, as this is the one I have...
@@ -20,7 +20,7 @@ For this project we will need the 8 top pins.
 
 Remove the jumper from the relay board, the two pins are connected as follows:
 * connect JD-VDD to one of the 5V pins on the Pi 
-* connect VDD to  3.3V (these two power the relais)
+* connect VDD to  3.3V (these two power the relays)
 
 The 6-pin-header is to be connected as follows:
 * connect GND to Ground (surprise ;D)

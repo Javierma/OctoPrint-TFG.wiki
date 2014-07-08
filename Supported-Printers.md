@@ -111,3 +111,6 @@ Tested and works
 
 Tested and definitely works not
 -------------------------------
+
+* Tinkerine [Ditto+](http://www.tinkerine.com/store/3d-printers/ditto-plus/)
+  * Octopi cannot connect over usb out of the box.

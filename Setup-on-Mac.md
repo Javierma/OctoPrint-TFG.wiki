@@ -46,3 +46,8 @@ Some users experience an error that is being looked into. It looks like this:
   File "/Downloads/OctoPrint.app/Contents/Resources/src/octoprint/server/__init__.py", line 5, in <module>
     from sockjs.tornado import SockJSRouter
 ImportError: No module named sockjs.tornado`
+
+A possible fix for the error above is to run the following from the command line in your local Octoprint Git Repo
+> sudo pip -r install requirements.txt
+> sudo pip -r install requirements-bbb.txt
+> sudo python setup.py install

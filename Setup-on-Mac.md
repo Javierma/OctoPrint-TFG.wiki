@@ -34,6 +34,9 @@ Download here: [Octoprint Mac app](https://www.dropbox.com/s/5fislp419q702ug/Oct
 
 ## Issues
 
+
+**1**
+
 Mac executable file only routes to the default IP and port. I am working on an executable that can accept args.
 
 Some users experience an error that is being looked into. It looks like this:
@@ -53,6 +56,9 @@ A possible fix for the error above is to run the following from the command line
 > sudo pip install -r requirements-bbb.txt
 
 > sudo python setup.py install
+
+
+**2**
 
 Another issue is that you might be getting an error saying 
 > No module named AppKit

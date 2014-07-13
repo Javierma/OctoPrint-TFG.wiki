@@ -48,8 +48,8 @@ Some users experience an error that is being looked into. It looks like this:
 ImportError: No module named sockjs.tornado`
 
 A possible fix for the error above is to run the following from the command line in your local Octoprint Git Repo
-> sudo pip -r install requirements.txt
+> sudo pip install -r requirements.txt
 
-> sudo pip -r install requirements-bbb.txt
+> sudo pip install -r requirements-bbb.txt
 
 > sudo python setup.py install

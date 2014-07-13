@@ -6,7 +6,7 @@
 
 2. Install python 2.7.x (inc pip): `brew install python`
 
-3. Install setuptools (python package): `sudo pip install setuptools`
+3. Install setuptools (python package): `curl https://bootstrap.pypa.io/ez_setup.py -o - | python`
 
 4. Install numpy (python package): `sudo pip install numpy`
 

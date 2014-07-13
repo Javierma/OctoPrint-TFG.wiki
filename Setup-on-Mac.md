@@ -53,3 +53,10 @@ A possible fix for the error above is to run the following from the command line
 > sudo pip install -r requirements-bbb.txt
 
 > sudo python setup.py install
+
+Another issue is that you might be getting an error saying 
+> No module named AppKit
+
+A possible fix for this is to install PyObjC, which can be a little buggy when it comes to installing. Here is a link to their site which explains different methods to install this.
+
+[http://pythonhosted.org/pyobjc/install.html](http://pythonhosted.org/pyobjc/install.html)

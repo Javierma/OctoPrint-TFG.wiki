@@ -2,7 +2,7 @@
 
 ----
 
-**Note:** The REST API as available in OctoPrint's `devel` branch is light years ahead of this basic API. If you are running `devel`, take a look [here](http://docs.octoprint.org). Keep in mind though that the API is still in the process of being fleshed out and thus things might change there until further notice!
+**Note:** The REST API as available in OctoPrint's `devel` branch is light years ahead of this basic API and replaces it **completely** -- you can find its documentation at [docs.octoprint.org](http://docs.octorpint.org).
 
 ----
 

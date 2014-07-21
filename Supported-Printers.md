@@ -28,6 +28,8 @@ Tested and works
   * tested by [xoan](https://github.com/xoan), Arch Linux accesing a Gen7 v1.5 running Teacup Firmware with baudrate of 115200
   * tested by [bambinz](https://github.com/bambinz), Raspberry pi under Raspian, Marlin Firmware with baudrate of 115200
   * tested AOK by [rhbourbonnais](https://github.com/rhbourbonnais), Raspberry pi, Marlin Firmware with baudrate of 250000 using Blue Translucent PLA hotend 205 degrees C and bed of 65 degrees C
+* RepRapBCN 3d+
+  * tested by [jbarberillo](https://github.com/jbarberillo), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * RepRapPro Huxley
   * tested by [splitbrain](https://github.com/splitbrain), Raspberry Pi under Raspian, Sprinter Firmware with baudrate of 115200
   * tested by [syvic](https://github.com/syvic), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 115200

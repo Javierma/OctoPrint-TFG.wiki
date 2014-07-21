@@ -37,6 +37,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Hama PC-Webcam "AC-150" on Raspberry Pi, tested by [StefanBurger](https://github.com/StefanBurger) (use `./mjpg_streamer -o output_http.so -w ./www -i input_uvc.so -y -r 640x480 -f 10` to start)
 * Trust Spotlight on PI with OctoPi image (octopi.txt: camera_usb_options="-r 640x480 -f 1 -y")
 * Trust Trino 720P on PI with OctoPi image, tested by [LangBalthazar] (https://github.com/LangBalthazar) (standard settings/no change)
+* Xbox360 Vision Camera on PI with OctoPi image (Standard settings/no changes needed)
 
 # Troubleshooting
 * Use input_testpicture if you can't get the streamer to run with your webcam. If you are able to get two alternating jpg frames with the following arguments then the output is working correctly and your input_uvc settings may be incorrect.

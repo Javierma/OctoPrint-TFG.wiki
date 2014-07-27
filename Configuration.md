@@ -164,6 +164,12 @@ Use the following settings to set custom paths for folders used by OctoPrint
       # Absolute path to the virtual printer's simulated SD card. Only useful for development, just ignore
       # it otherwise
       virtualSd: /path/to/virtualSd/folder
+      
+      # [devel only] Absolute path to a folder being watched for new files which then get automatically
+      # added to OctoPrint (and deleted from that folder). Can e.g. be used to define a folder which
+      # can then be mounted from remote machines and used as local folder for quickly adding downloaded
+      # and/or sliced objects to print in the future.
+      watched: /path/to/watched/folder
 
 ### Temperature
 

@@ -6,9 +6,9 @@ Before you do so for the first time though please take a moment to read the foll
 
 First take a look into the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ) -- the issue you are encountering might already be solved or a workaround might be documented.
 
-Please make sure to **test out the current version** of OctoPrint to see whether the problem you are encountering still exists. To do this please update your installation of OctoPrint via `git pull && pip install -r requirements.txt`.
+Please make sure to **test out the current version** of OctoPrint to see whether the problem you are encountering still exists. To do this please update your installation of OctoPrint via `git pull && python setup.py install`.
 
-If you are feeling up to it you might also want to try the current development version of OctoPrint (if you aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an update: `git pull && pip install -r requirements.txt`.
+If you are feeling up to it you might also want to try the current development version of OctoPrint (if you aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an update: `git pull && python setup.py install`.
 
 The problem still exists? Then please first **look through** the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues)) if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it.
 
@@ -22,7 +22,7 @@ Your bug report should **always follow this template**:
 
     3. What happened instead?
 
-    4. Branch & Commit:
+    4. Branch & Commit or Version:
 
     5. Link to octoprint.log on gist.github.com or pastebin.com:
 
@@ -30,17 +30,19 @@ Your bug report should **always follow this template**:
 
 Your bug report should include **what you were doing** in the software when you encountered it, **what you were expecting** to happen and **what happened instead**.
 
+In most cases it will also be necessary to take a look at a log of what happened on your end (if you are unsure if that might be relevant, please include a log nevertheless). A description of where you can find the two most important logs to please **always include** and an optional third one you may include right from the beginning to make things easier can be found below.
+
 **To verify that you've read this** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious.
 
-Please also include the **branch** you are on and what **commit** you are on. You can find out both by taking a look into the lower left corner of the OctoPrint UI:
-
-![Current git branch and commit info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)
-
-If you don't have access to the UI you can find out both via the command line as well. A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git rev-parse HEAD` will tell you the current commit.
-
-In most cases it will also be necessary to take a look at a log of what happened on your end (if you are unsure if that might be relevant, please include a log nevertheless). The following section explains where you can find the two most important logs to please **always include** and an optional third one you may include right from the beginning to make things easier.
-
 **BE AWARE THAT BUG REPORTS NOT PROVIDING THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
+
+## Where can I find which branch and commit or version I'm on?
+
+You can find out all of them by taking a look into the lower left corner of the OctoPrint UI:
+
+![Current git branch and commit or version info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)
+
+If you don't have access to the UI you can find out that information via the command line as well. A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git rev-parse HEAD` will tell you the current commit. For users of the `devel` branch, either `./run --version` or `python setup.py version` in OctoPrint's folder will tell you the version of OctoPrint you are running.
 
 ## Where can I find those log files you keep talking about?
 

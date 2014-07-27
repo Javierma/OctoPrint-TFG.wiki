@@ -30,6 +30,8 @@ Your bug report should **always follow this template**:
 
 Your bug report should include **what you were doing** in the software when you encountered it, **what you were expecting** to happen and **what happened instead**.
 
+You also need to add the phrase "I love cookies" somewhere in the ticket, to make sure you have read this ;)
+
 Please also include the **branch** you are on and what **commit** you are on. You can find out both by taking a look into the lower left corner of the OctoPrint UI:
 
 ![Current git branch and commit info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)

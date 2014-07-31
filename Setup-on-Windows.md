@@ -15,4 +15,9 @@ You can use something like [YawCAM](http://www.yawcam.com/) for similar function
       stream: http://<your PC's ip or hostname>:8081/video.mjpg
       snapshot: http://localhost:8888/out.jpg
 
-If you also want to be able to use timelapsing, you'll have to obtain a Windows build of FFMPEG. Those can be found [here](http://ffmpeg.zeranoe.com/builds/).
+If you also want to be able to use timelapsing, you'll have to obtain a **static** Windows build of FFMPEG. Those can be found [here](http://ffmpeg.zeranoe.com/builds/). Then configure the path to your `ffmpeg.exe`:
+
+    webcam:
+      stream: http://<your PC's ip or hostname>:8081/video.mjpg
+      snapshot: http://localhost:8888/out.jpg
+      ffmpeg: C:\your\path\to\ffmpeg.exe

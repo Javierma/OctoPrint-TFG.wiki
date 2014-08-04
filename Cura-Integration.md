@@ -1,7 +1,7 @@
 1. Install the current master branch of Octoprint on Raspbian using the instructions [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
 2. Install Cura on your Raspberry Pi
 
-*Hint: If you use a stable raspbian, you will have to update your gcc/g++ to a version from the testing repositories because CuraEngine uses -std=c++11.* **THIS IS ESSENTIAL!!** You will need to update it from the jessie repo, not the wheezy repo. You need gcc 3.8 as a minimum.
+*Hint: If you use a stable raspbian, you will have to update your gcc/g++ to a version from the testing repositories because CuraEngine uses -std=c++11.* **THIS IS ESSENTIAL!!** You will need to update it from the jessie repo, not the wheezy repo. You need gcc 4.8 as a minimum, although gcc 4.7 will also work if you manually remove the link-time optimization flag (-flto) from the CuraEngine Makefile.
 
 3. Updating gcc/g++
 ```

@@ -38,3 +38,45 @@ If you are running OctoPrint on a linux machine it is highly likely that you won
 
 1. You can either reflash your printer to a firmware using a standard baudrate like 115200 (Hint: if you are running an Ultimaker and use Cura for slicing, such a firmware image can be found in `Cura/resources/firmware/` in your Cura installation folder).
 2. You can patch the PySerial that is used by OctoPrint. For the latter please take a look at [this post to the Mailinglist](https://groups.google.com/forum/#!msg/ultimaker/yJ7np88PLQ8/E2N45CMYWrQJ).
+
+----
+
+### How can I update the OctoPrint installation on my OctoPi image?
+
+You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
+
+For OctoPi >= 0.9.0:
+
+1. `cd ~/OctoPrint`
+2. `git pull`
+3. `~/oprint/bin/python setup.py install`
+4. `sudo service octoprint restart`
+
+For OctoPi < 0.9.0:
+
+1. `cd ~/OctoPrint`
+2. `git pull`
+3. `~/oprint/bin/pip -r requirements.txt`
+4. `sudo reboot` (**This will reboot your Pi!**)
+
+----
+
+### How can I switch the branch of the OctoPrint installation on my OctoPi image?
+
+You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
+
+For OctoPi >= 0.9.0:
+
+1. `cd ~/OctoPrint`
+2. `git checkout devel && git pull`
+3. `~/oprint/bin/python setup.py install`
+4. `sudo service octoprint restart`
+
+For OctoPi < 0.9.0:
+
+1. `cd ~/OctoPrint`
+2. `git checkout devel && git pull`
+3. `~/oprint/bin/pip -r requirements.txt`
+4. `sudo reboot` (**This will reboot your Pi!**)
+
+To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).

@@ -74,8 +74,19 @@ You may be able to install pyobjc-core and pyobjc using (from the above page):
   env CC=clang easy_install -U pyobjc-core
   env CC=clang easy_install -U pyobjc
 
-However if either fail, you can do the manual install.  Just download the packages, extract, and run the normal python setup.py install from the folders you extracted them to.
+However if either fail, you can do the manual install.
 
-first download and install [pyobjc-core from pypi.python.org](http://pypi.python.org/pypi/pyobjc-core) 
-and then download and install [pyobjc-framework-Cocoa from pypi.python.org](http://pypi.python.org/pypi/pyobjc-framework-Cocoa)
+first download and extract:
+[pyobjc-core from pypi.python.org](http://pypi.python.org/pypi/pyobjc-core) 
+then cd to the folder you extracted it to and run
+```
+python setup.py install (or upgrade)
+```
+
+then download, extract:
+[pyobjc-framework-Cocoa from pypi.python.org](http://pypi.python.org/pypi/pyobjc-framework-Cocoa)
+then cd to the folder you extracted it to and run
+```
+python setup.py install (or upgrade)
+```
 

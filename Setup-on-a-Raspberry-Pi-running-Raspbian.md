@@ -20,7 +20,7 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 ***
 
-I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbian.org/). I recommend to use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud in all Linux distributions yet (Raspbian being not one of them, at least according to my experience). You can patch Pyserial to make OctoPrint work at 250000 baud:
+I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbian.org/). I recommend to use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud in all Linux distributions yet (Raspbian being not one of them, at least according to my experience). If you need support for 250000 baud, you can patch PySerial:
 
     sudo apt-get install subversion
     svn checkout svn://svn.code.sf.net/p/pyserial/code/trunk pyserial-code
@@ -34,13 +34,13 @@ I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbia
 Basic setup
 -----------
 
-For the basic package you'll need Python 2.7 (should be installed by default), pip and a couple of dependencies listed in `requirements.txt`:  
+For the basic package you'll need Python 2.7 (should be installed by default) and pip. OctoPrint's dependencies will be installed by the `setup.py` script:  
 
     cd ~
     sudo apt-get install python-pip python-dev git
     git clone https://github.com/foosel/OctoPrint.git
     cd OctoPrint
-    sudo pip install -r requirements.txt
+    sudo python setup.py install
 
 You may need to add the pi user to the dialout group and tty so that the user can access the serial ports:
 
@@ -49,46 +49,25 @@ You may need to add the pi user to the dialout group and tty so that the user ca
 
 You should then be able to start the OctoPrint server:
 
-    pi@raspberrypi ~/OctoPrint $ ./run
+    pi@raspberrypi ~/OctoPrint $ octoprint
      * Running on http://0.0.0.0:5000/
 
-----
+### Updating & Switching Branches
 
-If you happen to encounter an error like the following:
-
-    2013-06-15 08:23:17,211 - octoprint.server - INFO - Listening on http://0.0.0.0:5000
-    2013-06-15 08:23:58,542 - octoprint - ERROR - Exception on / [GET]
-    Traceback (most recent call last):
-      File "/usr/local/lib/python2.7/dist-packages/flask/app.py", line 1817, in wsgi_app
-        response = self.full_dispatch_request()
-      [...]
-      File "/usr/local/lib/python2.7/dist-packages/flask_login.py", line 133, in _create_identifier
-        request.headers.get("User-Agent")), 'utf8', errors='replace')
-    TypeError: decoding Unicode is not supported
-
-when accessing your OctoPrint server from the browser, you are most likely running into a current compatibility mismatch between two Python modules OctoPrint is using (see also [this ticket](https://github.com/foosel/OctoPrint/issues/149)). There is a workaround though (already added to the current branches in the repository). Execute the following statements:
-
-    sudo pip uninstall flask werkzeug
-    sudo pip install flask==0.9 werkzeug==0.8.3
-
-And the versions of the modules without issues should get installed instead.
-
-----
-
-### Updating
+**Note** These instructions do *not* apply to OctoPi since it runs OctoPrint from a virtual environment. Please take a look into the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ) on how to [update](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)/[switch branches](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image) on OctoPi!
 
 In order to update your installation to the current status from the repository, perform the following steps:
 
     cd ~/OctoPrint/
     git pull
-    sudo pip install -r requirements.txt
+    sudo python setup.py install
 
 If you want to switch to a different branch, e.g. `devel` or a feature branch, perform the following commands:
 
     cd ~/OctoPrint/
     git pull
     git checkout <branch>
-    sudo pip install -r requirements.txt
+    sudo python setup.py install
 
 The stable branch is `master`, the development branch is `devel`, feature branches vary depending on the current development focus.
 
@@ -120,7 +99,7 @@ This should give the following output:
      o: username:password.: disabled
      o: commands..........: enabled
 
-When your using a PS3 Eye you need to force the YUV mode, by using the following start command:
+If you're using a PS3 Eye you'll need to force the YUV mode by using the following start command:
 
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 
@@ -139,39 +118,28 @@ Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add
 
 Restart the OctoPrint server and reload its frontend. You should now see the stream from the webcam in the "Control" tab, and a "Timelapse" tab with options.
 
-Note: Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow. If you want to view the stream on the PI install chrome. It is slow but might be useful for testing or aiming the camera. 
+***
+
+If you want to view the stream directly on your Pi, please be aware that Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow, but it still might be useful for testing or aiming the camera: 
 
     sudo apt-get install chromium-browser
 
+***
+
 Automatic start up
 ------------------
-
-----
-
-**Documentation needs update**: There now exists an official init script for OctoPrint (`scripts/octoprint.init` and `scripts/octoprint.default`). The same is available for `mjpg-streamer` at [this gist](https://gist.github.com/foosel/8185988). Those scripts should be copied to `/etc/init.d/` respectively `/etc/default/` and the service(s) then added to autostart using `sudo update-rc.d <service> defaults`. The instructions below have to be adjusted with a full list of commands.
-
-----
 
 Copy the script files to their respective folders
 
     sudo cp scripts/octoprint.init /etc/init.d/octoprint
     sudo cp scripts/octoprint.default /etc/default/octoprint
 
-Then add the script to autostart using `sudo update-rc.d octoprint defaults`
+Then add the script to autostart using `sudo update-rc.d octoprint defaults`.
 
-Create a script `/usr/bin/octoprint` with the following contents: 
+This will also allow you to start/stop/restart the OctoPrint daemon via
 
-    #!/bin/sh
-    OCTOPRINT_HOME=/home/pi/OctoPrint
-    MJPEG_STREAMER_HOME=/home/pi/mjpg-streamer/mjpg-streamer-experimental
-    
-    # start mjpeg streamer
-    $MJPEG_STREAMER_HOME/mjpg_streamer -i "$MJPEG_STREAMER_HOME/input_uvc.so -r SXGA -f 15" -o "$MJPEG_STREAMER_HOME/output_http.so" &
-     
-    # start the webui
-    $OCTOPRINT_HOME/run --daemon start
+    sudo service octoprint {start|stop|restart}
 
-make it executable (`sudo chmod +x /usr/bin/octoprint`)
 System commands
 ---------------
 
@@ -197,9 +165,7 @@ Then add the following lines to your `~/.octoprint/config.yaml` (if it doesn't e
         action: reboot
         confirm: You are about to reboot the system
 
-After restarting and reloading OctoPrint, this should add a System menu to the top right where you'll find the two
-commands. Both are configured to show you a confirmation message before being executed (the `confirm` part) so that
-you'll hopefully not shutdown or reboot your Pi accidentally.
+After restarting and reloading OctoPrint, this should add a System menu to the top right where you'll find the two commands. Both are configured to show you a confirmation message before being executed (the `confirm` part) so that you'll hopefully not shutdown or reboot your Pi accidentally.
 
 Make everything accessible on port 80
 -------------------------------------
@@ -298,20 +264,24 @@ that the access control feature gives you, you can also make HAProxy do the work
 
         user <your username> insecure-password <your password> groups G1
 
-This will require you to first authenticate with username `your username` and password `your password` to access OctoPrint. [Details regarding the HAProxy-user-authenification](http://cbonte.github.io/haproxy-dconv/configuration-1.4.html#3.4).
+This will require you to first authenticate with username `your username` and password `your password` to access OctoPrint.
+
+Additional Resources:
+
+  * [Details regarding the HAProxy-user-authentification](http://cbonte.github.io/haproxy-dconv/configuration-1.4.html#3.4).
 
 Reach your printer by typing its name in address bar of your browser - Avahi/zeroconf/bonjour-based
 ---------------------------------------------------------------------------------------------------
 
-When you want to reach your printer by typing its name (the hostname of the RasPi running _Octoprint_) instead of its IP into your browsers address bar, then you can use the [Raspberry Pi Avahi setup (See only section "The flexible way: set up avahi / zeroconf")](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation). Note: _Avahi_ is called _zeroconf_, _rendezvous_ or _bonjour_, too. 
+If you want to reach your printer by typing its name (the hostname of the RasPi running OctoPrint) instead of its IP into your browser's address bar, then you can use the [Raspberry Pi Avahi setup (See only section "The flexible way: set up avahi / zeroconf")](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation). Note: "Avahi" is called "Zeroconf", "Rendezvous" or "Bonjour", too. 
 
 Installation is simple, on your RasPi just type: 
 
    `sudo apt-get update && sudo apt-get install avahi-daemon` 
 
-For a network of Linux computers you are done here with the _avahi_-setup. Jump to the paragraph relating the  change of the hostname. When you want to _avahi_-enable __Windows__ computers too, then you have to install [ _bonjour_ ](http://support.apple.com/kb/DL999 ), allow traffic on the _5353 udp-port_ within your firewall and grant internet access to the _mDNSresponder.exe_ on these machines. Have a look [here (search for "Get Bonjour for Windows")](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation) for a detailed description of the _Windows_ setup.
+For a network of Linux computers you are done here with the avahi setup. Jump to the paragraph relating the  change of the hostname. If you want to enable Avahi support on Windows computers too you'll have to install [Bonjour](http://support.apple.com/kb/DL999), allow traffic on UDP port 5353 within your firewall and grant internet access to the `mDNSresponder.exe` on these machines. Have a look [here (search for "Get Bonjour for Windows")](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation) for a detailed description of the Windows setup.
 
-Next step is to change the hostname of your RasPi into something more printer specific (e.g. `<yourprinter>`) via editing the files etc/hostname and the etc/hosts on your RasPi. Change the default name into `<yourprinter>` in the hostname-file via
+The next step is to change the hostname of your RasPi into something more printer specific (e.g. `<yourprinter>`) via editing the files etc/hostname and the etc/hosts on your RasPi. Change the default name into `<yourprinter>` in the hostname-file via
 
    `sudo nano /etc/hostname`
 
@@ -323,10 +293,15 @@ Now restart your RasPi via
 
    `sudo reboot`.
 
-You can now reach your RasPi running Octoprint within your network by pointing your browser to
+You can now reach your RasPi running OctoPrint within your network by pointing your browser to
 
    `<yourprinter>.local` .
 
-Note you can use this too, when you want to ssh into your Raspi:
+Note you can use this too, when you want to ssh into your RasPi:
 
    `ssh <username>@<yourprinter>.local`.
+
+Additional Resources:
+
+  * [Raspberry Pi Avahi Setup instructions on elinux.org](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation)
+  * [Bonjour Support for Windows from Apple](http://support.apple.com/kb/DL999) (Download)

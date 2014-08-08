@@ -66,3 +66,16 @@ Another issue is that you might be getting an error saying
 A possible fix for this is to install PyObjC, which can be a little buggy when it comes to installing. Here is a link to their site which explains different methods to install this.
 
 [http://pythonhosted.org/pyobjc/install.html](http://pythonhosted.org/pyobjc/install.html)
+
+
+On OSx 10.8.5 it is possible you may run into some difficulties with pip and easy_install.
+
+You may be able to install pyobjc-core and pyobjc using (from the above page):
+  env CC=clang easy_install -U pyobjc-core
+  env CC=clang easy_install -U pyobjc
+
+However if either fail, you can do the manual install.  Just download the packages, extract, and run the normal python setup.py install from the folders you extracted them to.
+
+first download and install [pyobjc-core from pypi.python.org](http://pypi.python.org/pypi/pyobjc-core) 
+and then download and install [pyobjc-framework-Cocoa from pypi.python.org](http://pypi.python.org/pypi/pyobjc-framework-Cocoa)
+

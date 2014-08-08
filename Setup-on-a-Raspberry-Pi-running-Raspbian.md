@@ -1,6 +1,6 @@
 ***
 
-### If you want to get OctoPrint up and running as fast as possible, it is highly recommended to take a look at [OctoPi](https://github.com/guysoft/OctoPi), which is an SD card image based on Raspbian already prepared with OctoPrint, Webcamsupport, HAProxy and SSL. Just download it, flash it to an SD card and you are good to go.
+**If you want to get OctoPrint up and running as fast as possible, it is highly recommended to take a look at [OctoPi](https://github.com/guysoft/OctoPi), which is an SD card image based on Raspbian already prepared with OctoPrint, Webcamsupport, HAProxy and SSL. Just download it, flash it to an SD card and you are good to go.**
 
 ***
 
@@ -42,6 +42,8 @@ For the basic package you'll need Python 2.7 (should be installed by default) an
     cd OctoPrint
     sudo python setup.py install
 
+Alternatively you may of course also install OctoPrint into a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
+
 You may need to add the pi user to the dialout group and tty so that the user can access the serial ports:
 
     sudo usermod -a -G tty pi
@@ -49,12 +51,25 @@ You may need to add the pi user to the dialout group and tty so that the user ca
 
 You should then be able to start the OctoPrint server:
 
-    pi@raspberrypi ~/OctoPrint $ octoprint
+    pi@raspberrypi ~ $ octoprint
      * Running on http://0.0.0.0:5000/
+
+or alternatively you can also start it directly from the source folder (interesting e.g. when developing):
+
+    pi@raspberrypi ~ $ cd ~/OctoPrint
+    pi@raspberrypi ~/OctoPrint $ ./run
+     * Running on http://0.0.0.0:5000/
+
+
+If you installed OctoPrint into a virtual environment your `octoprint` executable will be located in that virtual environment's `bin` folder, so you'll have to refer to it by that path.
 
 ### Updating & Switching Branches
 
-**Note** These instructions do *not* apply to OctoPi since it runs OctoPrint from a virtual environment. Please take a look into the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ) on how to [update](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)/[switch branches](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image) on OctoPi!
+***
+
+**Note:** These instructions do **not** apply to OctoPi! Please take a look at the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ) on how to [update](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)/[switch branches](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image) on OctoPi.
+
+***
 
 In order to update your installation to the current status from the repository, perform the following steps:
 

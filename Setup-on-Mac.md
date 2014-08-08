@@ -68,13 +68,15 @@ A possible fix for this is to install PyObjC, which can be a little buggy when i
 [http://pythonhosted.org/pyobjc/install.html](http://pythonhosted.org/pyobjc/install.html)
 
 
-On OSx 10.8.5 it is possible you may run into some difficulties with pip and easy_install.
+> On OSx 10.8.5 it is possible you may run into some difficulties with the instructions from that page when using the pip and easy_install methods.
 
-You may be able to install pyobjc-core and pyobjc using (from the above page):
+You may be able to install pyobjc-core and pyobjc using pip or easy_install (from the above page):
+```
   env CC=clang easy_install -U pyobjc-core
   env CC=clang easy_install -U pyobjc
+```
 
-However if either fail, you can do the manual install.
+However if either fail, you can do the manual install, which is quite easy.
 
 first download and extract:
 [pyobjc-core from pypi.python.org](http://pypi.python.org/pypi/pyobjc-core) 

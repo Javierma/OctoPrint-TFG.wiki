@@ -144,9 +144,10 @@ If you want to view the stream directly on your Pi, please be aware that Midori 
 Automatic start up
 ------------------
 
-Copy the script files to their respective folders
+Copy the script files to their respective folders and make the init script executable:
 
     sudo cp scripts/octoprint.init /etc/init.d/octoprint
+    sudo chmod +x /etc/init.d/octoprint
     sudo cp scripts/octoprint.default /etc/default/octoprint
 
 Then add the script to autostart using `sudo update-rc.d octoprint defaults`.

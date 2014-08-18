@@ -80,3 +80,53 @@ For OctoPi < 0.9.0:
 4. `sudo reboot` (**This will reboot your Pi!**)
 
 To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).
+
+----
+
+### How can I change the webcam resolution on OctoPi?
+
+You can change that (and other options of the webcam server bundled with OctoPi) via the config file `octopi.txt`. You can access it in two ways:
+
+* **directly from the Pi**: You can find the file at `/boot/octopi.txt`, just open it with your favorite text editor (e.g. `nano`)
+* **from another computer**: You can plug the OctoPi SD card into a card reader of your choice and plug that into another computer and open the card there. The file can then be found directly in the root directory of the SD card drive.
+
+The file will look something like this:
+
+```
+### Configure which camera to use
+#
+# Available options are:
+# - auto: tries first usb webcam, if that's not available tries raspi cam
+# - usb: only tries usb webcam
+# - raspi: only tries raspi cam
+#
+# Defaults to auto
+#
+#camera="auto"
+
+### Additional options to supply to MJPG Streamer for the USB camera
+#
+# See https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration
+# for available options
+#
+# Defaults to a resolution of 640x480 px and a framerate of 10 fps
+#
+#camera_usb_options="-r 640x480 -f 10"
+
+### additional options to supply to MJPG Streamer for the RasPi Cam
+#
+# See https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration
+# for available options
+#
+# Defaults to 10fps
+#
+#camera_raspi_options="-fps 10"
+```
+
+You can edit your camera's resolution and the refresh rate either via `camera_usb_options` (if it's an USB webcam) or `camera_raspi_options` (if it's the Raspberry Pi camera module). Just change the `-r` parameter to something different supported by your camera and remove the `#` in front of the line. You can find the list of available options for USB webcams and the RaspiCam (they are different!) [on the `mjpg_streamer` configuration page in the wiki](https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration).
+
+An example for setting your USB webcam to 1280x720 px resolution and 20 frames per second would e.g. be this line:
+
+    camera_usb_options="-r 1280x720 -f 20"
+
+Take note of the missing `#` in front!

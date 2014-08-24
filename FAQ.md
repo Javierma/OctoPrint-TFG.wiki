@@ -130,3 +130,13 @@ An example for setting your USB webcam to 1280x720 px resolution and 20 frames p
     camera_usb_options="-r 1280x720 -f 20"
 
 Take note of the missing `#` in front!
+
+### OctoPrint does not behave well with Chrome/Chromium
+
+For example, after adding actions under `system:` in the OctoPrint config file, the System menu does not show up in the upper right as expected. Another example: the webcam output does not show up in the Control tab after starting mjpeg-streamer.
+
+The solution is simple: clear the Chrome cache and do a hard reload for the OctoPrint main page.
+
+How to do it the hard way: enable Developer tools, then right click on Reload button and select "Hard reload and clear cache".
+
+And the easy way: hold down Shift and click the Reload button.

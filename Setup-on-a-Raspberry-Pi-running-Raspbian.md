@@ -135,6 +135,10 @@ Restart the OctoPrint server and reload its frontend. You should now see the str
 
 ***
 
+If you want to be able to start and stop mjpeg-streamer from within OctoPrint, check out the solution here: [Start and Stop MJPG-streamer #441](https://github.com/foosel/OctoPrint/issues/441) (scroll down to the end of the page)
+
+***
+
 If you want to view the stream directly on your Pi, please be aware that Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow, but it still might be useful for testing or aiming the camera: 
 
     sudo apt-get install chromium-browser

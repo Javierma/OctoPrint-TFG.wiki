@@ -1,13 +1,43 @@
-### Preliminary doc (I'll improve it and include schematics/diagrams/pictures progressively)
+_Preliminary doc (I'll improve it and include schematics/diagrams/pictures progressively)_
 
 ## Introduction
 
+### The idea
+
 Basically, if you are using the ubiquitous Arduino Mega 2560 + RAMPS 1.4 combo to interface with your printer hardware, and powering your setup with an ATX power supply, there is a simple way to switch on/off your printer with OctoPrint, without the need for any extra relays or electronic circuits.
 
-One of the motherboard connector pins of the ATX power supply is a power-on input (PS_ON#, green wire) which must be driven low to switch on (soft-start) the power supply. When this signal is returned high (it is pulled high internally in the ATX power supply itself) or left open the power supply switches off, except for the +5V standby (+5 VSB, purple wire) line which always supplies +5V to the motherboard as long as the power supply is electrically connected to a mains power source. BTW you can use this +5 VSB line to power a Raspberry Pi, which will in turn power the Arduino Mega 2560 through the USB interface (there are some caveats, see note at the bottom of this page).
+### The theory
+
+One of the motherboard connector pins of the ATX power supply is a power-on input (PS_ON#, green wire) which must be driven low to switch on (soft-start) the power supply. When this signal is returned high (it is pulled high internally in the ATX power supply itself) or left open the power supply switches off, except for the +5V standby (+5 VSB, purple wire) line which always supplies +5V to the motherboard as long as the power supply is electrically connected to a mains power source. BTW you can use this +5 VSB line to power a Raspberry Pi running Octoprint, which will in turn power the Arduino Mega 2560 through the USB interface (there are some caveats, see note at the bottom of this page).
 
 The RAMPS 1.4 board provides a PS-ON pin which is controlled by one of the Arduino Mega 2560 pins. Connecting this pin to your ATX power supply PS_ON# input will allow OctoPrint to switch on/off (soft-start) the power supply by sending the appropriate code to the firmware running on the Arduino Mega 2560 - if the installed firmware is properly configured, of course.
 
 In this HOWTO, I'll provide the instructions to properly connect the ATX power supply to the RAMPS 1.4 board and configure the Arduino firmware and OctoPrint so that it's easy (and safe) to switch on/off your printer with OctoPrint.
 
 Note that for all this to work it is NOT necessary to make any internal changes to either the ATX power supply, your RAMPS board or your Raspberry Pi. All you need to do is to connect the proper wires and enable the correct options in the Arduino firmware and OctoPrint. In other words, the probability of smoke is low and you don't have to take out your soldering iron. But as always, the proper precautions must be taken, so ALWAYS SWITCH OFF ALL THE EQUIPMENT INVOLVED before working on it and, to be safe, physically disconnect your ATX power supply from the mains power outlet.
+
+## Step by step instructions
+
+### Before you start
+
+### ATX PSU to RAMPS 1.4 wiring
+
+### ATX PSU to Raspberry Pi wiring
+**(optional, in case you are using a Raspberry Pi to run Octoprint)**
+
+### Configuring the firmware for the Arduino Mega 2560
+
+### Configuring OctoPrint and testing everything
+
+### Caveat concerning the Raspberry Pi A and early B versions
+
+The problem here is that the Raspberry Pi A and early B versions USB port(s) cannot supply enough current to reliably power an Arduino Mega 2560. This is a design flaw that was acknowledged by the Raspberry Foundation.
+
+This solution is very simple actually: if you are using a Raspberry Pi version A or early version B, **you must use a powered USB 2.0 hub** to connect to the Arduino Mega 2560 (and webcam, WiFi dongle, etc). You can still power your USB 2.0 hub from the ATX power supply +5 VSB, though, and even supply power to the Raspberry Pi from the powered USB hub, so in the end the result is almost the same.
+
+## References and notes
+
+1. ATX12V Power Supply Design Guide, Intel Corporation, PDF document
+2. RAMPS 1.4 schematics and layout
+3. Arduino Mega 2560 specifications
+4. Raspberry Pi USB power limitations discussion

@@ -1,4 +1,4 @@
-# Preliminary doc (I'll improve it and include schematics/diagrams/pictures progressively)
+### Preliminary doc (I'll improve it and include schematics/diagrams/pictures progressively)
 
 ## Introduction
 

@@ -12,6 +12,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Logitech Quickcam Pro 9000 on a Raspberry Pi, tested by [voxSchurman] (http://github.com/voxSchurman) & [jbarberillo] (http://github.com/jbarberillo) 
   * default settings 640x480 pretty good.  First Video: http://youtu.be/32B-ezaCKe8
 * Logitech QuickCam Ultra Vision SE on a Raspberry Pi, tested by [fractalclockwork] (https://github.com/fractalclockwork)
+* Logitech Webcam C160 on a Raspberry Pi, tested by [AndrewBCN] (https://github.com/AndrewBCN)
 * Logitech Webcam C170 on a Raspberry Pi, tested by [Joske447] (https://github.com/Joske447)
 * Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel)
 * Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner)

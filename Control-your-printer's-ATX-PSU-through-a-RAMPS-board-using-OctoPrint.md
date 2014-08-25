@@ -37,7 +37,7 @@ This solution is very simple actually: if you are using a Raspberry Pi version A
 
 ## References and notes
 
-1. ATX12V Power Supply Design Guide, Intel Corporation, PDF document
+1. ATX12V Power Supply Design Guide, Intel Corporation, PDF document, [available here](http://www.formfactors.org/developer/specs/atx2_2.pdf)
 2. RAMPS 1.4 schematics and layout, [RepRapWiki](http://reprap.org/wiki/RAMPS_1.4)
-3. Arduino Mega 2560 specifications
+3. Arduino Mega 2560 specifications, see the section about Power, [Arduino website](http://arduino.cc/en/Main/arduinoBoardMega2560) 
 4. Raspberry Pi USB power limitations discussion

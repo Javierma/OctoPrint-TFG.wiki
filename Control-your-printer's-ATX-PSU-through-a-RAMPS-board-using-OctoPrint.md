@@ -22,9 +22,13 @@ Note that for all this to work it is NOT necessary to make any internal changes 
 
 ### Before you start
 In case you are using an old ATX power supply, you may want to open its case (usually by just removing four screws) and use a vacuum cleaner to carefully clean its insides:
+
 ![Very dirty old ATX PSU](https://github.com/AndrewBCN/RepRapImages/blob/master/dirty_atx_psu.png)
+
 You will also want to check that your ATX PSU can supply the required current for your RepRap printer and an adequate amount of current on the +5V Standby output. These power ratings can usually be found on a label on the PSU's side:
+
 ![ATX PSU label](https://github.com/AndrewBCN/RepRapImages/blob/master/label_psu.png)
+
 What you want to check here:
 * +12V : 20A or more to be safe (24A in the PSU show above).
 * +5V SB : 1.5A or more (2A in the PSU shown above)

@@ -21,7 +21,7 @@ Note that for all this to work it is NOT necessary to make any internal changes 
 ## Step by step instructions
 
 ### Before you start
-In case you are using an old ATX power supply, you may want to open its case (usually by just removing four screws) and use a vacuum cleaner to carefully clean its insides:
+In case you are using an old ATX power supply, you may want to open its case (usually by just removing four screws) and use a vacuum cleaner to carefully clean its insides (**IMPORTANT**: make sure you have physically disconnected the PSU from the mains outlet, and allow at least 5 minutes for the internal capacitors to discharge before attempting to open it):
 
 ![Very dirty old ATX PSU](https://github.com/AndrewBCN/RepRapImages/blob/master/dirty_atx_psu.png)
 
@@ -32,6 +32,10 @@ You will also want to check that your ATX PSU can supply the required current fo
 What you want to check here:
 * +12V : 20A or more to be safe (24A in the PSU show above).
 * +5V SB : 1.5A or more (2A in the PSU shown above)
+
+Next, make a zero-load test of the PSU output voltages (I used a 47R 1/4w resistor between PS_ON# and GND to soft start the PSU).
+
+Finally, disconnect everything once again before wiring the PSU to the RAMPS board!
 
 ### ATX PSU to RAMPS 1.4 wiring
 
@@ -66,6 +70,6 @@ Instead of going through a number of USB hubs trying to find one that actually w
 
 1. ATX power supply to power RAMPS and RPi discussion, [RepRap forum](http://forums.reprap.org/read.php?13,331001) 
 2. ATX12V Power Supply Design Guide, Intel Corporation, PDF document, [available here](http://www.formfactors.org/developer/specs/atx2_2.pdf)
-3. RAMPS 1.4 schematics and layout, [RepRapWiki](http://reprap.org/wiki/RAMPS_1.4)
+3. RAMPS 1.4 documentation, schematics and layout, [RepRapWiki](http://reprap.org/wiki/RAMPS_1.4)
 4. Arduino Mega 2560 specifications, see the section about Power, [Arduino website](http://arduino.cc/en/Main/arduinoBoardMega2560) 
 5. Raspberry Pi USB hub power discussion, [raspberrypi.org Forum](http://www.raspberrypi.org/forums/viewtopic.php?f=46&t=29696)

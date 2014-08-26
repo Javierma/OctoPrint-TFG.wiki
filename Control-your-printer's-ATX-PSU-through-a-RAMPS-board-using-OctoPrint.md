@@ -44,11 +44,14 @@ The problem here is that the Raspberry Pi A and early B versions USB port(s) can
 
 The solution is very simple actually: if you are using a Raspberry Pi version A or early version B, **you must use a powered USB 2.0 hub** to connect to the Arduino Mega 2560 (and webcam, WiFi dongle, etc). You can still power your USB 2.0 hub from the ATX power supply +5 VSB, though, and even supply power to the Raspberry Pi from the powered USB hub itself (again with an extra caveat, see below), so in the end the result is almost the same.
 
-There is one caveat to powering the Raspberry Pi from a powered USB 2.0 hub: some hubs will not supply power to their USB ports unless they detect that a USB device is indeed active on that port. Instead of going through a number of USB ports trying to find one that actually works in this configuration, I suggest to use the [PiHub](http://www.raspberrypi.org/pihub-a-robust-powered-hub-for-your-pi/) and avoid any headaches. And yes, you can power the PiHub from the ATX PSU +5 VSB line.
+There are two caveats to powering the Raspberry Pi from a powered USB 2.0 hub:
+1. Some hubs will not supply power to their USB ports unless they detect that a USB device is indeed active on that port.
+2. Some hubs will _backfeed_ +5V on their USB master port, and you don't want that!
+Instead of going through a number of USB ports trying to find one that actually works in this configuration, I suggest to use the [PiHub](http://www.raspberrypi.org/pihub-a-robust-powered-hub-for-your-pi/) and avoid any headaches. And yes, you can power the PiHub from the ATX PSU +5 VSB line.
 
 ## References and notes
 
 1. ATX12V Power Supply Design Guide, Intel Corporation, PDF document, [available here](http://www.formfactors.org/developer/specs/atx2_2.pdf)
 2. RAMPS 1.4 schematics and layout, [RepRapWiki](http://reprap.org/wiki/RAMPS_1.4)
 3. Arduino Mega 2560 specifications, see the section about Power, [Arduino website](http://arduino.cc/en/Main/arduinoBoardMega2560) 
-4. Raspberry Pi USB power limitations discussion
+4. Raspberry Pi USB hub power discussion, [raspberrypi.org Forum](http://www.raspberrypi.org/forums/viewtopic.php?f=46&t=29696)

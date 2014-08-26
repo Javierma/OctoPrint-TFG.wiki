@@ -60,7 +60,7 @@ There are two caveats to powering the Raspberry Pi from a powered USB 2.0 hub:
 1. Some hubs will not supply power to their USB ports unless they detect that a USB device is indeed active on that port.
 2. Some hubs will _backfeed_ +5V on their USB master port, and you don't want that!
 
-Instead of going through a number of USB ports trying to find one that actually works in this configuration, I suggest to use the [PiHub](http://www.raspberrypi.org/pihub-a-robust-powered-hub-for-your-pi/) and avoid any headaches. And yes, you can power the PiHub from the ATX PSU +5 VSB line.
+Instead of going through a number of USB hubs trying to find one that actually works well with your Raspberry Pi setup, I suggest to use the [PiHub](http://www.raspberrypi.org/pihub-a-robust-powered-hub-for-your-pi/) and avoid any headaches. And yes, you can power the PiHub from the ATX PSU +5 VSB line.
 
 ## References and notes
 

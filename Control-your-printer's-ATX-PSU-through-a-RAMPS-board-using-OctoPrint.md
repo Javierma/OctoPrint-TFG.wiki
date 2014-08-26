@@ -22,7 +22,7 @@ Note that for all this to work it is NOT necessary to make any internal changes 
 
 ### Before you start
 In case you are using an old ATX power supply, you may want to open its case (usually by just removing four screws) and use a vacuum cleaner to carefully clean its insides:
-[Very dirty old ATX PSU](https://github.com/AndrewBCN/RepRapImages/blob/master/dirty_atx_psu.png)
+![Very dirty old ATX PSU](https://github.com/AndrewBCN/RepRapImages/blob/master/dirty_atx_psu.png)
 
 ### ATX PSU to RAMPS 1.4 wiring
 

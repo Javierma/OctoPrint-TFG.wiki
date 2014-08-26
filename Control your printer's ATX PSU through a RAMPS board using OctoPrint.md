@@ -8,7 +8,7 @@ Basically, if you are using the ubiquitous Arduino Mega 2560 + RAMPS 1.4 combo t
 
 ### The theory
 
-One of the motherboard connector pins of the ATX power supply is a power-on input (PS_ON#, green wire) which must be driven low to switch on (soft-start) the power supply. When this signal is returned high (it is pulled high internally in the ATX power supply itself) or left open the power supply switches off, except for the +5V standby (+5 VSB, purple wire) line which always supplies +5V to the motherboard as long as the power supply is electrically connected to a mains power source. BTW you can use this +5 VSB line to power a Raspberry Pi running Octoprint, which will in turn power the Arduino Mega 2560 through the USB interface (there are some caveats, see note at the bottom of this page).
+One of the motherboard connector pins of the ATX power supply is a power-on input (PS_ON#, green wire) which must be driven low to switch on (soft-start) the power supply. Conversely, driving this signal high or leaving it open (note: it is pulled high internally in the ATX power supply itself) switches off the power supply, except for the +5V standby (+5 VSB, purple wire) line which always supplies +5V to the motherboard as long as the ATX power supply is electrically connected to a mains power source. BTW you can use this +5 VSB line to power a Raspberry Pi running Octoprint, which will in turn power the Arduino Mega 2560 through the USB interface (there are some caveats, see note at the bottom of this page).
 
 ![ATX PSU motherboard power connector](https://github.com/AndrewBCN/RepRapImages/blob/master/mainboard_power_connector.png)
 
@@ -48,6 +48,16 @@ The PS_ON output header pin on the RAMPS board is located to the left of the res
 **(optional, in case you are using a Raspberry Pi to run Octoprint)**
 
 ### Configuring the firmware for the Arduino Mega 2560
+
+You want to make sure your firmware implements the following two M-codes:
+* `M80` - Turn on Power Supply
+* `M81` - Turn off Power Supply
+and also that the ATX power supply functionality is enabled in the configuration file.
+
+I have checked the following firmwares:
+1. Marlin: 
+2. Repetier:
+3. Teacup:
 
 ### Configuring OctoPrint and testing everything
 

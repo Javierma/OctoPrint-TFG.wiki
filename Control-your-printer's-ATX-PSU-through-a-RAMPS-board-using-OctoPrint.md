@@ -24,6 +24,9 @@ Note that for all this to work it is NOT necessary to make any internal changes 
 
 ### ATX PSU to RAMPS 1.4 wiring
 
+The PS_ON output header pin on the RAMPS board is located to the left of the reset button.
+![PS_ON output header pin](https://github.com/AndrewBCN/RepRapImages/blob/master/RAMPS1.4-fuse_layout.png)
+
 ### ATX PSU to Raspberry Pi wiring
 **(optional, in case you are using a Raspberry Pi to run Octoprint)**
 

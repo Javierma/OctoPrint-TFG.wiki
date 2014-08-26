@@ -133,12 +133,49 @@ An example for setting your USB webcam to 1280x720 px resolution and 20 frames p
 
 Take note of the missing `#` in front!
 
-### OctoPrint does not behave well with Chrome/Chromium
+----
 
-For example, after adding actions under `system:` in the OctoPrint config file, the System menu does not show up in the upper right as expected. Another example: the webcam output does not show up in the Control tab after starting mjpeg-streamer.
+### Changes in OctoPrint are not reflected on the UI
 
-The solution is simple: clear the Chrome cache and do a hard reload for the OctoPrint main page.
+If you made changes to OctoPrint's config file (e.g. adding custom controls or system commands) and they do not show up in the UI, or if you've just updated OctoPrint/switched branches, first of all make sure you've **restarted OctoPrint**.
 
-How to do it the hard way: enable Developer tools, then right click on Reload button and select "Hard reload and clear cache".
+If that doesn't help try clearing your browser's cache by doing a hard reload of the OctoPrint page in your browser: Hold down the Shift key, then click the reload button.
 
-And the easy way: hold down Shift and click the Reload button.
+----
+
+### OctoPrint can't connect to my printer, it always aborts connecting right at the beginning
+
+If OctoPrint can't seem to connect to your printer although the printer appears to be properly responding, like e.g. in this example log of the serial communication:
+
+    Changing monitoring state from 'Offline' to 'Opening serial port'
+    Connecting to: /dev/ttyUSB0
+    Connected to: Serial<id=0x1d287d0, open=True>(port='/dev/ttyUSB0', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=2.0,     xonxoff=False, rtscts=False, dsrdtr=False), starting monitor
+    Changing monitoring state from 'Opening serial port' to 'Connecting'
+    Recv: start
+    Recv: echo: External Reset
+    Recv: Marlin1.0.0
+    Recv: echo: Last Updated: Aug  6 2014 15:59:40 | Author: (Antonio castro, bq Hephestos)
+    Recv: Compiled: Aug  6 2014
+    Recv: echo: Free Memory: 3771  PlannerBufferBytes: 1232
+    Recv: echo:Hardcoded Default Settings Loaded
+    Recv: echo:Steps per unit:
+    Recv: echo:  M92 X80.00 Y80.00 Z4000.00 E100.47
+    Recv: echo:Maximum feedrates (mm/s):
+    Recv: echo:  M203 X250.00 Y250.00 Z3.30 E25.00
+    Recv: echo:Maximum Acceleration (mm/s2):
+    Recv: echo:  M201 X3000 Y3000 Z100 E10000
+    Recv: echo:Acceleration: S=acceleration, T=retract acceleration
+    Recv: echo:  M204 S1000.00 T1000.00
+    Recv: echo:Advanced variables: S=Min feedrate (mm/s), T=Min travel feedrate (mm/s), B=minimum segment time (ms), X=maximum XY jerk (mm/    s),  Z=maximum Z jerk (mm/s),  E=maximum E jerk (mm/s)
+    Recv: echo:  M205 S0.00 T0.00 B20000 X20.00 Z0.40 E5.00
+    Recv: echo:Home offset (mm):
+    Recv: echo:  M206 X0.00 Y0.00 Z0.00
+    Recv: echo:PID settings:
+    Recv: echo:   M301 P23.05 I2.00 D66.47
+    Send: M105
+    Send: M105
+    Recv: echo:SD init fail
+    Changing monitoring state from 'Connecting' to 'Closed'
+    Connection closed, closing down monitor
+
+you should try to increasing your Connection timeouts in the Settings. Open your Settings page and in the "Serial Connection" section modify the values for "Connection Timeout" and "Communication Timeout" and possibly also the others if that doesn't help on its own.

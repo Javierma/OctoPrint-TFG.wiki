@@ -64,7 +64,8 @@ Instead of going through a number of USB hubs trying to find one that actually w
 
 ## References and notes
 
-1. ATX12V Power Supply Design Guide, Intel Corporation, PDF document, [available here](http://www.formfactors.org/developer/specs/atx2_2.pdf)
-2. RAMPS 1.4 schematics and layout, [RepRapWiki](http://reprap.org/wiki/RAMPS_1.4)
-3. Arduino Mega 2560 specifications, see the section about Power, [Arduino website](http://arduino.cc/en/Main/arduinoBoardMega2560) 
-4. Raspberry Pi USB hub power discussion, [raspberrypi.org Forum](http://www.raspberrypi.org/forums/viewtopic.php?f=46&t=29696)
+1. ATX power supply to power RAMPS and RPi discussion, [RepRap forum](http://forums.reprap.org/read.php?13,331001) 
+2. ATX12V Power Supply Design Guide, Intel Corporation, PDF document, [available here](http://www.formfactors.org/developer/specs/atx2_2.pdf)
+3. RAMPS 1.4 schematics and layout, [RepRapWiki](http://reprap.org/wiki/RAMPS_1.4)
+4. Arduino Mega 2560 specifications, see the section about Power, [Arduino website](http://arduino.cc/en/Main/arduinoBoardMega2560) 
+5. Raspberry Pi USB hub power discussion, [raspberrypi.org Forum](http://www.raspberrypi.org/forums/viewtopic.php?f=46&t=29696)

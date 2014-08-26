@@ -1,0 +1,75 @@
+_Preliminary doc (I'll improve it and include schematics/diagrams/pictures progressively)_
+
+## Introduction
+
+### The idea
+
+Basically, if you are using the ubiquitous Arduino Mega 2560 + RAMPS 1.4 combo to interface with your printer hardware, and powering your setup with an ATX power supply, there is a simple way to switch on/off your printer with OctoPrint, without the need for any extra relays or electronic circuits.
+
+### The theory
+
+One of the motherboard connector pins of the ATX power supply is a power-on input (PS_ON#, green wire) which must be driven low to switch on (soft-start) the power supply. When this signal is returned high (it is pulled high internally in the ATX power supply itself) or left open the power supply switches off, except for the +5V standby (+5 VSB, purple wire) line which always supplies +5V to the motherboard as long as the power supply is electrically connected to a mains power source. BTW you can use this +5 VSB line to power a Raspberry Pi running Octoprint, which will in turn power the Arduino Mega 2560 through the USB interface (there are some caveats, see note at the bottom of this page).
+![ATX PSU motherboard power connector](https://github.com/AndrewBCN/RepRapImages/blob/master/mainboard_power_connector.png)
+The RAMPS 1.4 board provides a PS-ON pin which is controlled by one of the Arduino Mega 2560 pins. Connecting this pin to your ATX power supply PS_ON# input will allow OctoPrint to switch on/off (soft-start) the power supply by sending the appropriate code to the firmware running on the Arduino Mega 2560 - if the installed firmware is properly configured, of course.
+
+![Ramps 1.4 schematics Power section](https://github.com/AndrewBCN/RepRapImages/blob/master/RAMPS1.4-power.png)
+
+In this HOWTO, I'll provide the instructions to properly connect the ATX power supply to the RAMPS 1.4 board and configure the Arduino firmware and OctoPrint so that it's easy (and safe) to switch on/off your printer with OctoPrint.
+
+Note that for all this to work it is NOT necessary to make any internal changes to either the ATX power supply, your RAMPS board or your Raspberry Pi. All you need to do is to connect the proper wires and enable the correct options in the Arduino firmware and OctoPrint. In other words, the probability of smoke is low and you don't have to take out your soldering iron. But as always, the proper precautions must be taken, so ALWAYS SWITCH OFF ALL THE EQUIPMENT INVOLVED before working on it and, to be safe, physically disconnect your ATX power supply from the mains power outlet.
+
+## Step by step instructions
+
+### Before you start
+In case you are using an old ATX power supply, you may want to open its case (usually by just removing four screws) and use a vacuum cleaner to carefully clean its insides (**IMPORTANT**: make sure you have physically disconnected the PSU from the mains outlet, and allow at least 5 minutes for the internal capacitors to discharge before attempting to open it):
+
+![Very dirty old ATX PSU](https://github.com/AndrewBCN/RepRapImages/blob/master/dirty_atx_psu.png)
+
+You will also want to check that your ATX PSU can supply the required current for your RepRap printer and an adequate amount of current on the +5V Standby output. These power ratings can usually be found on a label on the PSU's side:
+
+![ATX PSU label](https://github.com/AndrewBCN/RepRapImages/blob/master/label_psu.png)
+
+What you want to check here:
+* +12V : 20A or more to be safe (24A in the PSU show above).
+* +5V SB : 1.5A or more (2A in the PSU shown above)
+
+Next, make a zero-load test of the PSU output voltages (I used a 47R 1/4w resistor between PS_ON# and GND to soft start the PSU).
+
+Finally, disconnect everything once again before wiring the PSU to the RAMPS board!
+
+### ATX PSU to RAMPS 1.4 wiring
+
+The PS_ON output header pin on the RAMPS board is located to the left of the reset button.
+![PS_ON output header pin](https://github.com/AndrewBCN/RepRapImages/blob/master/RAMPS1.4-fuse_layout.png)
+
+### ATX PSU to Raspberry Pi wiring
+**(optional, in case you are using a Raspberry Pi to run Octoprint)**
+
+### Configuring the firmware for the Arduino Mega 2560
+
+### Configuring OctoPrint and testing everything
+
+### Powering servos from the +5V from the ATX PSU
+
+Your RAMPS 1.4 board has connectors and can control up to 4 servos. However, you'll notice that the +5V trace that powers the servos on the RAMPS board is by default not connected to any power source. It just connects to the +5V input pin next to the PS_ON input pin. Using a jumper it is possible to connect it to the Vcc pin right next to it, but this will impose an additional load on the Arduino Mega 2560 power regulator, so imho it is better to connect it to the regular +5V from the ATX power supply.
+
+### Caveat concerning the Raspberry Pi A and early B versions
+
+The problem here is that the Raspberry Pi A and early B versions USB port(s) cannot supply enough current to reliably power an Arduino Mega 2560. This is a design flaw that was acknowledged by the Raspberry Foundation.
+
+The solution is very simple actually: if you are using a Raspberry Pi version A or early version B, **you must use a powered USB 2.0 hub** to connect to the Arduino Mega 2560 (and webcam, WiFi dongle, etc). You can still power your USB 2.0 hub from the ATX power supply +5 VSB, though, and even supply power to the Raspberry Pi from the powered USB hub itself (again with an extra caveat, see below), so in the end the result is almost the same.
+
+There are two caveats to powering the Raspberry Pi from a powered USB 2.0 hub:
+
+1. Some hubs will not supply power to their USB ports unless they detect that a USB device is indeed active on that port.
+2. Some hubs will _backfeed_ +5V on their USB master port, and you don't want that!
+
+Instead of going through a number of USB hubs trying to find one that actually works well with your Raspberry Pi setup, I suggest to use the [PiHub](http://www.raspberrypi.org/pihub-a-robust-powered-hub-for-your-pi/) and avoid any headaches. And yes, you can power the PiHub from the ATX PSU +5 VSB line.
+
+## References and notes
+
+1. ATX power supply to power RAMPS and RPi discussion, [RepRap forum](http://forums.reprap.org/read.php?13,331001) 
+2. ATX12V Power Supply Design Guide, Intel Corporation, PDF document, [available here](http://www.formfactors.org/developer/specs/atx2_2.pdf)
+3. RAMPS 1.4 documentation, schematics and layout, [RepRapWiki](http://reprap.org/wiki/RAMPS_1.4)
+4. Arduino Mega 2560 specifications, see the section about Power, [Arduino website](http://arduino.cc/en/Main/arduinoBoardMega2560) 
+5. Raspberry Pi USB hub power discussion, [raspberrypi.org Forum](http://www.raspberrypi.org/forums/viewtopic.php?f=46&t=29696)

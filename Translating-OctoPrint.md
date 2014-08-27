@@ -3,7 +3,7 @@ Starting with version `1.2.0-dev-120-g53e52c8` (current `devel` branch) OctoPrin
 * Keep whitespace like in the source, e.g. newlines
 * Keep/use HTML tags like in the source, e.g. `<strong>...</strong>`
 * Keep placeholders like `%(...)d`, `%(...)s` etc intact (just move them where they belong to in your target language, their names should hopefully be self explanatory -- if not please ask!)
-* Since OctoPrint is mostly targeted mostly at the hobby segment of users, use the informal version of your language (if it distinguishes between formal and informal for "you" etc) for now. I'll keep looking into if it's somehow possible to distinguish between a formal and an informal version of the language, but until I find a way to do this, OctoPrint will pretend to be the buddy of it's users ;)
+* Since OctoPrint is mostly targeted at the hobby segment of users, use the informal version of your language (if it distinguishes between formal and informal for "you" etc) for now. I'll keep looking into if it's somehow possible to distinguish between a formal and an informal version of the language, but until I find a way to do this, OctoPrint will pretend to be the buddy of it's users ;)
 
 ## Online
 

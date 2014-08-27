@@ -42,9 +42,8 @@ You might also want to take a look at the [Transifex client](http://docs.transif
 
     pip install transifex-client
 
-Then (from your OctoPrint source directory) initialize the client and set it up for use with OctoPrint's source:
+Then (from your OctoPrint source directory) initialize the client:
 
     tx init
-    tx set --auto-local --resource=octoprint.messages 'src/octoprint/translations/<lang>/LC_MESSAGES/messages.po' --source-lang en --source-file src /octoprint/translations/messages.pot --execute
 
 After that all `tx` commands will work (see `tx --help` or [the online help](http://docs.transifex.com/developer/client/) for how to use it).

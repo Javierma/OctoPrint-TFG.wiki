@@ -35,7 +35,9 @@ What you want to check here:
 * +12V : 20A or more to be safe (24A in the PSU show above).
 * +5V SB : 1.5A or more (2A in the PSU shown above)
 
-Next, make a zero-load test of the PSU output voltages (I used a 47R 1/4w resistor between PS_ON# and GND to soft start the PSU).
+Next, make a quick zero-load test of the PSU output voltages, first with the PSU in Standby mode to test the +5VSB output:
+
+And second, to test the regular +12V output (I used a 47R 1/4w resistor between PS_ON# and GND to soft start the PSU):
 
 Finally, disconnect everything once again before wiring the PSU to the RAMPS board!
 

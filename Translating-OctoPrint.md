@@ -2,7 +2,7 @@ Starting with version `1.2.0-dev-120-g53e52c8` (current `devel` branch) OctoPrin
 
 ## Online
 
-OctoPrint uses [Transifex](https://www.transifex.com/projects/p/octoprint) for allowing easy translations via a web frontend. If you want to add a new or improve on an existing language within OctoPrint and don't yet have an account, please [sign up](https://www.transifex.com/signup/contributor/) for a Transifex account first. After that, navigate to [OctoPrint's project page on Transifex](https://www.transifex.com/projects/p/octoprint). There you can either request the addition of a new language or -- by clicking on an existing one -- request to be added to that language's translation team. After your request has been accepted you'll be able to contribute translations :)
+OctoPrint uses [Transifex](https://www.transifex.com) for allowing easy translations via a web frontend. If you want to add a new or improve on an existing language within OctoPrint and don't yet have an account, please [sign up](https://www.transifex.com/signup/contributor/) for a Transifex account first. After that, navigate to [OctoPrint's project page on Transifex](https://www.transifex.com/projects/p/octoprint). There you can either request the addition of a new language or -- by clicking on an existing one -- request to be added to that language's translation team. After your request has been accepted you'll be able to contribute translations :)
 
 ## Locally via Github Pull Request
 

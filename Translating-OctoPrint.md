@@ -1,3 +1,45 @@
-# Translating OctoPrint
+Starting with version `1.2.0-dev-120-g53e52c8` (current `devel` branch) OctoPrint is ready for being translated into various languages. In order to contribute a translation you have basically two options.
 
-WIP, will be documented soon
+## Online
+
+OctoPrint uses [Transifex](https://www.transifex.com/projects/p/octoprint) for allowing easy translations via a web frontend. If you want to add a new or improve on an existing language within OctoPrint and don't yet have an account, please [sign up](https://www.transifex.com/signup/contributor/) for a Transifex account first. After that, navigate to [OctoPrint's project page on Transifex](https://www.transifex.com/projects/p/octoprint). There you can either request the addition of a new language or -- by clicking on an existing one -- request to be added to that language's translation team. After your request has been accepted you'll be able to contribute translations :)
+
+## Locally via Github Pull Request
+
+You can also contribute to OctoPrint's translations locally. You should be comfortable with editing [gettext PO files]() for that, since this is what OctoPrint uses. There exist various editors for comfortably editing these files (e.g. [Poedit](https://en.wikipedia.org/wiki/Poedit)), but you may also just use your preferred text editor.
+
+Start off by forking OctoPrint into your own Github account, then cloning that forked version and switching to the `devel` branch. The PO template file resides under `src/octoprint/translations/messages.pot`, each language's PO file can be found under `src/octoprint/translations/<language code>/LC_MESSAGES/messages.po`. Before starting on a translation you should always make sure that the PO template file is up to date and the PO files are updated accordingly. OctoPrint's `setup.py` script includes a couple of custom commands to help here. Using
+
+    python setup.py babel_refresh
+
+you can perform a fresh extraction of all translatable string from OctoPrint's source and update all PO files. 
+From there you can edit your language's translation. If it's not yet available, you can create it via
+
+    python setup.py babel_new --locale=<locale>
+
+You might want to check from time to time that everything looks fine. To do that, compile the translation into their MO and JS equivalents:
+
+    python setup.py babel_compile
+
+Then startup OctoPrint and take a look at your translation results. To request a specific locale to display the UI in, you may append the query parameter `l10n` with the desired locale to OctoPrint's URL, e.g.
+
+    http://localhost:5000/?l10n=de
+
+When you are done, `git add` the POT file and your translation:
+
+    git add src/octoprint/translations/messages.pot src/octoprint/translations/<locale>
+
+And commit your translation. You may then issue a pull request.
+
+### Transifex integration
+
+You might also want to take a look at the [Transifex client](http://docs.transifex.com/developer/client/) which integrates wonderfully with a fresh OctoPrint git checkout. You can install it via `pip`:
+
+    pip install transifex-client
+
+Then (from your OctoPrint source directory) initialize the client and set it up for use with OctoPrint's source:
+
+    tx init
+    tx set --auto-local --resource=octoprint.messages 'src/octoprint/translations/<lang>/LC_MESSAGES/messages.po' --source-lang en --source-file src /octoprint/translations/messages.pot --execute
+
+After that all `tx` commands will work (see `tx --help` or [the online help](http://docs.transifex.com/developer/client/) for how to use it).

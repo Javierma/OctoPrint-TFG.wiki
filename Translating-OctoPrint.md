@@ -1,4 +1,8 @@
-Starting with version `1.2.0-dev-120-g53e52c8` (current `devel` branch) OctoPrint is ready for being translated into various languages. In order to contribute a translation you have basically two options.
+Starting with version `1.2.0-dev-120-g53e52c8` (current `devel` branch) OctoPrint is ready for being translated into various languages. In order to contribute a translation you have basically two options, online and locally via Github pull request. In any case please always make sure to
+
+* keep whitespace like in the source, e.g. newlines
+* keep/use HTML tags like in the source, e.g. `<strong>...</strong>`
+* keep placeholders like `%(...)d`, `%(...)s` etc intact (just move them where they belong to in your target language, their names should hopefully be self explanatory -- if not please ask!)
 
 ## Online
 

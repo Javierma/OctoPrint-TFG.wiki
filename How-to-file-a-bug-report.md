@@ -24,9 +24,11 @@ Your bug report should **always follow this template**:
 
     4. Branch & Commit or Version:
 
-    5. Link to octoprint.log on gist.github.com or pastebin.com:
+    5. Printer model & used firmware incl. version
 
-    6. Link to contents of terminal tab on gist.github.com or pastebin.com:
+    6. Link to octoprint.log on gist.github.com or pastebin.com:
+
+    7. Link to contents of terminal tab on gist.github.com or pastebin.com:
 
 Your bug report should include **what you were doing** in the software when you encountered it, **what you were expecting** to happen and **what happened instead**.
 

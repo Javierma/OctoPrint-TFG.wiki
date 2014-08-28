@@ -36,10 +36,11 @@ What you want to check here:
 * +5V SB : 1.5A or more (2A in the PSU shown above)
 
 Next, make a quick zero-load test of the PSU output voltages, first with the PSU in Standby mode to test the +5VSB output:
-
+![ATX PSU +5VSB test](https://github.com/AndrewBCN/RepRapImages/blob/master/psu_5Vsb_test.png)
 And second, to test the regular +12V output (I used a 47R 1/4w resistor between PS_ON# and GND to soft start the PSU):
-
-Finally, disconnect everything once again before wiring the PSU to the RAMPS board!
+![ATX PSU 12V test](https://github.com/AndrewBCN/RepRapImages/blob/master/psu_12V_test.png)
+Notice how in the +5VSB test the fan is stopped since the PSU is in Standby mode, whereas in the +12V test the fan is spinning since the PSU has been soft-started.
+Finally, disconnect everything once again before wiring the ATX PSU to the RAMPS board!
 
 ### ATX PSU to RAMPS 1.4 wiring
 

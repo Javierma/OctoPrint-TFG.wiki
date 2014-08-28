@@ -63,9 +63,11 @@ You want to make sure your firmware implements the following two M-codes:
 and also that the ATX power supply functionality is enabled in the configuration file.
 
 I have checked the following firmwares:
+
 1. Marlin: 
 2. Repetier:
 3. Teacup:
+
 
 ### Configuring OctoPrint and testing everything
 

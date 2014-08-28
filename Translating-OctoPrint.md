@@ -52,11 +52,11 @@ After that all `tx` commands will work (see `tx --help` or [the online help](htt
 
 To pull the current translation of the locale you wish to translate, do
 
-   tx pull -l <locale>
+    tx pull -l <locale>
 
 Then edit your translation files either in your favourite text editor or with something like Poedit. Check if everything looks good (see above). If yes, push your changes:
 
-   tx push -l <locale>
+    tx push -l <locale>
 
 No need to issue a pull request, your changes will automatically be integrated into OctoPrint the next time the language files are updated by me.
 

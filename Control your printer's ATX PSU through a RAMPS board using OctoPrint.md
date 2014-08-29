@@ -58,13 +58,17 @@ The PS_ON output header pin on the RAMPS board is located to the left of the res
 ### Configuring the firmware for the Arduino Mega 2560
 
 You want to make sure your firmware implements the following two M-codes:
+
 * `M80` - Turn on Power Supply
 * `M81` - Turn off Power Supply
+
 and also that the ATX power supply functionality is enabled in the configuration file.
 
 I have checked the following firmwares:
 
-1. Marlin: 
+1. Marlin: fully supports ATX power supply control functionality.
+In Configuration.h make sure you have:
+`#define POWER_SUPPLY 1`
 2. Repetier:
 3. Teacup:
 
@@ -73,7 +77,7 @@ I have checked the following firmwares:
 
 ### Powering servos from the +5V from the ATX PSU
 
-Your RAMPS 1.4 board has connectors and can control up to 4 servos. However, you'll notice that the +5V trace that powers the servos on the RAMPS board is by default not connected to any power source. It just connects to the +5V input pin next to the PS_ON input pin. Using a jumper it is possible to connect it to the Vcc pin right next to it, but this will impose an additional load on the Arduino Mega 2560 power regulator, so imho it is better to connect it to the regular +5V from the ATX power supply.
+Your RAMPS 1.4 board has connectors for and can control up to 4 servos. However, you'll notice that the +5V trace that powers the servos on the RAMPS board is by default not connected to any power source. It just connects to the +5V input pin next to the PS_ON input pin. Using a jumper it is possible to connect it to the Vcc pin right next to it, but this will impose an additional load on the Arduino Mega 2560 power regulator, so imho it is better to connect it to the regular +5V from the ATX power supply.
 
 ### Caveat concerning the Raspberry Pi A and early B versions
 

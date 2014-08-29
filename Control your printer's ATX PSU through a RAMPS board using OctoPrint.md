@@ -64,13 +64,13 @@ You want to make sure your firmware implements the following two M-codes:
 
 and also that the ATX power supply functionality is enabled in the configuration file.
 
-I have checked the following firmwares:
+I have checked the following firmwares (by checking GitHub sources):
 
 1. Marlin: fully supports ATX power supply control functionality.
 In Configuration.h make sure you have:
 `#define POWER_SUPPLY 1`
-2. Repetier:
-3. Teacup:
+2. Repetier-firmware: fully supports ATX power supply control functionality, enabled by default in Configuration.h.
+3. Teacup: as far as I can tell, does not support ATX power supply control functionality (M80/M81 M-codes not parsed).
 
 
 ### Configuring OctoPrint and testing everything

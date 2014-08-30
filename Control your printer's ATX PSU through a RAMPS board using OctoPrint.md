@@ -110,7 +110,7 @@ This is the easiest part. Just edit your OctoPrint configuration file, adding th
 
 Restart OctoPrint to reload the configuration file and under the Control tab you should see something like this:
 
-
+![Control tab with ATX PSU Power Control options](https://github.com/AndrewBCN/RepRapImages/blob/master/control_tab.png)
 
 ### Powering servos from the +5V from the ATX PSU
 

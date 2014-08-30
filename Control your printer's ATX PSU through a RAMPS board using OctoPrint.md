@@ -78,13 +78,13 @@ Both Marlin and Repetier allow you to decide whether the PSU should be soft-star
 
 This is the easiest part. Just edit your OctoPrint configuration file, adding the following lines to the `controls` section:
 
-       - name: ATX Power Supply Control
+       - name: PSU Control
          type: section
          children:
            - name: Power On
              type: command
              command: M80
-           - name: Power Off
+           - name: Standby
              type: command
              command: M81
 

@@ -12,6 +12,8 @@ _Preliminary doc (I'll improve it and include schematics/diagrams/pictures progr
 
 [References and notes](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#references-and-notes)
 
+***
+
 ## Introduction
 
 ### The idea
@@ -31,6 +33,8 @@ The RAMPS 1.4 board provides a PS-ON pin which is controlled by one of the Ardui
 In this HOWTO, I'll provide the instructions to properly connect the ATX power supply to the RAMPS 1.4 board and configure the Arduino firmware and OctoPrint so that it's easy (and safe) to switch on/off your printer with OctoPrint.
 
 Note that for all this to work it is NOT necessary to make any internal changes to either the ATX power supply, your RAMPS board or your Raspberry Pi. All you need to do is to connect the proper wires and enable the correct options in the Arduino firmware and OctoPrint. In other words, the probability of smoke is low and you don't have to take out your soldering iron. But as always, the proper precautions must be taken, so ALWAYS SWITCH OFF ALL THE EQUIPMENT INVOLVED before working on it and, to be safe, physically disconnect your ATX power supply from the mains power outlet.
+
+***
 
 ## Step by step instructions
 
@@ -121,6 +125,8 @@ There are two caveats to powering the Raspberry Pi from a powered USB 2.0 hub:
 2. Some hubs will _backfeed_ +5V on their USB master port, and you don't want that!
 
 Instead of going through a number of USB hubs trying to find one that actually works well with your Raspberry Pi setup, I suggest to use the [PiHub](http://www.raspberrypi.org/pihub-a-robust-powered-hub-for-your-pi/) and avoid any headaches. And yes, you can power the PiHub from the ATX PSU +5 VSB line.
+
+***
 
 ## References and notes
 

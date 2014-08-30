@@ -3,7 +3,9 @@ _Preliminary doc (I'll improve it and include schematics/diagrams/pictures progr
 [Introduction](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#introduction)
 * [The idea]([Introduction](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#the-idea))
 * [The theory]([Introduction](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#the-theory))
+
 [Step by step instructions](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#step-by-step-instructions)
+* [Before you start](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#before-you-start)
 
 ## Introduction
 

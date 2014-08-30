@@ -79,6 +79,13 @@ The next step then, is wiring the PS-ON output of the RAMPS board to the PS_ON# 
 
 ![RAMPS to ATX control connection](https://github.com/AndrewBCN/RepRapImages/blob/master/ramps_to_atx.png)
 
+Finally, I used a terminal block strip to connect the red and black wires to their corresponding wires from the ATX power supply:
+
+![Using a terminal block strip to connect RAMPS and ATX PSU](https://github.com/AndrewBCN/RepRapImages/blob/master/ramps_to_atx2.png)
+
+Notice the braided yellow and black cables coming from the ATX power supply, carrying +12V and Gnd respectively. The Gnd connection between the RAMPS board and the ATX power supply is essential as it's also used by the power control circuitry.
+I connected the +12V and Gnd directly to the RAMPS board rather than going through the terminal block strip. Braiding cables is of course optional but it does result in neater looks for the whole setup! 
+
 ### ATX PSU to Raspberry Pi wiring
 **(optional, in case you are using a Raspberry Pi to run Octoprint)**
 

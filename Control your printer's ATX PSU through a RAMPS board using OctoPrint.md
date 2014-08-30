@@ -72,8 +72,24 @@ In Configuration.h make sure you have:
 2. Repetier-firmware: fully supports ATX power supply control functionality, enabled by default in Configuration.h.
 3. Teacup: as far as I can tell, does not support ATX power supply control functionality (M80/M81 M-codes not parsed).
 
+Both Marlin and Repetier allow you to decide whether the PSU should be soft-started or put/left in Standby mode when the Arduino is reset/powered on (see the source code for details). By default both firmwares will soft-start the PSU automatically.
 
 ### Configuring OctoPrint and testing everything
+
+This is the easiest part. Just edit your OctoPrint configuration file, adding the following lines to the `controls` section:
+  - name: ATX Power Supply Control
+    type: section
+    children:
+      - name: Power On
+        type: command
+        command: M80
+      - name: Power Off
+        type: command
+        command: M81
+
+Restart OctoPrint to reload the configuration file and under the Control tab you should see something like this:
+
+
 
 ### Powering servos from the +5V from the ATX PSU
 

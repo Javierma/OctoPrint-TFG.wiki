@@ -92,6 +92,13 @@ I connected the +12V and Gnd directly to the RAMPS board rather than going throu
 ### ATX PSU to Raspberry Pi wiring
 **(optional, in case you are using a Raspberry Pi to run Octoprint)**
 
+A mentioned above, the ATX power supply has a +5VSB (+5V Standby) output available which we can use to power our Raspberry Pi.
+We only need to connect the +5VSB (purple) and one of the Gnd (black) wires from the ATX power supply to our terminal block strip, and connect the terminal block strip to a Micro USB male connector which we'll use to power the Raspberry Pi:
+
+(picture placeholder)
+
+Notice that in Standby mode our ATX power supply will provide +5V to the Raspberry Pi and _also indirectly to the Arduino/RAMPS/LCD combo_. When the ATX power supply is soft-started and provides +12V to the RAMPS board, the Arduino automatically switches its power supply from the USB port to its internal regulator which will draw current from the RAMPS board (12V - diode drop).
+
 ### Configuring the firmware
 
 You want to make sure the firmware you are using implements the following two M-codes:

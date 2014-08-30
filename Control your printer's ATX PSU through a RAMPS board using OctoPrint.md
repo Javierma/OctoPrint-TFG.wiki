@@ -6,6 +6,10 @@ _Preliminary doc (I'll improve it and include schematics/diagrams/pictures progr
 
 [Step by step instructions](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#step-by-step-instructions)
 * [Before you start](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#before-you-start)
+* [ATX PSU to RAMPS 1.4 wiring](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#atx-psu-to-ramps-14-wiring)
+* [ATX PSU to Raspberry Pi 1.4 wiring (optional)](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#atx-psu-to-raspberry-pi-wiring)
+
+[References and notes](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#references-and-notes)
 
 ## Introduction
 

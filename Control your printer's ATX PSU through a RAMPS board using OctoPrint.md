@@ -69,7 +69,14 @@ Finally, disconnect everything once again before wiring the ATX PSU to the RAMPS
 ### ATX PSU to RAMPS 1.4 wiring
 
 The PS_ON output header pin on the RAMPS board is located to the left of the reset button.
+
 ![PS_ON output header pin](https://github.com/AndrewBCN/RepRapImages/blob/master/RAMPS1.4-fuse_layout.png)
+
+The two pin connector here carries:
+1. Red wire: +5V from the ATX power supply to the RAMPS board for the servos ([see below](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#powering-servos-from-the-5v-from-the-atx-psu)).
+2. Black wire: PS_ON active low signal from the RAMPS board to the ATX power supply.
+
+![RAMPS to ATX control connection](https://github.com/AndrewBCN/RepRapImages/blob/master/ramps_to_atx.png)
 
 ### ATX PSU to Raspberry Pi wiring
 **(optional, in case you are using a Raspberry Pi to run Octoprint)**

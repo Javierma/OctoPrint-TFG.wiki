@@ -1,18 +1,19 @@
 _Preliminary doc (I'll improve it and include schematics/diagrams/pictures progressively)_
 
-[Introduction](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#introduction)
+[**Introduction**](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#introduction)
 * [The idea]([Introduction](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#the-idea))
 * [The theory]([Introduction](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#the-theory))
 
-[Step by step instructions](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#step-by-step-instructions)
+[**Step by step instructions**](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#step-by-step-instructions)
 * [Before you start](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#before-you-start)
 * [ATX PSU to RAMPS 1.4 wiring](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#atx-psu-to-ramps-14-wiring)
 * [ATX PSU to Raspberry Pi 1.4 wiring (optional)](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#atx-psu-to-raspberry-pi-wiring)
 * [Configuring the firmware](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#configuring-the-firmware)
 * [Configuring OctoPrint and testing everything](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#configuring-octoprint-and-testing-everything)
 * [Powering servos from the +5V from the ATX PSU](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#powering-servos-from-the-5v-from-the-atx-psu)
+* [Caveat concerning the Raspberry Pi A and early B versions](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#caveat-concerning-the-raspberry-pi-a-and-early-b-versions)
 
-[References and notes](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#references-and-notes)
+[**References and notes**](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#references-and-notes)
 
 ***
 

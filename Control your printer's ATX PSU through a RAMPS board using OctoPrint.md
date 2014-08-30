@@ -83,6 +83,11 @@ Finally, I used a terminal block strip to connect the red and black wires to the
 
 ![Using a terminal block strip to connect RAMPS and ATX PSU](https://github.com/AndrewBCN/RepRapImages/blob/master/ramps_to_atx2.png)
 
+In summary, at the terminal block strip we have:
+
+1. Red (+5V) from ATX power supply connects to red (+5V for servos) from the RAMPS board.
+2. Green (PS_ON# active low input) from ATX power supply connects to black (PS-ON output) from the RAMPS board
+
 Notice the braided yellow and black cables coming from the ATX power supply, carrying +12V and Gnd respectively. The Gnd connection between the RAMPS board and the ATX power supply is essential as it's also used by the power control circuitry.
 I connected the +12V and Gnd directly to the RAMPS board rather than going through the terminal block strip. Braiding cables is of course optional but it does result in neater looks for the whole setup! 
 

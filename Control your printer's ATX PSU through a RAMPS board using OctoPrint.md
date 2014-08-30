@@ -154,6 +154,8 @@ There are two caveats to powering the Raspberry Pi from a powered USB 2.0 hub:
 
 Instead of going through a number of USB hubs trying to find one that actually works well with your Raspberry Pi setup, I suggest to use the [PiHub](http://www.raspberrypi.org/pihub-a-robust-powered-hub-for-your-pi/) and avoid any headaches. And yes, you can power the PiHub from the ATX PSU +5 VSB line.
 
+Last but not least, I have to make a special note (as an engineer - I am in no way associated with the Raspberry Pi Foundation or any company that distributes Raspberry Pi related products) for the just-launched Raspberry Pi B+: it has four USB 2.0  ports and its power distribution circuitry has been entirely revised and upgraded. Imho it is much better suited for OctoPrint server use than all earlier Raspberry Pi versions.
+
 ***
 
 ## References and notes

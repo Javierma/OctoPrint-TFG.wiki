@@ -8,6 +8,7 @@ _Preliminary doc (I'll improve it and include schematics/diagrams/pictures progr
 * [Before you start](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#before-you-start)
 * [ATX PSU to RAMPS 1.4 wiring](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#atx-psu-to-ramps-14-wiring)
 * [ATX PSU to Raspberry Pi 1.4 wiring (optional)](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#atx-psu-to-raspberry-pi-wiring)
+* [Configuring the firmware](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#configuring-the-firmware)
 
 [References and notes](https://github.com/foosel/OctoPrint/wiki/Control-your-printer's-ATX-PSU-through-a-RAMPS-board-using-OctoPrint#references-and-notes)
 
@@ -66,9 +67,9 @@ The PS_ON output header pin on the RAMPS board is located to the left of the res
 ### ATX PSU to Raspberry Pi wiring
 **(optional, in case you are using a Raspberry Pi to run Octoprint)**
 
-### Configuring the firmware for the Arduino Mega 2560
+### Configuring the firmware
 
-You want to make sure your firmware implements the following two M-codes:
+You want to make sure the firmware you are using implements the following two M-codes:
 
 * `M80` - Turn on Power Supply
 * `M81` - Turn off Power Supply

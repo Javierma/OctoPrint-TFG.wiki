@@ -18,7 +18,8 @@ Start off by forking OctoPrint into your own Github account, then cloning that f
 
 In order to refresh the pot file you must run
 
-    pip install babel
+    sudo pip install babel
+    sudo pip install po2json
 
 The PO template file resides under `src/octoprint/translations/messages.pot`, each language's PO file can be found under `src/octoprint/translations/<language code>/LC_MESSAGES/messages.po`. Before starting on a translation you should always make sure that the PO template file is up to date and the PO files are updated accordingly, so always do a `git pull` first, then make sure the resources are really up to date. OctoPrint's `setup.py` script includes a couple of custom commands to help here. Using
 

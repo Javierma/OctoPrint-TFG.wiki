@@ -2,7 +2,7 @@
 
 [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
 
-
+[I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
 
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint
 

@@ -1,3 +1,7 @@
+1. [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
+
+2. 
+
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint
 
 This is normal Unix/Linux behaviour. Only processes started by the user root are allowed to bind to ports below 1024.

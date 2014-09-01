@@ -14,6 +14,8 @@
 
 [How can I change the webcam resolution on OctoPi?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-change-the-webcam-resolution-on-octopi)
 
+[Changes in OctoPrint are not reflected on the UI](https://github.com/foosel/OctoPrint/wiki/FAQ#changes-in-octoprint-are-not-reflected-on-the-ui)
+
 ****
 
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint

@@ -6,7 +6,7 @@
 
 [Does OctoPrint support Makerbot printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-printers)
 
-
+[I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
 
 ****
 

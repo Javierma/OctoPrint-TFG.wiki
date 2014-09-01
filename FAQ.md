@@ -8,6 +8,8 @@
 
 [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
 
+[H](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
+
 ****
 
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint

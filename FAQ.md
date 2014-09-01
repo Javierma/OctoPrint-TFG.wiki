@@ -1,6 +1,8 @@
-1. [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
+[Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
 
-2. 
+[Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
+
+
 
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint
 

@@ -4,6 +4,12 @@
 
 [I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
 
+[Does OctoPrint support Makerbot printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-printers)
+
+
+
+****
+
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint
 
 This is normal Unix/Linux behaviour. Only processes started by the user root are allowed to bind to ports below 1024.

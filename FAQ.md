@@ -16,6 +16,8 @@
 
 [Changes in OctoPrint are not reflected on the UI](https://github.com/foosel/OctoPrint/wiki/FAQ#changes-in-octoprint-are-not-reflected-on-the-ui)
 
+[OctoPrint can't connect to my printer, it always aborts connecting right at the beginning](https://github.com/foosel/OctoPrint/wiki/FAQ#octoprint-cant-connect-to-my-printer-it-always-aborts-connecting-right-at-the-beginning)
+
 ****
 
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint

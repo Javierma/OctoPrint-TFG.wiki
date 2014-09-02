@@ -1,3 +1,4 @@
+[//]: # (This is a comment that will not be included in the HTML output)
 [//]: # (If you add another FAQ please don't forget to add a link to it in the index)
 
 [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)

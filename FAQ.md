@@ -1,3 +1,5 @@
+[//]: # (If you add another FAQ please don't forget to add a link to it in the index)
+
 [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
 
 [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)

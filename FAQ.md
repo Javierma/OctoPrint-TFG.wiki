@@ -150,11 +150,15 @@ The file will look something like this:
 #camera_raspi_options="-fps 10"
 ```
 
-You can edit your camera's resolution and the refresh rate either via `camera_usb_options` (if it's an USB webcam) or `camera_raspi_options` (if it's the Raspberry Pi camera module). Just change the `-r` parameter to something different supported by your camera and remove the `#` in front of the line. You can find the list of available options for USB webcams and the RaspiCam (they are different!) [on the `mjpg_streamer` configuration page in the wiki](https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration).
+You can edit your camera's resolution and the refresh rate either via `camera_usb_options` (if it's an USB webcam) or `camera_raspi_options` (if it's the Raspberry Pi camera module). Just change the `-r` parameter to something different supported by your camera (`-r <width>x<height>`) and remove the `#` in front of the line or -- if you are running the RaspiCam -- add `-x <width> -y <height>` to the `camera_raspi_options` line and again remove the `#` in front of it. You can find the list of available options for USB webcams and the RaspiCam (they are different!) [on the `mjpg_streamer` configuration page in the wiki](https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration).
 
 An example for setting your USB webcam to 1280x720 px resolution and 20 frames per second would e.g. be this line:
 
     camera_usb_options="-r 1280x720 -f 20"
+
+An example for setting your RaspiCam to the same parameters would be this line:
+
+    camera_raspi_options="-x 1280 -y 720 -fps 20"
 
 Take note of the missing `#` in front!
 

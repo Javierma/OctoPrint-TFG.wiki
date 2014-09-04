@@ -83,7 +83,7 @@ For OctoPi < 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `~/oprint/bin/pip -r requirements.txt`
+3. `~/oprint/bin/pip install -r requirements.txt`
 4. `sudo reboot` (**This will reboot your Pi!**)
 
 ----
@@ -103,7 +103,7 @@ For OctoPi < 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git checkout devel && git pull`
-3. `~/oprint/bin/pip -r requirements.txt`
+3. `~/oprint/bin/pip install -r requirements.txt`
 4. `sudo reboot` (**This will reboot your Pi!**)
 
 To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).

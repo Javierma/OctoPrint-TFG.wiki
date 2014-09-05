@@ -19,7 +19,7 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 ***
 
-# Preliminary baudrate discussion
+### Preliminary baudrate discussion
 
 Arduino boards in general support a maximum baudrate of 250000 i.e. serial transfer rates of approximately 25 kilobytes per second. And as it happens, because of the way the serial clocks are generated on the AVR microprocessors, 250000 baud suffers from much less jitter than 115200 baud.
 
@@ -40,7 +40,7 @@ If you insist on using an outdated version of Raspbian, then by all means you mu
 
 Just to be clear: _this patching procedure is not required for any version of Raspbian later than August 2014_.
 
-# Basic setup
+### Basic setup
 
 For the basic package you'll need Python 2.7 (should be installed by default) and pip. OctoPrint's dependencies will be installed by the `setup.py` script:  
 

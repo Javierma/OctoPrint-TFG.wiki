@@ -51,7 +51,7 @@ Another way of doing this is to use a service such as [ngrok](https://ngrok.com)
 
 No, not out of the box. Makerbot talks s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and thanks to the closed source firmware also do not have any means to otherwise determine how to talk to those printers.
 
-My suggestion is, if you want to use OctoPrint with a Makerbot printer you either try to figure out how to put some open firmware like Marlin on it, switch to an opensource printer (I can highly recommend the Ultimaker) or -- if you are able to and have the time -- contribute a working alternative communication layer (I'd be happy to lend a helping hand in this).
+My suggestion is, if you want to use OctoPrint with a Makerbot printer you either try to figure out how to put some open firmware like Marlin on it, switch to an opensource printer (those have way better community support too) or -- if you are able to and have the time -- contribute a working alternative communication layer (I'd be happy to lend a helping hand in this).
 
 ----
 

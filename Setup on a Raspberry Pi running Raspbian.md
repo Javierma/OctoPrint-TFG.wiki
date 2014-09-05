@@ -6,7 +6,7 @@
 
 ***
 
-**Important:** This guide expects you to have a more than basic grasp of the Linux command line. In order to follow it you'll need to know
+**Important:** This guide expects you to have a more than basic grasp of the Linux command line. In order to follow it you'll need to know:
 
   * how to issue commands on the shell,
   * how to edit a text file from the command line,

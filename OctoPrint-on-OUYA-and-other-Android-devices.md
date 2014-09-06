@@ -7,5 +7,6 @@ _Note: preliminary documentation, please contribute!_
 5. [Further Instructions for OctoPrint Installation](http://pastebin.com/PH3Wzv7a)
 6. Enjoy great OUYA games, and 3D-print in the background at the same time!
 
-  * suggested by [heri16](https://github.com/heri16) for other Android Devices
+**Other Android Devices**
+Suggested by [heri16](https://github.com/heri16) for other Android Devices
      * Use [BotBrew Python](http://www.hackcommunity.com/Thread-Run-Python-On-Your-Android) or 

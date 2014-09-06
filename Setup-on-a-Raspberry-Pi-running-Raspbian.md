@@ -25,7 +25,7 @@ Arduino boards in general support a maximum baudrate of 250000 i.e. serial trans
 
 In other words it's faster and safer to use 250000 baud vs. 115200 baud. But _there is a catch_: the Raspberry Pi must also support 250000, and that depends on the Linux distribution you are using on your RPi.
 
-Now, the latest Raspbian Wheezy image available from the Raspberry Foundation - as of August 2014 - supports 250000 baud out-of-the-box. **So, _if you are using an up-to-date version of Raspbian_, just go ahead and use 250000 baud.**
+Now, the latest Raspbian Wheezy image available from the Raspberry Foundation - dated 2014-06-20 - supports 250000 baud out-of-the-box. **So, _if you are using an up-to-date version of Raspbian_, just go ahead and use 250000 baud.**
 
 If you happen to be using an older version of Raspbian and can't update for some reason, then by all means you must use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud. Or you can manually patch PySerial to get 250000 baud:
 
@@ -38,7 +38,7 @@ If you happen to be using an older version of Raspbian and can't update for some
     python setup.py build
     sudo python setup.py install
 
-Just to be clear: _this patching procedure is not required for any version of Raspbian later than August 2014_.
+Just to be clear: _this patching procedure is not required for any version of Raspbian later than 2014-06-20 (June 2014)_.
 
 ### Basic setup
 

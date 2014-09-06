@@ -19,7 +19,7 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 ***
 
-### 250000 baudrate OctoPrint support on a Raspberry Pi running Raspbian
+**OctoPrint support for 250000 baudrate on a Raspberry Pi running Raspbian**
 
 In this guide, it is assumed you are going to be using the latest version of Raspbian available from the Raspberry Foundation. In any case, please check this [OctoPrint wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian) for a detailed discussion about this issue.
 

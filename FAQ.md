@@ -57,14 +57,14 @@ My suggestion is, if you want to use OctoPrint with a Makerbot printer you eithe
 
 ### I can't get OctoPrint to connect to my printer
 
-First of all make sure that you are trying to connect at the correct port and baudrate. You might also want to try another host software like Printrun to make sure it is really OctoPrint that is causing the issue and not e.g. your printer. If you see something like `Recv: ?+??Qj????)???Rj??Q??.V????????` when trying to connect, you probably are trying the wrong baudrate.
+First of all make sure that you are trying to connect with correct port and baudrate settings. You might also want to try another host software like Printrun to make sure it is really OctoPrint that is causing the issue and not e.g. your printer. If you see something like `Recv: ?+??Qj????)???Rj??Q??.V????????` when trying to connect, you probably are trying the wrong baudrate.
 
-If you are running OctoPrint on a linux machine it is highly likely that you won't be able to connect at 250000 baud out of the box. The reason is that a lot of Linux distributions (including early versions of Raspbian) still provide a PySerial version (which is used by OctoPrint to connect to your printer) that doesn't support 250000 baud (which isn't a "standard" baudrate so to say). You have two options to solve this for yourself:
+If you are running OctoPrint on a Linux machine it is possible that you won't be able to connect at 250000 baud out of the box. The reason is that a few Linux distributions (including older versions of Raspbian) still provide a PySerial version (which is used by OctoPrint to connect to your printer) that doesn't support 250000 baud (which isn't a "standard" baudrate so to say). You have two options to solve this for yourself:
 
 1. You can either reflash your printer to a firmware using a standard baudrate like 115200 (Hint: if you are running an Ultimaker and use Cura for slicing, such a firmware image can be found in `Cura/resources/firmware/` in your Cura installation folder).
 2. You can patch the PySerial that is used by OctoPrint. For the latter please take a look at [this post to the Mailinglist](https://groups.google.com/forum/#!msg/ultimaker/yJ7np88PLQ8/E2N45CMYWrQJ).
 
-Note that - as of August 2014 - the Raspbian Wheezy image available from the Raspberry Pi Foundation supports 250000 baud out-of-the-box.
+Note that - as of September 2014 - the Raspbian Wheezy image available from the Raspberry Pi Foundation (dated 2014-06-20) supports 250000 baud out-of-the-box.
 
 ----
 

@@ -6,7 +6,7 @@ Arduino boards in general support a maximum baudrate of 250000 i.e. serial trans
 
 In other words it's faster and safer to use 250000 baud vs. 115200 baud. But _there is a catch_: the Raspberry Pi must also support 250000, and that depends on the Linux distribution you are using on your RPi.
 
-Now, the latest Raspbian Wheezy image available from the Raspberry Foundation - dated 2014-06-20 - supports 250000 baud out-of-the-box. **So, _if you are using an up-to-date version of Raspbian_, just go ahead and use 250000 baud.**
+Now, the latest (as of September 2014) Raspbian Wheezy image available from the Raspberry Foundation - dated 2014-06-20 - supports 250000 baud out-of-the-box. **So, _if you are using an up-to-date version of Raspbian_, just go ahead and use 250000 baud.** It's as simple as that!
 
 ### Older versions of Raspbian
 

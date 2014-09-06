@@ -14,14 +14,7 @@ Tested and works
   * tested by [ram00n](http://www.89grad.ch/wir/team/), OctoPi, default firmware (Marlin?) with baudrate of 250000 and [RaspiCam](http://www.raspberrypi.org/camera) (Januar 12, 2014)
 * Portabee (http://portabee3dprinter.com)
   * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto). 
-     1. [Root OUYA Android in minutes](http://forum.xda-developers.com/showpost.php?p=41412675&postcount=8)
-     2. [Pair Bluetooth Keyboard, or Install a Terminal On-screen Keyboard](http://d-h.st/iOK)
-     3. [Download special Ubuntu-ARM 12.04 virtual-jail image (small), and extract ubuntu.img to /sdcard/ubuntu](http://sourceforge.net/projects/linuxonandroid/files/Ubuntu/12.04/small/)
-     4. [Install Complete-Linux-Installer APK, and click Launch Ubuntu button](http://linuxonandroid.org/downloads/) 
-     5. [Further Instructions for OctoPrint Installation, click here](http://pastebin.com/PH3Wzv7a)
-     6. Enjoy great OUYA games, and 3D-print in the background at the same time!
-  * suggested by [heri16](https://github.com/heri16) for other Android Devices
-     * Use [BotBrew Python](http://www.hackcommunity.com/Thread-Run-Python-On-Your-Android) or [Scriptset](http://forum.xda-developers.com/showthread.php?t=1444792)
+[Scriptset](http://forum.xda-developers.com/showthread.php?t=1444792)
 * Prusa i2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
   * tested by [Majkl](https://github.com/majklovec), Raspberry Pi under Raspbian, Marlin firmware on Gen7 with baudrate of 230400 & 250000

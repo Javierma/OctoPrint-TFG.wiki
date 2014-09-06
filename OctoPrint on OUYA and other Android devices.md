@@ -10,4 +10,5 @@ _Note: preliminary documentation, please contribute!_
 **Other Android Devices**
 
 Suggested by [heri16](https://github.com/heri16) for other Android Devices
-* Use [BotBrew Python](http://www.hackcommunity.com/Thread-Run-Python-On-Your-Android)
+* Use [BotBrew Python](http://www.hackcommunity.com/Thread-Run-Python-On-Your-Android) or  
+[Scriptset](http://forum.xda-developers.com/showthread.php?t=1444792).

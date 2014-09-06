@@ -12,8 +12,6 @@ Tested and works
   * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200.
 * Ultimaker2
   * tested by [ram00n](http://www.89grad.ch/wir/team/), OctoPi, default firmware (Marlin?) with baudrate of 250000 and [RaspiCam](http://www.raspberrypi.org/camera) (Januar 12, 2014)
-* Portabee
-  * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto).
 * Prusa i2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
   * tested by [Majkl](https://github.com/majklovec), Raspberry Pi under Raspbian, Marlin firmware on Gen7 with baudrate of 230400 & 250000
@@ -64,6 +62,8 @@ Tested and works
    * tested by [adambyram](https://github.com/adambyram).
    * RAMBo board running Marlin
    * Raspberry Pi w/ Raspbian @ 115200 baud
+* Portabee
+  * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto).
 * [SmoothieBoard](http://smoothieware.org/smoothieboard) on [Aluminatus](http://trinitylabs.com/pages/aluminatus-overview)
    * tested by [arthurwolf](https://github.com/arthurwolf/)
    * Smoothieboard, Smoothie firmware
@@ -82,9 +82,8 @@ Tested and works
     * Debian Wheezy x32 on an old netbook.
 * Mendel90
    * tested by [Learn3DP](https://github.com/Learn3DP), Raspberry Pi under Raspian, Marlin Firmware on a Melzi board with baudrate set to AUTO (250000), through the chrome web browser on an iPad Mini
-* [Makibox A6](http://makibox.com/)
-   * running, 
-   * but there is a problem relating the "Motors off" button in OctoPrint when using a Makibox with a firmware versions below [2013-06-21](https://bitbucket.org/makible/makibox-firmware/issue/1/m18-is-not-recognized) (Betas and Preproduction units): The "Motors off"-button in in OctoPrint sends the g-code command 'M18' which is not supported by the old versions of the Makiboxs firmware. Instead the old Makibox firmware accepts only the g-code command 'M84' - which is used for the 'Motors off' button in pronterface etc. - for doing the 'Motors off' stuff. Workaround: Update your MakiBox-[firmware](https://bitbucket.org/makible/makibox-firmware) or manually add an additional "Motors off" button (see description in section) and connect it with the g-code command 'M84'.  
+* Makibox A6
+   * running, but there is a problem with the "Motors off" button in OctoPrint when using a Makibox with firmware versions below [2013-06-21](https://bitbucket.org/makible/makibox-firmware/issue/1/m18-is-not-recognized) (Betas and Preproduction units): The "Motors off"-button in in OctoPrint sends the g-code command 'M18' which is not supported by the old versions of the Makiboxs firmware. Instead the old Makibox firmware accepts only the g-code command 'M84' - which is used for the 'Motors off' button in pronterface etc. - for doing the 'Motors off' stuff. Workaround: Update your MakiBox-[firmware](https://bitbucket.org/makible/makibox-firmware) or manually add an additional "Motors off" button (see description in section) and connect it with the g-code command 'M84'.  
    * tested by [hp-bioing](https://github.com/hp-bioing) and [justM4D](https://github.com/justM4D).
 * PolyPrinter
    * Raspberry Pi under Raspian, Marlin Firmware (custom) with baudrate of 250000 (auto). Webcam is working after a bit of work. (Tested at [Dallas Makerspace](dallasmakerspace.org) by wpetefish and digitalw00t)
@@ -97,9 +96,9 @@ Tested and works
 * Velleman K8200
   * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, stock Marlin firmware with baudrate of 250000 out of the box.
 * 3DRAG
-  * tested by [neurohide], works flawlessly using RPi,stock firmware. Baudrate 250000, movement speed  x,y,z:4800,4800,200,90,extruder:90.
+  * tested by [neurohide], works flawlessly using RPi,stock firmware. Baudrate 250000.
 * [3DR Reprap] (http://richrap.blogspot.com/2013/07/3dr-reprap-delta-printer-part-1-release.html)
-  * tested by [Sniglet](mike@millertwinracing.com), works great using RPi, reprapdiscount.com RUMBA, 250000 baud, Marlin - ErikZalm fork, esteps (51.34,51.34,51.34,800) ZHome 185.0, Delta Smooth Rod Offset 114.8
+  * tested by [Sniglet](mike@millertwinracing.com), works great using RPi, reprapdiscount.com RUMBA, 250000 baud, Marlin.
 * DiamondMind v2
    * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Baudrate 115200. Works flawlessly using RPi and all defaults.  
 

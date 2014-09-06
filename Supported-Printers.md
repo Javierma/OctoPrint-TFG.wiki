@@ -7,9 +7,9 @@ Tested and works
 ----------------
 
 * RAMPS electronics with Marlin firmware
-   * Will work with Octoprint regardless of the specific printer model. 250k baud may be troublesome depending on OctoPrint host hardware/software, step down to 115200 baud if in doubt (read. Tested by [imitation](https://github.com/imitation)
+   * Will work with Octoprint regardless of the specific printer model. Recommended 250000 baud may be troublesome depending on OctoPrint host hardware and software combination, step down to 115200 baud if in doubt (see [this wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian)). Tested by [imitation](https://github.com/imitation), [AndrewBCN](https://github.com/AndrewBCN).
 * Ultimaker
-  * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200
+  * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200.
 * Ultimaker2
   * tested by [ram00n](http://www.89grad.ch/wir/team/), OctoPi, default firmware (Marlin?) with baudrate of 250000 and [RaspiCam](http://www.raspberrypi.org/camera) (Januar 12, 2014)
 * Portabee (http://portabee3dprinter.com)

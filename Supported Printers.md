@@ -87,25 +87,25 @@ Tested and works
    * running, 
    * but there is a problem relating the "Motors off" button in OctoPrint when using a Makibox with a firmware versions below [2013-06-21](https://bitbucket.org/makible/makibox-firmware/issue/1/m18-is-not-recognized) (Betas and Preproduction units): The "Motors off"-button in in OctoPrint sends the g-code command 'M18' which is not supported by the old versions of the Makiboxs firmware. Instead the old Makibox firmware accepts only the g-code command 'M84' - which is used for the 'Motors off' button in pronterface etc. - for doing the 'Motors off' stuff. Workaround: Update your MakiBox-[firmware](https://bitbucket.org/makible/makibox-firmware) or manually add an additional "Motors off" button (see description in section) and connect it with the g-code command 'M84'.  
    * tested by [hp-bioing](https://github.com/hp-bioing) and [justM4D](https://github.com/justM4D).
-* [PolyPrinter](http://www.polyprinter.com/) 
+* PolyPrinter
    * Raspberry Pi under Raspian, Marlin Firmware (custom) with baudrate of 250000 (auto). Webcam is working after a bit of work. (Tested at [Dallas Makerspace](dallasmakerspace.org) by wpetefish and digitalw00t)
 * MakerGear M2  
    * Raspberry Pi w/ Raspbian @ 115200 baud - tested by [ehegstrom](https://github.com/ehegstrom/) 2013-08-03
 * Leapfrog Creatr  
    * Raspberry Pi w/ Raspbian @ 115200 baud - tested by [devcollectief](https://github.com/devcollectief/) 2013-12-08
-* [Felix 2.0/3.0](http://shop.felixprinters.com/printer-kits/3d-printer-felix-3-0-diy-kit.html)
+* Felix 2.0/3.0
    * Cubieboard2 /w gentoo @ 250000 baud - tested by [chron0](https://github.com/chron0/) 2013-12-18 @ [Details of 3D printer setup](https://apollo.open-resource.org/mission:resources:picoprint)
-* Velleman [K8200](http://k8200.eu)
-  * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, Stock (Marlin) firmware with baudrate of 250000 out of the box.
-* [3DRAG] (http://3dprint.elettronicain.it/)
-  * tested by [neurohide], works flawlessly using RPi,stock firmware.Config baudrate:250000, movement speed  x,y,z:4800,4800,200,90,extruder:90.
+* Velleman K8200
+  * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, stock Marlin firmware with baudrate of 250000 out of the box.
+* 3DRAG
+  * tested by [neurohide], works flawlessly using RPi,stock firmware. Baudrate 250000, movement speed  x,y,z:4800,4800,200,90,extruder:90.
 * [3DR Reprap] (http://richrap.blogspot.com/2013/07/3dr-reprap-delta-printer-part-1-release.html)
   * tested by [Sniglet](mike@millertwinracing.com), works great using RPi, reprapdiscount.com RUMBA, 250000 baud, Marlin - ErikZalm fork, esteps (51.34,51.34,51.34,800) ZHome 185.0, Delta Smooth Rod Offset 114.8
-* [DiamondMind v2](http://www.mindkits.co.nz/store/3d-printing/diamondmind-3d-printer)
-   * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Config baudrate:115200. Works flawlessly using RPi and all defaults.  
+* DiamondMind v2
+   * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Baudrate 115200. Works flawlessly using RPi and all defaults.  
 
-Tested and definitely works not
--------------------------------
+Tested and definitely does not works
+------------------------------------
 
 * Tinkerine [Ditto+](http://www.tinkerine.com/store/3d-printers/ditto-plus/)
   * Octopi cannot connect over usb out of the box.

@@ -1,1 +1,0 @@
-OctoPrint supports serial rates as high as 250000 - but it really depends on what Linux distribution you are using for your OctoPrint host.

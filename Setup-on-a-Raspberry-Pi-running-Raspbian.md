@@ -27,7 +27,7 @@ In other words it's faster and safer to use 250000 baud vs. 115200 baud. But _th
 
 Now, the latest Raspbian Wheezy image available from the Raspberry Foundation - as of August 2014 - supports 250000 baud out-of-the-box. **So, if you are using an up-to-date version of Raspbian, there is no reason for not using 250000 baud.**
 
-If you insist on using an outdated version of Raspbian, then by all means you must use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud. Or you can manually patch PySerial to get 250000 baud:
+If you happen to be using an older version of Raspbian and can't update for some reason, then by all means you must use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud. Or you can manually patch PySerial to get 250000 baud:
 
     sudo apt-get install subversion
     svn checkout svn://svn.code.sf.net/p/pyserial/code/trunk pyserial-code

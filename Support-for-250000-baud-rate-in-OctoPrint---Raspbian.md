@@ -2,7 +2,7 @@ OctoPrint supports serial rates as high as 250000 - but it really depends on wha
 
 ### Preliminary baudrate discussion
 
-Arduino boards in general support a maximum baudrate of 250000 i.e. serial transfer rates of approximately 25 kilobytes per second. And as it happens, because of the way the serial clocks are generated on the AVR microprocessors, 250000 baud suffers from much less jitter than 115200 baud.
+Arduino boards in general support a maximum baudrate of 250000 i.e. serial transfer rates of approximately 25 kilobytes per second. And as it happens, because of the way the serial clocks are generated in the Arduino circuitry, 250000 baud suffers from much less jitter than 115200 baud.
 
 In other words it's faster and safer to use 250000 baud vs. 115200 baud. But _there is a catch_: the Raspberry Pi must also support 250000, and that depends on the Linux distribution you are using on your RPi.
 

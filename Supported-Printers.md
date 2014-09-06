@@ -13,8 +13,7 @@ Tested and works
 * Ultimaker2
   * tested by [ram00n](http://www.89grad.ch/wir/team/), OctoPi, default firmware (Marlin?) with baudrate of 250000 and [RaspiCam](http://www.raspberrypi.org/camera) (Januar 12, 2014)
 * Portabee (http://portabee3dprinter.com)
-  * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto). 
-[Scriptset](http://forum.xda-developers.com/showthread.php?t=1444792)
+  * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto).
 * Prusa i2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
   * tested by [Majkl](https://github.com/majklovec), Raspberry Pi under Raspbian, Marlin firmware on Gen7 with baudrate of 230400 & 250000

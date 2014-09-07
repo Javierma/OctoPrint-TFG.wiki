@@ -43,7 +43,7 @@ Now you can run make on CuraEngine.
 
 ```
 cd  
-sudo apt-get install python-wxgtk2.8  
+sudo apt-get install python-wxgtk2.8 python-numpy 
 git clone https://github.com/daid/Cura.git  
 cd Cura  
 git clone https://github.com/Ultimaker/CuraEngine.git  

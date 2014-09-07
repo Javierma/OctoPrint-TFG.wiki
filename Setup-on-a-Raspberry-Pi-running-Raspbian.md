@@ -29,6 +29,7 @@ For the basic package you'll need Python 2.7 (should be installed by default) an
 
     cd ~
     sudo apt-get install python-pip python-dev git
+    sudo apt-get install python-setuptools
     git clone https://github.com/foosel/OctoPrint.git
     cd OctoPrint
     sudo python setup.py install

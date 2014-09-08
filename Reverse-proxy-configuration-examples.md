@@ -59,8 +59,6 @@ If you also want to run it SSL encrypted with HAProxy being the SSL terminator, 
 
 ## Nginx
 
-----
-
 For Nginx the basic forwarding configuration is something like this:
 
     worker_processes  1;

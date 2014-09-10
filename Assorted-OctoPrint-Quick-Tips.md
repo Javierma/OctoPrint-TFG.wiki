@@ -14,6 +14,8 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 ### Shellinabox - SSH using your browser
 
+On the Raspberry Pi or whatever machine you are using to host OctoPrint:
+
 `apt-get install shellinabox`
 
 and open a tab on your browser pointing to _theaddressofyourOctoPrintserver_:4200

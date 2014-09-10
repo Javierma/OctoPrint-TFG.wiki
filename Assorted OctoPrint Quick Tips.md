@@ -4,7 +4,13 @@
 
 Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
+***
+
+## Index
+
 [Shellinabox](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
+
+***
 
 ### Shellinabox
 

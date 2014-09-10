@@ -8,14 +8,15 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 ## Index
 
-[Shellinabox - SSH using your browser](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
+[Shellinabox - SSH using your browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-browser)
 
 ***
 
 ### Shellinabox - SSH using your browser
 
 `apt-get install shellinabox`
-and open a tab on your browser pointing to htpps://<your-octoprint-address>:4200
+
+and open a tab on your browser pointing to _theaddressofyourOctoPrintserver_:4200
 
 The first time you'll get a warning about a self-signed certificate.
 

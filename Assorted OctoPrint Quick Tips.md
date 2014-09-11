@@ -16,10 +16,10 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 On the Raspberry Pi or whatever machine you are using to host OctoPrint:
 
-`apt-get install shellinabox`
+`apt-get install shellinabox` (or equivalent command in your Linux dsitribution)
 
 and open a tab on your browser pointing to _theaddressofyourOctoPrintserver_:4200
 
 The first time you'll get a warning about a self-signed certificate.
 
-Now you have access to your OctoPrint server's command line using a Web browser.
+Now you have SSL-encrypted access to a shell on your OctoPrint server using a Web browser.

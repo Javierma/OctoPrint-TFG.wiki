@@ -4,22 +4,23 @@
 
 Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
-***
+****
 
 ## Index
 
 [Shellinabox - SSH using your browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-browser)
 
-***
+****
 
 ### Shellinabox - SSH using your browser
 
-On the Raspberry Pi or whatever machine you are using to host OctoPrint:
+On your e.g. Raspberry Pi hosting OctoPrint:
 
-`apt-get install shellinabox` (or equivalent command in your Linux dsitribution)
+`apt-get install shellinabox`
 
-and open a tab on your browser pointing to _theaddressofyourOctoPrintserver_:4200
+and point your Web browser to _address-of-OctoPrint-host_:4200
 
-The first time you'll get a warning about a self-signed certificate.
+Now you have secure access to a shell on your OctoPrint host using a Web browser (the first time you'll get a warning about a self-signed certificate).
 
-Now you have SSL-encrypted access to a shell on your OctoPrint server using a Web browser.
+***
+

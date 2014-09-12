@@ -52,7 +52,6 @@ or alternatively you can also start it directly from the source folder (interest
     pi@raspberrypi ~/OctoPrint $ ./run
      * Running on http://0.0.0.0:5000/
 
-
 If you installed OctoPrint into a virtual environment your `octoprint` executable will be located in that virtual environment's `bin` folder, so you'll have to refer to it by that path.
 
 ### Updating & Switching Branches

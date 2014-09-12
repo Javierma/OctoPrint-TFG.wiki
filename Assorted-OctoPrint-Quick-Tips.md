@@ -20,7 +20,7 @@ On your e.g. Raspberry Pi hosting OctoPrint:
 
 `apt-get install shellinabox`
 
-and point your Web browser to _address-of-OctoPrint-host_:4200
+and on your PC/notebook/tablet/whatever point your Web browser to _address-of-OctoPrint-host_:4200
 
 Now you have secure access to a shell on your OctoPrint host using a Web browser (the first time you'll get a warning about a self-signed certificate).
 

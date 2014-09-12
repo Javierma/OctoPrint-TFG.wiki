@@ -35,6 +35,11 @@ Transfer the Marlin.cpp.hex file to your e.g. Raspberry Pi hosting OctoPrint usi
 Now on your Raspberry Pi:
 
 `pi@localhost:~$ sudo apt-get install avrdude`
+
 `pi@localhost:~$ sudo service octoprint stop`
+
 `pi@localhost:~$ /usr/bin/avrdude -C/etc/avrdude.conf -v -v -v -v -patmega2560 -cwiring -P/dev/ttyUSB0 -b115200 -D -Uflash:w:./Marlin.cpp.hex:i`
+
 `pi@localhost:~$ sudo service octoprint start`
+
+***

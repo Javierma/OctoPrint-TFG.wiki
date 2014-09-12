@@ -167,7 +167,7 @@ To revert back to the `master` branch (or switch to any other branch you might w
 
 You can change that (and other options of the webcam server bundled with OctoPi) via the config file `octopi.txt`. You can access it in two ways:
 
-* **directly from the Pi**: You can find the file at `/boot/octopi.txt`, just open it with your favorite text editor (e.g. `nano`)
+* **directly from the Pi**: You can find the file at `/boot/octopi.txt`, just open it with your favorite text editor (e.g. `nano`), adjust it and then reboot your Pi (since the changes will only take effect at boot time)
 * **from another computer**: You can plug the OctoPi SD card into a card reader of your choice and plug that into another computer and open the card there. The file can then be found directly in the root directory of the SD card drive.
 
 The file will look something like this:

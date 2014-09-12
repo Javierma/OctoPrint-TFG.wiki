@@ -10,7 +10,7 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 [Shellinabox - SSH using your browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-browser)
 
-[Flashing a new Arduino firmware directly from your OctoPrint host](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-browser)
+[Flashing a new Arduino firmware directly from your OctoPrint host](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#flashing-a-new-arduino-firmware-directly-from-your-octoprint-host)
 
 ****
 

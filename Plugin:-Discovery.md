@@ -16,6 +16,8 @@ If that complains about not being able to find any fitting downloads but that ex
 
     env/bin/pip install pybonjour --allow-external pybonjour --allow-unverified pybonjour
 
+----
+
 **OctoPi users:** For you, the commands (after [switching OctoPrint to the current `devel`](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)) will be
 
     ~/oprint/bin/pip install pybonjour --allow-external pybonjour --allow-unverified pybonjour

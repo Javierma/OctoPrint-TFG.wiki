@@ -10,6 +10,8 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 [Shellinabox - SSH using your browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-browser)
 
+[Flashing a new Arduino firmware directly from your OctoPrint host](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-browser)
+
 ****
 
 ### Shellinabox - SSH using your browser
@@ -24,3 +26,14 @@ Now you have secure access to a shell on your OctoPrint host using a Web browser
 
 ***
 
+### Flashing a new Arduino firmware directly from your OctoPrint host
+
+First, Compile/Verify the Arduino sketch on your PC. The resulting hex file can be found in /tmp/build..., for example, Marlin.cpp.hex
+
+Transfer the Marlin.cpp.hex file to your e.g. Raspberry Pi hosting OctoPrint using SFTP or some other means. In the following it is assumed the file was copied to /home/pi
+
+Now on your Raspberry Pi:
+pi@localhost:~$ sudo apt-get install avrdude
+pi@localhost:~$ sudo service octoprint stop
+pi@localhost:~$ /usr/bin/avrdude -C/etc/avrdude.conf -v -v -v -v -patmega2560 -cwiring -P/dev/ttyUSB0 -b115200 -D -Uflash:w:./Marlin.cpp.hex:i
+pi@localhost:~$ sudo service octoprint start

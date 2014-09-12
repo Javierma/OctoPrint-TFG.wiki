@@ -34,7 +34,7 @@ Your bug report should include **what you were doing** in the software when you 
 
 In most cases it will also be necessary to take a look at a log of what happened on your end (if you are unsure if that might be relevant, please include a log nevertheless). A description of where you can find the two most important logs to please **always include** and an optional third one you may include right from the beginning to make things easier can be found below.
 
-**To verify that you've read this** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious.
+**TO VERIFY THAT YOU'VE READ THIS** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious.
 
 **BE AWARE THAT BUG REPORTS NOT PROVIDING THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
 

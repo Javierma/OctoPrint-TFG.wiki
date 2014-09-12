@@ -1,12 +1,10 @@
-# Plugin: Discovery
-
 The OctoPrint Discovery Plugin comes bundled with OctoPrint (starting with the current `devel` branch, which adds plugin support).
 
 It allows discovery of the OctoPrint instances via SSDP/UPNP and optionally (if [pybonjour](https://pypi.python.org/pypi/pybonjour) is installed, see below for instructions on how to do that) also via ZeroConf/Bonjour/Avahi.
 
 The SSDP/UPNP support allows OctoPrint to announce itself to machines on the same network running Microsoft Windows (you will be able to just click on the OctoPrint instance icon in "Networks > Other Devices" in your Windows Explorer, which will take you directly to the web frontend) while the ZeroConf/Bonjour/Avahi support allows OctoPrint to announce itself to [Macs (Safari)](http://support.apple.com/kb/PH11848) on the same network. Linux users should install [Avahi](http://avahi.org) and can then use one of the various Avahi browsers (e.g. `avahi-browse` for the command line) to scan for available instances.
 
-## Installing pybonjour
+# Installing pybonjour
 
 In order for the Zeroconf/Bonjour/Avahi discovery to work, the [pybonjour](https://pypi.python.org/pypi/pybonjour) needs to be available to the Python installation running OctoPrint.
 

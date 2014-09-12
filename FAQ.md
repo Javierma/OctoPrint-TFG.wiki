@@ -20,6 +20,7 @@
 
   * **OctoPi**
 
+    * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?]()
     * [How can I update the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
     * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
     * [How can I change the webcam resolution on OctoPi?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-change-the-webcam-resolution-on-octopi)
@@ -116,6 +117,14 @@ If that doesn't help try clearing your browser's cache by doing a hard reload of
 
 ## OctoPi
 
+### How do I have to configure the webcam URLs in OctoPrint so that everything will work?
+
+You don't have to configure anything. OctoPrint on OctoPi is already configure in a way that **everything works out of the box, including access via port 80**. So please just keep your hands off these settings ;)
+
+For reference, the current configuration settings are:
+  * Stream URL: `/webcam/?action=stream` (yes, no leading `http`, it's a relative path, it's correct this way!)
+  * Snapshot URL: `http://localhost:8080/?action=snapshot`
+
 ### How can I update the OctoPrint installation on my OctoPi image?
 
 You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
@@ -205,4 +214,3 @@ An example for setting your RaspiCam to the same parameters would be this line:
     camera_raspi_options="-x 1280 -y 720 -fps 20"
 
 Take note of the missing `#` in front!
-

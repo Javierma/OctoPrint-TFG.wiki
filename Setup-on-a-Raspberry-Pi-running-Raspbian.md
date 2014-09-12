@@ -107,7 +107,7 @@ This should give the following output:
      o: username:password.: disabled
      o: commands..........: enabled
 
-If you're using a PS3 Eye you'll need to force the YUV mode by using the following start command:
+For some webcams (including the PS3 Eye) you'll need to force the YUV mode by using the following start command:
 
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 

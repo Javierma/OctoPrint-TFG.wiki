@@ -1,39 +1,38 @@
+## Table of Contents
+
 [//]: # (This is a comment that will not be included in the HTML output)
-[//]: # (If you add another FAQ please don't forget to add a link to it in the index)
+[//]: # (If you add another FAQ please don't forget to add a link to it in the toc)
 
-[Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
+  * **General**
 
-[Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
+    * [Does OctoPrint support Makerbot printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-printers)
+    * [I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
 
-[I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
+  * **Running OctoPrint**
 
-[Does OctoPrint support Makerbot printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-printers)
+    * [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
+    * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
+    * [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
 
-[I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
+  * **Updating OctoPrint**
 
-[How can I update the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
+    * [Changes in OctoPrint are not reflected on the UI](https://github.com/foosel/OctoPrint/wiki/FAQ#changes-in-octoprint-are-not-reflected-on-the-ui)
 
-[How can I switch the branch of the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
+  * **OctoPi**
 
-[How can I change the webcam resolution on OctoPi?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-change-the-webcam-resolution-on-octopi)
-
-[Changes in OctoPrint are not reflected on the UI](https://github.com/foosel/OctoPrint/wiki/FAQ#changes-in-octoprint-are-not-reflected-on-the-ui)
-
-[OctoPrint can't connect to my printer, it always aborts connecting right at the beginning](https://github.com/foosel/OctoPrint/wiki/FAQ#octoprint-cant-connect-to-my-printer-it-always-aborts-connecting-right-at-the-beginning)
-
-****
-
-### Binding to port 80 I get "Permission denied" when starting OctoPrint
-
-This is normal Unix/Linux behaviour. Only processes started by the user root are allowed to bind to ports below 1024.
+    * [How can I update the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
+    * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
+    * [How can I change the webcam resolution on OctoPi?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-change-the-webcam-resolution-on-octopi)
 
 ----
 
-### Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?
+## General
 
-This is intentional. It is generally not a good idea to run servers as user root, unless you really know what you are doing. No software (and this statement also includes OctoPrint) should ever be considered secure (although of course I do my best) and applications running as root on your system are potential attack vectors to really break stuff. If you do need to run OctoPrint as root (e.g. because you want to bind it to port 80 -- see above -- and running it behind something like [HAProxy](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) is not an option for whatever reason), take a look at the super secret startup option `--iknowwhatimdoing`. Note: I'm looking into privilege dropping to make running OctoPrint as user root safe.
+### Does OctoPrint support Makerbot printers?
 
-----
+No, not out of the box. Makerbot talks s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and thanks to the closed source firmware also do not have any means to otherwise determine how to talk to those printers.
+
+My suggestion is, if you want to use OctoPrint with a Makerbot printer you either try to figure out how to put some open firmware like Marlin on it, switch to an opensource printer (those have way better community support too) or -- if you are able to and have the time -- contribute a working alternative communication layer (I'd be happy to lend a helping hand in this).
 
 ### I want to access my OctoPrint installation from the internet, how do I do that?
 
@@ -47,13 +46,15 @@ Another way of doing this is to use a service such as [ngrok](https://ngrok.com)
 
 ----
 
-### Does OctoPrint support Makerbot printers?
+## Running OctoPrint
 
-No, not out of the box. Makerbot talks s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and thanks to the closed source firmware also do not have any means to otherwise determine how to talk to those printers.
+### Binding to port 80 I get "Permission denied" when starting OctoPrint
 
-My suggestion is, if you want to use OctoPrint with a Makerbot printer you either try to figure out how to put some open firmware like Marlin on it, switch to an opensource printer (those have way better community support too) or -- if you are able to and have the time -- contribute a working alternative communication layer (I'd be happy to lend a helping hand in this).
+This is normal Unix/Linux behaviour. Only processes started by the user root are allowed to bind to ports below 1024.
 
-----
+### Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?
+
+This is intentional. It is generally not a good idea to run servers as user root, unless you really know what you are doing. No software (and this statement also includes OctoPrint) should ever be considered secure (although of course I do my best) and applications running as root on your system are potential attack vectors to really break stuff. If you do need to run OctoPrint as root (e.g. because you want to bind it to port 80 -- see above -- and running it behind something like [HAProxy](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) is not an option for whatever reason), take a look at the super secret startup option `--iknowwhatimdoing`. Note: I'm looking into privilege dropping to make running OctoPrint as user root safe.
 
 ### I can't get OctoPrint to connect to my printer
 
@@ -66,7 +67,54 @@ If you are running OctoPrint on a Linux machine it is possible that you won't be
 
 Note that - as of September 2014 - the Raspbian Wheezy image available from the Raspberry Pi Foundation (dated 2014-06-20) supports 250000 baud out-of-the-box.
 
+If OctoPrint can't seem to connect to your printer although the printer appears to be properly responding, like e.g. in this example log of the serial communication:
+
+    Changing monitoring state from 'Offline' to 'Opening serial port'
+    Connecting to: /dev/ttyUSB0
+    Connected to: Serial<id=0x1d287d0, open=True>(port='/dev/ttyUSB0', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=2.0,     xonxoff=False, rtscts=False, dsrdtr=False), starting monitor
+    Changing monitoring state from 'Opening serial port' to 'Connecting'
+    Recv: start
+    Recv: echo: External Reset
+    Recv: Marlin1.0.0
+    Recv: echo: Last Updated: Aug  6 2014 15:59:40 | Author: (Antonio castro, bq Hephestos)
+    Recv: Compiled: Aug  6 2014
+    Recv: echo: Free Memory: 3771  PlannerBufferBytes: 1232
+    Recv: echo:Hardcoded Default Settings Loaded
+    Recv: echo:Steps per unit:
+    Recv: echo:  M92 X80.00 Y80.00 Z4000.00 E100.47
+    Recv: echo:Maximum feedrates (mm/s):
+    Recv: echo:  M203 X250.00 Y250.00 Z3.30 E25.00
+    Recv: echo:Maximum Acceleration (mm/s2):
+    Recv: echo:  M201 X3000 Y3000 Z100 E10000
+    Recv: echo:Acceleration: S=acceleration, T=retract acceleration
+    Recv: echo:  M204 S1000.00 T1000.00
+    Recv: echo:Advanced variables: S=Min feedrate (mm/s), T=Min travel feedrate (mm/s), B=minimum segment time (ms), X=maximum XY jerk (mm/    s),  Z=maximum Z jerk (mm/s),  E=maximum E jerk (mm/s)
+    Recv: echo:  M205 S0.00 T0.00 B20000 X20.00 Z0.40 E5.00
+    Recv: echo:Home offset (mm):
+    Recv: echo:  M206 X0.00 Y0.00 Z0.00
+    Recv: echo:PID settings:
+    Recv: echo:   M301 P23.05 I2.00 D66.47
+    Send: M105
+    Send: M105
+    Recv: echo:SD init fail
+    Changing monitoring state from 'Connecting' to 'Closed'
+    Connection closed, closing down monitor
+
+you should try to increasing your Connection timeouts in the Settings. Open your Settings page and in the "Serial Connection" section modify the values for "Connection Timeout" and "Communication Timeout" and possibly also the others if that doesn't help on its own.
+
 ----
+
+## Updating OctoPrint
+
+### Changes in OctoPrint are not reflected on the UI
+
+If you made changes to OctoPrint's config file (e.g. adding custom controls or system commands) and they do not show up in the UI, or if you've just updated OctoPrint/switched branches, first of all make sure you've **restarted OctoPrint**.
+
+If that doesn't help try clearing your browser's cache by doing a hard reload of the OctoPrint page in your browser: Hold down the Shift key, then click the reload button.
+
+----
+
+## OctoPi
 
 ### How can I update the OctoPrint installation on my OctoPi image?
 
@@ -85,8 +133,6 @@ For OctoPi < 0.9.0:
 2. `git pull`
 3. `~/oprint/bin/pip install -r requirements.txt`
 4. `sudo reboot` (**This will reboot your Pi!**)
-
-----
 
 ### How can I switch the branch of the OctoPrint installation on my OctoPi image?
 
@@ -107,8 +153,6 @@ For OctoPi < 0.9.0:
 4. `sudo reboot` (**This will reboot your Pi!**)
 
 To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).
-
-----
 
 ### How can I change the webcam resolution on OctoPi?
 
@@ -162,49 +206,3 @@ An example for setting your RaspiCam to the same parameters would be this line:
 
 Take note of the missing `#` in front!
 
-----
-
-### Changes in OctoPrint are not reflected on the UI
-
-If you made changes to OctoPrint's config file (e.g. adding custom controls or system commands) and they do not show up in the UI, or if you've just updated OctoPrint/switched branches, first of all make sure you've **restarted OctoPrint**.
-
-If that doesn't help try clearing your browser's cache by doing a hard reload of the OctoPrint page in your browser: Hold down the Shift key, then click the reload button.
-
-----
-
-### OctoPrint can't connect to my printer, it always aborts connecting right at the beginning
-
-If OctoPrint can't seem to connect to your printer although the printer appears to be properly responding, like e.g. in this example log of the serial communication:
-
-    Changing monitoring state from 'Offline' to 'Opening serial port'
-    Connecting to: /dev/ttyUSB0
-    Connected to: Serial<id=0x1d287d0, open=True>(port='/dev/ttyUSB0', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=2.0,     xonxoff=False, rtscts=False, dsrdtr=False), starting monitor
-    Changing monitoring state from 'Opening serial port' to 'Connecting'
-    Recv: start
-    Recv: echo: External Reset
-    Recv: Marlin1.0.0
-    Recv: echo: Last Updated: Aug  6 2014 15:59:40 | Author: (Antonio castro, bq Hephestos)
-    Recv: Compiled: Aug  6 2014
-    Recv: echo: Free Memory: 3771  PlannerBufferBytes: 1232
-    Recv: echo:Hardcoded Default Settings Loaded
-    Recv: echo:Steps per unit:
-    Recv: echo:  M92 X80.00 Y80.00 Z4000.00 E100.47
-    Recv: echo:Maximum feedrates (mm/s):
-    Recv: echo:  M203 X250.00 Y250.00 Z3.30 E25.00
-    Recv: echo:Maximum Acceleration (mm/s2):
-    Recv: echo:  M201 X3000 Y3000 Z100 E10000
-    Recv: echo:Acceleration: S=acceleration, T=retract acceleration
-    Recv: echo:  M204 S1000.00 T1000.00
-    Recv: echo:Advanced variables: S=Min feedrate (mm/s), T=Min travel feedrate (mm/s), B=minimum segment time (ms), X=maximum XY jerk (mm/    s),  Z=maximum Z jerk (mm/s),  E=maximum E jerk (mm/s)
-    Recv: echo:  M205 S0.00 T0.00 B20000 X20.00 Z0.40 E5.00
-    Recv: echo:Home offset (mm):
-    Recv: echo:  M206 X0.00 Y0.00 Z0.00
-    Recv: echo:PID settings:
-    Recv: echo:   M301 P23.05 I2.00 D66.47
-    Send: M105
-    Send: M105
-    Recv: echo:SD init fail
-    Changing monitoring state from 'Connecting' to 'Closed'
-    Connection closed, closing down monitor
-
-you should try to increasing your Connection timeouts in the Settings. Open your Settings page and in the "Serial Connection" section modify the values for "Connection Timeout" and "Communication Timeout" and possibly also the others if that doesn't help on its own.

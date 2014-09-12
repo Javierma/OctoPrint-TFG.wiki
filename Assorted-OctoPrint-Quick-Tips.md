@@ -8,13 +8,13 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 ## Index
 
-[Shellinabox - SSH using your browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-browser)
+[Shellinabox - SSH using your Web browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-web-browser)
 
 [Flashing a new Arduino firmware directly from your OctoPrint host](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#flashing-a-new-arduino-firmware-directly-from-your-octoprint-host)
 
 ****
 
-### Shellinabox - SSH using your browser
+### Shellinabox - SSH using your Web browser
 
 On your e.g. Raspberry Pi hosting OctoPrint:
 

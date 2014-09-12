@@ -36,7 +36,7 @@ In most cases it will also be necessary to take a look at a log of what happened
 
 **TO VERIFY THAT YOU'VE READ THIS** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious.
 
-**BE AWARE THAT BUG REPORTS NOT PROVIDING THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
+**BE AWARE THAT BUG REPORTS NOT PROVIDING ALL OF THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
 
 ## Where can I find which branch and commit or version I'm on?
 

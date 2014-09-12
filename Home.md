@@ -1,9 +1,9 @@
 Welcome to the OctoPrint wiki!
 
-[Frequently Asked Questions](https://github.com/foosel/OctoPrint/wiki/FAQ)
+[Frequently Asked Questions (!!!READ THIS!!!)](https://github.com/foosel/OctoPrint/wiki/FAQ)
 --------------------------------------------------------------------------
 
-[How to file a bug report (!!!READ THIS!!!)](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
+[How to file a bug report (!!!READ THIS TOO!!!)](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
 ----------------------------------------------------------------------------------------------------------
 
 Configuring OctoPrint
@@ -27,6 +27,13 @@ Assorted Guides
 * [Controlling a relay board from your RPi to turn the printer on/off](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
 * [Setup OctoPrint with Smoothie](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-with-Smoothie)
 * [Cura integration: adding Cura as a slicing engine to OctoPrint] (https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
+
+Hardware compatibility 
+----------------------
+
+* [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Configuration)
+* [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Configuration)
+
 
 Addons
 ------

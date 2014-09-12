@@ -28,13 +28,6 @@ Assorted Guides
 * [Setup OctoPrint with Smoothie](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-with-Smoothie)
 * [Cura integration: adding Cura as a slicing engine to OctoPrint] (https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
 
-Hardware compatibility 
-----------------------
-
-* [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Configuration)
-* [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Configuration)
-
-
 Addons
 ------
 

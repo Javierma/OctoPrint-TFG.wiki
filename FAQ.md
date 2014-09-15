@@ -109,9 +109,11 @@ you should try to increasing your Connection timeouts in the Settings. Open your
 
 ### Changes in OctoPrint are not reflected on the UI
 
-If you made changes to OctoPrint's config file (e.g. adding custom controls or system commands) and they do not show up in the UI, or if you've just updated OctoPrint/switched branches, first of all make sure you've **restarted OctoPrint**.
+If you made changes to OctoPrint's config file (e.g. adding custom controls or system commands) and they do not show up in the UI, or if you've just updated OctoPrint/switched branches, first of all make sure you've **restarted OctoPrint**.  The command is:
 
-If that doesn't help try clearing your browser's cache by doing a hard reload of the OctoPrint page in your browser: Hold down the Shift key, then click the reload button.
+`sudo service octoprint restart`
+
+If that doesn't help try clearing your browser's cache by doing a hard reload of the OctoPrint page in your browser: hold down the Shift key, then click the reload button. Clearing your browser cache is also required if you have stopped/started the mjpeg-streamer daemon.
 
 ----
 

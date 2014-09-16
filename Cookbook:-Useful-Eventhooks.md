@@ -1,4 +1,4 @@
-This node's purpose is to collect useful [event hooks](https://github.com/foosel/OctoPrint/wiki/Available-Events) in the form of shell or gcode commands to execute that you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) in the `events > systemCommandTrigger` or `events > gcodeCommandTrigger` sections (**devel**: `events > subscriptions`) to fulfill certain tasks. Feel free to contribute!
+This node's purpose is to collect useful [event hooks](http://docs.octoprint.org/en/master/events/index.html) in the form of shell or gcode commands to execute that you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) in the `events > systemCommandTrigger` or `events > gcodeCommandTrigger` sections (**devel**: `events > subscriptions`) to fulfill certain tasks. Feel free to contribute!
 
 ## Automatically upload timelapses to YouTube
 

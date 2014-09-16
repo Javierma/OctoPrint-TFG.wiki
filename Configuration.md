@@ -328,31 +328,21 @@ Use the following settings to enable access control.
 
 ### Events
 
-Use the following settings to add shell/gcode commands to be executed on certain events. For a list of available events see [here](https://github.com/foosel/OctoPrint/wiki/Available-Events)
+Use the following settings to add shell/gcode commands to be executed on certain events. For a list of available events see [docs.octoprint.org](http://docs.octoprint.org/en/master/events/index.html)
 
     events:
-      # settings for the event listener that executes system shell commands
-      systemCommandTrigger:
-        # whether to enable this event listener
-        enabled: True
-        
-        # list of event subscriptions and shell command to be executed
-        subscriptions:
-            # example event consumer that prints a message to the system log if the printer is disconnected
-            - event: Disconnected
-              command: "logger 'Printer got disconnected'"
+      subscriptions:
+        # example event consumer that prints a message to the system log if the printer is disconnected
+        - event: Disconnected
+          command: "logger 'Printer got disconnected'"
+          type: system
 
-      # settings for the event listener that executes gcode commands
-      gcodeCommandTrigger:
-        # whether to enable this event listener
-        enabled: True
-
-        # list of event subscriptions and GCODE command to be executed
-        subscriptions:
-            # example event consumer that queries printer information from the firmware, prints a "Connected"
-            # message to the LCD and homes the print head upon established printer connection
-            - event: Connected
-              command: M115,M17 printer connected!,G28
+        # example event consumer that queries printer information from the firmware, prints a "Connected"
+        # message to the LCD and homes the print head upon established printer connection, disabled though
+        - event: Connected
+          command: M115,M117 printer connected!,G28
+          type: gcode
+          enabled: False
 
 ### Terminal Filters
 

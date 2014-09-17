@@ -27,7 +27,7 @@ If that complains about not being able to find any fitting downloads but that ex
 **OctoPi users:** For you, the commands (after [switching OctoPrint to the current `devel`](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)) will be
 
     sudo apt-get install python-dev libavahi-compat-libdnssd-dev
-    ~/oprint/bin/pip install pybonjour --allow-external pybonjour --allow-unverified pybonjour
+    ~/oprint/bin/pip install pybonjour
 
 Afterwards restart OctoPrint. For OctoPi >= 0.9.0:
 

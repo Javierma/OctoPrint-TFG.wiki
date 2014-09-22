@@ -152,7 +152,7 @@ You'll first need to ssh into your Pi or optionally connect it to an external ke
 For OctoPi >= 0.9.0:
 
 1. `cd ~/OctoPrint`
-2. `git pull && checkout devel`
+2. `git pull && git checkout devel`
 3. `~/oprint/bin/python setup.py install`
 4. `sudo service octoprint restart`
 

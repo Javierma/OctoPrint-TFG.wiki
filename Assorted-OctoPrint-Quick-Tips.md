@@ -46,6 +46,8 @@ Now on your Raspberry Pi:
 
 `pi@localhost:~$ sudo service octoprint start`
 
-That's it! A further tip by CptJack: you may want to use just three -v instead of four, to get less verbose output from avrdude and speed up the flashing of the firmware on the Arduino. And depending on the Linux distribution running on the RPi, you will have to use -P/dev/ttyACM0 instead of -P/dev/ttyUSB0 (these are two different kernel devices that in fact correspond to the same physical USB serial port).
+That's it!
+
+A further tip by CptJack: you may want to use just three -v instead of four, to get less verbose output from avrdude and speed up the flashing of the firmware on the Arduino. And depending on the Linux distribution running on the RPi, you will have to use -P/dev/ttyACM0 instead of -P/dev/ttyUSB0 (these are two different kernel devices that in fact correspond to the same physical USB serial port).
 
 ***

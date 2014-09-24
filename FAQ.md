@@ -7,6 +7,7 @@
 
     * [Does OctoPrint support Makerbot printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-printers)
     * [I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
+    * [I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?](https://github.com/foosel/OctoPrint/wiki/FAQ#ive-created-a-port-forward-for-octoprint-in-my-router-and-i-can-now-access-octoprint-from-the-internet-just-fine-but-the-webcam-image-doesnt-work-what-do-i-need-to-do
 
   * **Running OctoPrint**
 
@@ -39,11 +40,15 @@ My suggestion is, if you want to use OctoPrint with a Makerbot printer you eithe
 
 First of all: **Don't even think about doing that without enabling Access Control!** I can't stress enough how important it is to **SECURE YOUR PRINTER** when you want to make it accessible from the internet (or any public/untrusted network for that matter). So please, before doing that, make sure you have [Access Control configured and functioning](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control).
 
-Now with that being out of the way, you'll need to create a port forwarding on your router to the system (i.e. your Raspberry Pi) and the port you are running OctoPrint on. With a vanilla OctoPrint install that means you'll need to forward to port 5000. If you [configured HAProxy](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) to make OctoPrint accessible on port 80, you'll need to forward to port 80.
+Now with that being out of the way, you'll need to create a port forwarding on your router to the system (i.e. your Raspberry Pi) and the port you are running OctoPrint on. With a vanilla OctoPrint install that means you'll need to forward to port 5000. If you [configured HAProxy](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) to make OctoPrint accessible on port 80 (which you really should if you want to get the webcam stream to work too), you'll need to forward to port 80.
 
 You'll also want to make sure you'll be able to reach your router/home network without having to know your current IP address. For this you'll want to use a Dynamic DNS service like http://www.noip.com/ or http://www.dnsdynamic.org. Those are services that will give you a named address like "yourName.no-ip.org". You'll need to get your router to update the address every time your IP changes (look for a "Dynamic DNS" setting in the router settings). If your router can't do it, you can also install ``ddclient`` on your RPi (see [here](http://www.ronnutter.com/raspberry-pi-ddns-client/)).
 
 Another way of doing this is to use a service such as [ngrok](https://ngrok.com) or [Pagekite](https://pagekite.net). See each service's docs for specific instructions on tunneling ports.
+
+### I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?
+
+If you want to access OctoPrint from the internet including webcam support, I strongly suggest you [put haproxy in front of it and make everything reachable under port 80](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (**OctoPi users: No need to do anything, OctoPi already comes [preconfigured this way](https://github.com/foosel/OctoPrint/wiki/FAQ#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work), so hands off!**), because otherwise getting the webcam to work from within and without your local network will be impossible. So just configure haproxy [as described](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (or alternatively use [another reverse proxy](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)), then just forward **only port 80** in your router and configure OctoPrint to use `/webcam/?action=stream` as Stream URL. This is **not** a typo, it is a relative URL that will make it work "magically".
 
 ----
 

@@ -14,6 +14,7 @@
     * [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
     * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
     * [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
+    * [High CPU usage when mjpg-streamer is running](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
 
   * **Updating OctoPrint**
 
@@ -107,6 +108,34 @@ If OctoPrint can't seem to connect to your printer although the printer appears 
     Connection closed, closing down monitor
 
 you should try to increasing your Connection timeouts in the Settings. Open your Settings page and in the "Serial Connection" section modify the values for "Connection Timeout" and "Communication Timeout" and possibly also the others if that doesn't help on its own.
+
+### High CPU usage when mjpg-streamer is running
+
+You may observe a high CPU usage on your OctoPrint host when mjpg-streamer is running. The diagnostic and the solution depend on the host type and on the webcam type.
+
+The first step to solve this is to find out whether your webcam can directly output a compressed MJPEG stream, or if it can only output an uncompressed YUYV stream, by running the v4l2-ctl --list-formats command.
+
+Here is an example of a Logitech webcam that can output a compressed MJPEG stream:
+
+`$ v4l2-ctl --list-formats`
+`ioctl: VIDIOC_ENUM_FMT`
+	`Index       : 0`
+	`Type        : Video Capture`
+	`Pixel Format: 'YUYV'`
+	`Name        : YUV 4:2:2 (YUYV)`
+
+	`Index       : 1`
+	`Type        : Video Capture`
+	`Pixel Format: 'MJPG' (compressed)`
+	`Name        : MJPEG`
+
+If your camera can output a compressed MJPEG stream then you should not have any problems with high CPU usage when running mjpg-streamer, independently of the resolution chosen for the video stream.
+
+However, most cheap USB webcams can only output an uncompressed YUYV stream, requiring mjpg-streamer to compress the video stream in software. On a Raspberry Pi, at a resolution of 640x480 this will result in a CPU usage of 60~80%. The solution is to step down the resolution to 320x240, resulting in a more reasonable CPU usage of 15~20%.
+
+Halving the resolution results in a 4x reduction in CPU usage!
+
+Finally, you should be aware that the Raspberry Pi shares its USB bandwidth between all the USB peripherals and the Ethernet interface. When using mjpg-streamer at high resolutions, it is possible that the USB bandwidth available for the 3D printer serial interface is not sufficient for some prints. Again, the solution is to step down the video resolution. 
 
 ----
 

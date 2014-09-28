@@ -14,7 +14,7 @@
     * [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
     * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
     * [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
-    * [High CPU usage when mjpg-streamer is running](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
+    * [High CPU usage when mjpg-streamer is running](https://github.com/foosel/OctoPrint/wiki/FAQ#high-cpu-usage-when-mjpg-streamer-is-running)
 
   * **Updating OctoPrint**
 
@@ -113,21 +113,21 @@ you should try to increasing your Connection timeouts in the Settings. Open your
 
 You may observe a high CPU usage on your OctoPrint host when mjpg-streamer is running. The diagnostic and the solution depend on the host type and on the webcam type.
 
-The first step to solve this is to find out whether your webcam can directly output a compressed MJPEG stream, or if it can only output an uncompressed YUYV stream, by running the v4l2-ctl --list-formats command.
+The first step to solve this is to find out whether your webcam can directly output a compressed MJPEG stream, or if it can only output an uncompressed YUYV stream, by running the `v4l2-ctl --list-formats` command.
 
 Here is an example of a Logitech webcam that can output a compressed MJPEG stream:
 
-`$ v4l2-ctl --list-formats`
-`ioctl: VIDIOC_ENUM_FMT`
-	`Index       : 0`
-	`Type        : Video Capture`
-	`Pixel Format: 'YUYV'`
-	`Name        : YUV 4:2:2 (YUYV)`
+    $ v4l2-ctl --list-formats
+    ioctl: VIDIOC_ENUM_FMT
+    	Index       : 0
+    	Type        : Video Capture
+    	Pixel Format: 'YUYV'
+    	Name        : YUV 4:2:2 (YUYV)
 
-	`Index       : 1`
-	`Type        : Video Capture`
-	`Pixel Format: 'MJPG' (compressed)`
-	`Name        : MJPEG`
+    	Index       : 1
+    	Type        : Video Capture
+    	Pixel Format: 'MJPG' (compressed)
+    	Name        : MJPEG
 
 If your camera can output a compressed MJPEG stream then you should not have any problems with high CPU usage when running mjpg-streamer, independently of the resolution chosen for the video stream.
 

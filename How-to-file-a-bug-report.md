@@ -44,7 +44,7 @@ You can find out all of them by taking a look into the lower left corner of the 
 
 ![Current git branch and commit or version info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)
 
-If you don't have access to the UI you can find out that information via the command line as well. A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git rev-parse HEAD` will tell you the current commit. For users of the `devel` branch, either `./run --version` or `python setup.py version` in OctoPrint's folder will tell you the version of OctoPrint you are running.
+If you don't have access to the UI you can find out that information via the command line as well. Either `./run --version` or `python setup.py version` in OctoPrint's folder will tell you the version of OctoPrint you are running (note: if it doesn't then you are running a version older than 1.1.0, *please upgrade*). A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git rev-parse HEAD` will tell you the current commit. 
 
 ## Where can I find those log files you keep talking about?
 

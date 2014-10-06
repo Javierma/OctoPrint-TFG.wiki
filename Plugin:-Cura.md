@@ -2,7 +2,7 @@ The OctoPrint Cura plugin comes bundled with OctoPrint (starting with the curren
 
 It allows slicing of STL files uploaded to OctoPrint directly via the [CuraEngine](http://github.com/Ultimaker/CuraEngine) and supersedes the slicing support integrated into OctoPrint so far.
 
-The plugin offers a settings module that allows configuring the path to the CuraEngine executable to use, as well as importing and managing slicing profiles to be used.
+The plugin offers a settings module that allows configuring the path to the CuraEngine executable to use, as well as importing and managing slicing profiles to be used. Please note that the Cura Plugin will use the printer parameters you configured within OctoPrint (meaning bed size and extruder count and offsets) for slicing.
 
 ![Cura plugin settings dialog](http://i.imgur.com/yjTpav4l.png)
 

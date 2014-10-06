@@ -42,6 +42,7 @@ Plugins
 Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin system in place that allows extending OctoPrint's functionality (see [the documentation](http://docs.octoprint.org/en/devel/plugins/index.html) for some more details on this). Right now the following plugins are available:
 
 * [discovery (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery): Makes OctoPrint discoverable via SSDP/UPNP and - if [pybonjour](https://pypi.python.org/pypi/pybonjour) is installed - also via Zeroconf/Bonjour/Avahi. See [the wiki](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery) for details on how to set this up so that you can enjoy *all* its functionality.
+* [cura (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura): Allows slicing uploaded STL files via Cura.
 * [growl](https://github.com/OctoPrint/OctoPrint-Growl): Get [Growl](https://en.wikipedia.org/wiki/Growl_(software)) notifications from OctoPrint
 * [netconnectd](https://github.com/OctoPrint/OctoPrint-Netconnectd): Client for [netconnectd](https://github.com/foosel/netconnectd) that allows configuration of netconnectd through OctoPrint's settings dialog. It's only available for Linux right now.
 

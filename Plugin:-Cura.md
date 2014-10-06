@@ -2,6 +2,33 @@ The OctoPrint Cura plugin comes bundled with OctoPrint (starting with the curren
 
 It allows slicing of STL files uploaded to OctoPrint directly via the [CuraEngine](http://github.com/Ultimaker/CuraEngine) and supersedes the slicing support integrated into OctoPrint so far.
 
+The plugin offers a settings module that allows configuring the path to the CuraEngine executable to use, as well as importing and managing slicing profiles to be used.
+
+![Cura plugin settings dialog](http://i.imgur.com/yjTpav4l.png)
+
+![Importing an existing Cura profile](http://i.imgur.com/MIBZmQDl.png)
+
 # Installing CuraEngine
 
-TODO
+You'll need a current build of [CuraEngine](http://github.com/Ultimaker/CuraEngine) in order to be able to use the Cura OctoPrint plugin. You can take this from a full install of [Cura](http://github.com/daid/Cura) (you'll find it in the installation directory) or alternatively compile it yourself. 
+
+## Compiling for Raspbian
+
+You'll need to install a new version of gcc and g++ and patch CuraEngine's Makefile (see [this post](http://umforum.ultimaker.com/index.php?/topic/5943-recent-build-of-curaengine-wont-compile-on-raspberry-pi/#entry58539)) in order for the compilation to work on current Raspbian builds (e.g. OctoPi):
+
+    sudo apt-get -y install gcc-4.7 g++-4.7
+    git clone https://github.com/Ultimaker/CuraEngine.git
+    cd CuraEngine
+    wget http://bit.ly/curaengine_makefile_patch -O CuraEngine.patch
+    patch < CuraEngine.patch
+    make CXX=g++-4.7
+
+After this has completed, you'll find your shiny new build of CuraEngine in the `build` folder.
+
+# Configuring the plugin
+
+The Cura plugin needs to be configured with the full path to your copy of the CuraEngine executable that it's supposed to use. You can do this either via the Cura plugin settings dialog or by manually configuring the path to the executable via ``config.yaml``, example:
+
+    plugins:
+      cura:
+        cura_engine: /path/to/CuraEngine

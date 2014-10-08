@@ -28,6 +28,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
   `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "output_http.so -p 8080"`
 * Microsoft Lifecam HD-3000, tested by Wade Hovind (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work) `./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "./output_http.so -p 8080"` tested by [neurohide] and restart the Rpi.
 * Microsoft Lifecam VX-3000 on a Raspberry Pi, tested by [cjmarzano](https://github.com/cjmarzano) @cjmarzano, please share your settings. VX-3000 does not work by default for me. [I-AM-EXFOLIATING] (https://github.com/I-AM-EXFOLIATING) (use `"$MJPEG_STREAMER_HOME/input_uvc.so -r VGA -f 10" -o "$MJPEG_STREAMER_HOME/output_http.so" &` to start)
+* Philips SPC300NC on Ubuntu 13.10 tested by [superzerg](https://github.com/gluetolf) (use `mjpg_streamer -i "/usr/local/lib/input_uvc.so -d /dev/video0 -r 352x288" -o "/usr/local/lib/output_http.so -w ./www"`)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` to start)
 * NOTE: (Added by OCybress)for the PlayStation Eye you may need to run a few commands to get it running.
 `sudo -s`

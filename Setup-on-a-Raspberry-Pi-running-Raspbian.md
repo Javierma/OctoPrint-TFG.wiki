@@ -33,6 +33,7 @@ For the basic package you'll need Python 2.7 (should be installed by default) an
     git clone https://github.com/foosel/OctoPrint.git
     cd OctoPrint
     sudo python setup.py install
+    mkdir ~/.octoprint
 
 Alternatively you may of course also install OctoPrint into a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
@@ -74,7 +75,6 @@ If you want to switch to a different branch, e.g. `devel` or a feature branch, p
     git pull
     git checkout <branch>
     sudo python setup.py install
-    mkdir ~/.octoprint
 
 The stable branch is `master`, the development branch is `devel`, feature branches vary depending on the current development focus.
 

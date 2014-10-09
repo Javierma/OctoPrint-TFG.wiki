@@ -74,6 +74,7 @@ If you want to switch to a different branch, e.g. `devel` or a feature branch, p
     git pull
     git checkout <branch>
     sudo python setup.py install
+    mkdir ~/.octoprint
 
 The stable branch is `master`, the development branch is `devel`, feature branches vary depending on the current development focus.
 

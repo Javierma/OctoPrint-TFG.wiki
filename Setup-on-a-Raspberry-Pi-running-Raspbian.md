@@ -88,7 +88,7 @@ If you also want webcam and timelapse support, you'll need to download and compi
     git clone https://github.com/jacksonliam/mjpg-streamer.git
     cd mjpg-streamer/mjpg-streamer-experimental
     make
-    make install
+    sudo make install
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server using:
 

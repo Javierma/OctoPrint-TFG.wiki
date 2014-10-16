@@ -6,7 +6,7 @@ Welcome to the OctoPrint wiki!
 [How to file a bug report (!!!READ THIS!!!)](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
 --------------------------------------------------------------------------
 
-[How to request new features](https://github.com/foosel/OctoPrint/wiki/How-to-request-a-new-feature)
+[How to request new features](https://github.com/foosel/OctoPrint/wiki/How-to-request-new-features-for-OctoPrint)
 ----------------------------------------------------------------------------------------------------------
 
 Configuring OctoPrint

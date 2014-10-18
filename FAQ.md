@@ -19,6 +19,7 @@
   * **Updating OctoPrint**
 
     * [Changes in OctoPrint are not reflected on the UI](https://github.com/foosel/OctoPrint/wiki/FAQ#changes-in-octoprint-are-not-reflected-on-the-ui)
+    * [Upon startup I get an error about http1connection missing](https://github.com/foosel/OctoPrint/wiki/FAQ#upon-startup-i-get-an-error-about-http1connection-missing)
 
   * **OctoPi**
 
@@ -150,6 +151,40 @@ If you made changes to OctoPrint's config file (e.g. adding custom controls or s
 `sudo service octoprint restart`
 
 If that doesn't help try clearing your browser's cache by doing a hard reload of the OctoPrint page in your browser: hold down the Shift key, then click the reload button. Clearing your browser cache is also required if you have stopped/started the mjpeg-streamer daemon.
+
+### Upon startup I get an error about http1connection missing
+
+If you get an error like the following upon startup:
+
+    Traceback (most recent call last):
+      File "./run", line 21, in <module>
+        import octoprint
+      File "/home/pi/OctoPrint_git/src/octoprint/__init__.py", line 4, in <module>
+        from octoprint.server import Server
+      File "/home/pi/OctoPrint_git/src/octoprint/server/__init__.py", line 33, in <module>
+        from octoprint.server.util import LargeResponseHandler, ReverseProxied, restricted_access, PrinterStateConnection, admin_validator
+      File "/home/pi/OctoPrint_git/src/octoprint/server/util/__init__.py", line 15, in <module>
+      File "/home/pi/OctoPrint_git/src/octoprint/server/util/tornado.py", line 24, in <module>
+    ImportError: No module named http1connection
+
+then you've probably just switched back from the current `devel` branch (1.2.0-dev) to the `master` branch (1.1.0 or below) and have still some compiled Python binaries in your folder that Python is now wrongly using when starting OctoPrint instead of the correct code. The reason is that git is not aware of those files (since they are created by the Python runtime and not part of the git repository) and hence not automatically removed when switching branches. 
+
+For the specific case quoted above you can just delete `src/octoprint/server/util` (in `devel` it's a folder, in `master` the necessary code instead lies in `src/octoprint/server/util.py` and that the folder also stays due to the contained `pyc` files is the reason of that weird error), e.g. on OctoPi do:
+
+    cd ~/OctoPrint
+    rm -r src/octoprint/server/util
+
+In general you can (under Linux or Git Bash) get rid of the `pyc` files via the following commandline (see also [this answer on Stack Overflow](https://stackoverflow.com/questions/785519/how-do-i-remove-all-pyc-files-from-a-project)):
+
+    find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm
+
+Alternatively, if you are absolutely sure that you have no custom changes made to your OctoPrint source folder, you can also instruct git to clean up anything that's not under source control via [git clean](http://git-scm.com/docs/git-clean):
+
+    git clean -d
+
+Be careful though, that really will delete anything in the OctoPrint source directory that's not under source control (your config should not be located in there unless you've moved it there yourself, so don't worry about that), so be very sure that this is really what you want -- best do a dry-run first with `git clean -d -n` to be on the safe side.
+
+I'll look into somehow making a safe clean up part of the setup script.
 
 ----
 

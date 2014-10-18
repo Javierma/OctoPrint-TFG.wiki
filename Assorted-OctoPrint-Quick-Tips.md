@@ -8,7 +8,7 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 ## Index
 
-[How to use SSH/SFTP on the Raspberry Pi - a small tutorial](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shh-on-the-RPi)
+[How to use SSH/SFTP on the Raspberry Pi - a small tutorial](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#how-to-use-sshsftp-on-the-raspberry-pi---a-small-tutorial)
 
 [Shellinabox - SSH using your Web browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-web-browser)
 

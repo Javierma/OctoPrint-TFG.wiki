@@ -8,11 +8,21 @@ Please add any quick tips for Octoprint that you can think of in this Wiki page!
 
 ## Index
 
+[How to use SSH/SFTP on the Raspberry Pi - a small tutorial](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shh-on-the-RPi)
+
 [Shellinabox - SSH using your Web browser](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#shellinabox---ssh-using-your-web-browser)
 
 [Flashing a new Arduino firmware directly from your OctoPrint host](https://github.com/foosel/OctoPrint/wiki/Assorted-OctoPrint-Quick-Tips#flashing-a-new-arduino-firmware-directly-from-your-octoprint-host)
 
 ****
+
+### How to use SSH/SFTP on the Raspberry Pi - a small tutorial
+
+Eventually you'll need direct access to your Raspberry Pi OctoPrint host, by which I mean direct access to the RPi's command line and file system. Check this small tutorial if you are not yet familiar with SSH and SFTP:
+
+http://www.rkblog.rk.edu.pl/w/p/remote-programming-mini-pc-raspberry-pi-or-beaglebone-black/
+
+***
 
 ### Shellinabox - SSH using your Web browser
 

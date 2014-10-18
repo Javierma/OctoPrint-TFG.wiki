@@ -6,11 +6,15 @@ From Wikipedia:
 
 _Feature creep, creeping featurism or featuritis is the ongoing expansion or addition of new features in a product, such as in computer software. Extra features go beyond the basic function of the product and so can result in over-complication rather than simple design._
 
+----
+
 /irony mode on/
 
 We'll assume you had this great idea (yes, _of course_ it's a great idea!) for **a new killer feature** for OctoPrint and you have decided to share it with the rest of the world, and you'll want to have it implemented by somebody else (e.g. Gina) because unfortunately you don't have the time to do it yourself.
 
 /irony mode off/
+
+----
 
 Right... Please, think twice about requesting a new feature by creating a new issue in the issue tracker.
 Before you decide to go ahead and post your new feature request, try to think about the following:

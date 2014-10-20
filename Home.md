@@ -65,4 +65,5 @@ Contributing
 ------------
 
 * [How to file a bug report](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
+* [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
 * [Wanted: Help!](https://github.com/foosel/OctoPrint/wiki/Wanted:-Help!)

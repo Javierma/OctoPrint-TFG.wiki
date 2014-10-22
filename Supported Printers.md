@@ -103,7 +103,7 @@ Tested and works
    * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Baudrate 115200. Works flawlessly using RPi and all defaults.  
 * [RigidBot] (http://www.inventapart.com/)
    *  tested by [Wildvuur](https://github.com/Wildvuur), works on Raspberry Pi with Octopi, stock firmware is Marlin @ 115200 baudrate. [Here](http://rigidtalk.com/wiki/) is a nice wiki for RigidBot. RigidBot is funded on [kickstarter](https://www.kickstarter.com/projects/1650950769/rigidbot-3d-printer)
-* Custom milling platform
+* Custom milling platform w/Xylotex - XS-3525/8S-3 motor drivers
    * tested by [WayneBuckhanan](https://github.com/WayneBuckhanan), Raspberry Pi running Raspbian @ 115200 baud rate
    * [Teensylu](http://reprap.org/wiki/Teensylu) control board [loaded](http://www.geeetech.com/wiki/index.php/Teensylu#Building_and_Programming_the_Firmware_.28For_LUFA_CDC_bootloader_pre-installed.29) with Teacup or Sprinter firmwares (both confirmed to work with the OctoPrint jog buttons and loading appropriate gcode). 
    * Teensylu on-board USB serial was extremely slow to be detected so applied a [Teensy fix](https://www.pjrc.com/teensy/troubleshoot.html) by editing "/lib/udev/rules.d/77-nm-probe-modem-capabilities.rules" to add this line:

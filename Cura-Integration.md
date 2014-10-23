@@ -1,3 +1,9 @@
+----
+
+**Note** The Cura Integration in the current `devel` branch has changed massively. It now directly calls CuraEngine instead of the full Cura installation and runs as a plugin. Please see [the documentation of the Cura plugin](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura) for information on how to setup slicing via Cura if you are running a recent `devel` build.
+
+----
+
 1. Install the current master branch of Octoprint on Raspbian using the instructions [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
 2. Install Cura on your Raspberry Pi
 

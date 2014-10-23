@@ -23,7 +23,7 @@ You'll need to install a new version of gcc and g++ and patch CuraEngine's Makef
     patch < CuraEngine.patch
     make CXX=g++-4.7
 
-After this has completed, you'll find your shiny new build of CuraEngine in the `build` folder.
+After this has completed, you'll find your shiny new build of CuraEngine in the `build` folder (full path for above example: `~/CuraEngine/build/CuraEngine`).
 
 # Configuring the plugin
 

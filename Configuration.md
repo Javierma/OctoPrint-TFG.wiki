@@ -1,4 +1,6 @@
-If not specified via the commandline, the configfile `config.yaml` for OctoPrint is expected in its settings folder, which is located at `~/.octoprint` on Linux, at `%APPDATA%/OctoPrint` on Windows and at `~/Library/Application Support/OctoPrint` on MacOS.
+## The main configuration file: config.yaml
+
+If not specified via the command line, the configuration file `config.yaml` for OctoPrint is expected in its settings folder, which unless defined differently via the command line is located at `~/.octoprint` on Linux, at `%APPDATA%/OctoPrint` on Windows and at `~/Library/Application Support/OctoPrint` on MacOS.
 
 Note that many of these settings are available from the "Settings" menu in OctoPrint itself.
 
@@ -391,3 +393,39 @@ The following settings are only relevant to you if you want to do OctoPrint deve
         # Whether to send "ok" responses with the line number that gets acknowledged by the "ok". Defaults
         # to false.
         okWithLinenumber: false
+
+## Configuring the amount of logging that takes place: logging.yaml
+
+----
+
+**Note:** Logging can currently only be configured in the `devel` branch of OctoPrint.
+
+----
+
+The logging configuration file `logging.yaml` for OctoPrint is expected in its settings folder, which unless defined differently on the command line is located at `~/.octoprint` on Linux, at `%APPDATA%/OctoPrint` on Windows and at `~/Library/Application Support/OctoPrint` on MacOS.
+
+You can use it to change the log levels of the individual components within OctoPrint, which might be necessary to help in debugging issues you are experiencing.
+
+If you need to change the default logging level within OctoPrint, create the file with a text editor of your choice (it's usually not there). The general format is this:
+
+    logger:
+      <component>:
+        level: <loglevel>
+
+with `<component>` being the internal OctoPrint component for which to change the loglevel, and `<loglevel>` being the new log level to set. An example for increasing the log level of the events and the file management components to `DEBUG` (the highest amount of logging) would be this `logging.yaml`:
+
+    logger:
+      octoprint.events:
+        level: DEBUG
+      octoprint.filemanager:
+        level: DEBUG
+
+A list of important components for which an increase in logging might be interesting follows:
+
+  * `octoprint.events`: the event sub system
+  * `octoprint.filemanager`: the file management layer
+  * `octoprint.plugin`: the plugin sub system
+  * `octoprint.plugins.<plugin>`: the plugin `<plugin>`, e.g. `octoprint.plugins.discovery` to change the log level of the [Discovery plugin](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery) or `octoprint.plugins.cura` to change the log level of the [Cura plugin](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura)
+  * `octoprint.slicing`: the slicing sub system
+
+This list will be expanded when deemed necessary.

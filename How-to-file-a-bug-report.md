@@ -1,6 +1,6 @@
 If you encounter an issue with OctoPrint, you are welcome to [submit a bug report](https://github.com/foosel/OctoPrint/issues/new). 
 
-Before you do so for the first time though please take a moment to read the following tips on how to make your bug report the best bug report an open source developer could wish for :)
+Before you do so for the first time though please take a moment to read the following page *completely*. Thank you! :)
 
 ## What should I do before submitting a ticket?
 
@@ -55,3 +55,5 @@ One is contained in the **"Terminal" tab** within OctoPrint's UI and is a log of
 There is also **OctoPrint's application log file**, which is by default located at `~/.octoprint/logs/octoprint.log` on Linux, `%APPDATA%\OctoPrint\logs\octoprint.log` on Windows and `~/Library/Application Support/OctoPrint/logs/octoprint.log` on MacOS. Please copy-paste this to pastebin or gist as well and provide a link in your ticket.
 
 It might happen that you are asked to provide a more **thorough log of the communication with the printer** if you haven't already done so, the `serial.log`. This is not written by default due to performance reasons, but you can enable it in the settings dialog. After enabling that log, please reproduce the problem again (connect to the printer, do whatever triggers it), then copy-paste `~/.octoprint/logs/serial.log` (Windows: `%APPDATA%\OctoPrint\logs\serial.log`, MacOS: `~/Library/Application Support/OctoPrint/logs/serial.log`) to pastebin or gist and provide the link in the ticket.
+
+[develonly] You might also be asked to provide a log with an increased log level. You can find information on how to do just that in the [Configuration wiki node](https://github.com/foosel/OctoPrint/wiki/Configuration#configuring-the-amount-of-logging-that-takes-place-loggingyaml).

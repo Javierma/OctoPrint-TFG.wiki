@@ -178,6 +178,16 @@ In general you can (under Linux or Git Bash) get rid of the `pyc` files via the 
 
     find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm
 
+----
+
+**[develonly]** The same functionality has also been integrated into the `clean` command of the `setup.py` script on the `devel` branch, so if you are on that branch, a simple
+
+    python setup.py clean
+
+will be enough.
+
+----
+
 Alternatively, if you are absolutely sure that you have no custom changes made to your OctoPrint source folder, you can also instruct git to clean up anything that's not under source control via [git clean](http://git-scm.com/docs/git-clean):
 
     git clean -d

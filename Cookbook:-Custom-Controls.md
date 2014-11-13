@@ -18,8 +18,8 @@ Adds two controls, one parametric control for enabling the fan which also allows
       command: M107
 
 ## Print speed and flow control
+Use these two adjust speed and flow control during printing. 
 
-    controls:
       - name: Printing Controls
         type: section
           - children: 

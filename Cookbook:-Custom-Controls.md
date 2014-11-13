@@ -17,6 +17,27 @@ Adds two controls, one parametric control for enabling the fan which also allows
       type: command
       command: M107
 
+## Print speed and flow control
+
+    controls:
+      - name: Printing Controls
+        type: section
+          - children: 
+            - command: M220 S%(speed)s
+              name: Printer Speed
+              type: parametric_command
+              input: 
+              - name: (0-200%)
+                parameter: speed
+                default: 100
+            - command: M221 S%(flow)s
+              name: Flow rate
+              type: parametric_command
+              input: 
+              - name: (0-200%)
+                parameter: flow
+                default: 100
+
 ## Get current position
 
 Adds a command that queries the current position of the print head and extruder from the printer, parses the corresponding response and displays it in the UI.

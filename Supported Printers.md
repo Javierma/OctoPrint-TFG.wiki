@@ -110,7 +110,8 @@ Tested and works
    * Teensylu on-board USB serial was extremely slow to be detected so applied a [Teensy fix](https://www.pjrc.com/teensy/troubleshoot.html) by editing "/lib/udev/rules.d/77-nm-probe-modem-capabilities.rules" to add this line:
 
 > SUBSYSTEMS=="usb", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[7-9]?", GOTO="nm_modem_probe_end"
-
+* [KLONER3D 240] (http://kloner3d.com/index-en.html)
+   *  tested by [Cavelot](https://github.com/cavelot) with Octopi+PiTFT @ 115200 baudrate on Chrome, Explorer and Firefox web browsers.
 
 Tested and definitely do not work
 ---------------------------------

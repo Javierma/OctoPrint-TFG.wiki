@@ -2,7 +2,7 @@
 
 ## Install Octoprint
 
-1. Install brew with the following command: `ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"` - This may also install Apple Command line Dev tools if they are not installed already
+1. Install brew with the following command: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` - This may also install Apple Command line Dev tools if they are not installed already
 
 2. Install python 2.7.x (inc pip): `brew install python`
 

@@ -250,12 +250,12 @@ User authentication
 In order to protect OctoPrint from unauthorized access, you have two options. For OctoPrint's built-in access control, please see [this guide](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control).
 
 If you only need password protection for your OctoPrint instance, not the full-fledged user management
-that the access control feature gives you, you can also make HAProxy do the work for you. Just change the `frontend public` section of your `/etc/haproxy/haproxy.cfg` to look like this:
+that the access control feature gives you, you can also make HAProxy do the work for you. Just change the your `/etc/haproxy/haproxy.cfg` to look something like this (take note of the new backend `octoprint_socket` and additional `acl` line in the backend `octoprint`):
 
     frontend public
         bind *:80
         use_backend webcam if { path_beg /webcam/ }
-        use_backend octoprint_socket if { path_beg /socket.io/ }
+        use_backend octoprint_socket if { path_beg /sockjs/ }
         default_backend octoprint
 
     backend octoprint

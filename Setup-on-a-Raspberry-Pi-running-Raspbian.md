@@ -223,7 +223,7 @@ I'm using the following configuration in `/etc/haproxy/haproxy.cfg`, for further
             default_backend octoprint
 
     backend octoprint
-            reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
+            reqrep ^([^\ :]*)\ /(.*)     \1\ /\2
             option forwardfor
             server octoprint1 127.0.0.1:5000
 
@@ -259,13 +259,13 @@ that the access control feature gives you, you can also make HAProxy do the work
         default_backend octoprint
 
     backend octoprint
-        reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
+        reqrep ^([^\ :]*)\ /(.*)     \1\ /\2
         server octoprint1 127.0.0.1:5000
         acl AuthOkay http_auth(L1)
         http-request auth realm octoprint if !AuthOkay
 
     backend octoprint_socket
-        reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
+        reqrep ^([^\ :]*)\ /(.*)     \1\ /\2
         server octoprint1 127.0.0.1:5000
 
     backend webcam

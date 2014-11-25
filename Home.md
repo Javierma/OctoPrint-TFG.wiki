@@ -38,6 +38,7 @@ Addons
 * [OctoScript](https://github.com/algspd/OctoScript) by ["algspd"](https://github.com/algspd): A commandline client for various functions of OctoPrint ready to be used in a print farm setup to concurrently remote control multiple printers/OctoPrint instances
 * [OctoPrint Raspberry Pi Case](http://www.thingiverse.com/thing:133856) by [Learn3DP](https://github.com/Learn3DP): A case for the Raspberry Pi with the OctoPrint logo
 * [Octowatch](https://github.com/jjg/octowatch) by [Jason Gullickson](https://github.com/jjg): A [Pebble](https://getpebble.com/) app for monitoring your printing progress directly on your wrist.
+* [OctoDoid](https://play.google.com/store/apps/details?id=de.moritz_zander.android.octoapp&hl=en) by Moritz Zander: An Android application remote control to monitor/control OctoPrint instances
 
 Plugins
 -------

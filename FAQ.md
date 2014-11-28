@@ -13,6 +13,7 @@
 
     * [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
     * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
+    * [Are there any other options to access OctoPrint from port 80?](https://github.com/foosel/OctoPrint/wiki/FAQ#are-there-any-other-options-to-access-octoprint-from-port-80)
     * [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
     * [High CPU usage when mjpg-streamer is running](https://github.com/foosel/OctoPrint/wiki/FAQ#high-cpu-usage-when-mjpg-streamer-is-running)
 

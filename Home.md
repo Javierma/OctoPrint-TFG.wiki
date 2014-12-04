@@ -36,6 +36,7 @@ Addons
 * [OctoPrint Raspberry Pi Case](http://www.thingiverse.com/thing:133856) by [Learn3DP](https://github.com/Learn3DP): A case for the Raspberry Pi with the OctoPrint logo
 * [Octowatch](https://github.com/jjg/octowatch) by [Jason Gullickson](https://github.com/jjg): A [Pebble](https://getpebble.com/) app for monitoring your printing progress directly on your wrist.
 * [OctoDoid](https://play.google.com/store/apps/details?id=de.moritz_zander.android.octoapp&hl=en) by Moritz Zander: An Android application remote control to monitor/control OctoPrint instances
+* [OctoDoid](https://play.google.com/store/apps/details?id=com.mariogrip.octoprint) by [Marius Gripsgard](https://github.com/mariogrip): An Opensource Android application remote control to monitor/control OctoPrint instances. [Source code](https://github.com/mariogrip/octodroid)
 
 Plugins
 -------

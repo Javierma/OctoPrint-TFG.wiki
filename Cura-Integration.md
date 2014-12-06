@@ -57,7 +57,7 @@ cd CuraEngine
 make
 cp build/* -r ./  
 cd ..  
-{ echo '#!/bin/sh'; echo 'PYTHONPATH=. python2 -m Cura.cura $@'; } >> cura.sh 
+{ echo '#!/bin/sh'; echo 'PYTHONPATH=. python2 -m Cura.cura "$@"'; } > cura.sh 
 chmod +x cura.sh
 ```
 3. On another computer with Cura installed, adjust the settings as needed and save them as CuraConfig.ini by going to File > Save Profile.  

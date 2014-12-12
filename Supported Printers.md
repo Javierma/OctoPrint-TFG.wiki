@@ -39,6 +39,7 @@ Tested and works
 * Printrbot Simple Metal
    * tested by [bitli](https://github.com/bitli), Raspberry Pi under Octopi, Marlin Firmware with baudrate of 250000
    * tested by [Thidsa](https://github.com/thidsa), PC Windows7. Marlin, 250000 baud
+   * tested by [rarkenin](https://github.com/rarkenin), Raspbian on rPI B+, 250000 baud. Printer has stock firmware.
 * Bukobot
    * tested by [whosawhatsis](https://github.com/whosawhatsis), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * MakerGear Prusa

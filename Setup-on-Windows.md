@@ -7,7 +7,7 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 3. Install [`numpy`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) and [`pyserial`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyserial)
 4. Install [`netifaces`](https://pypi.python.org/pypi/netifaces)
 5. Acquire OctoPrint's source, either by cloning the Git respository at `https://github.com/foosel/OctoPrint.git` (you can use e.g. [TortoiseGit](https://code.google.com/p/tortoisegit/), [Git for Windows](http://msysgit.github.io/) or [Github for Windows](http://windows.github.com/)) or by downloading the current tarball of either the [`master`](https://github.com/foosel/OctoPrint/archive/master.zip) (for the stable version) or the [`development`](https://github.com/foosel/OctoPrint/archive/devel.zip) branch (for a less stable version including the most recent features being developed). If you are unsure, choose `master`. 
-6. Change into OctoPrint's source folder and perform a `pip install -r requirements.txt`
+6. Change into OctoPrint's source folder and perform a `python setup.py install` (or if you intend to make changes, `python setup.py develop`)
 7. Start OctoPrint simply by executing `run`.
 
 You can use something like [YawCAM](http://www.yawcam.com/) for similar functionality to MJPEG-Streamer under Windows. Enable the "HTTP" and "Stream" outputs. If you leave the configured ports at their defaults, your webcam configuration section in OctoPrint's config will then have to look like the following:

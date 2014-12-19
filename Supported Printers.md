@@ -113,7 +113,11 @@ Tested and works
    * Teensylu on-board USB serial was extremely slow to be detected so applied a [Teensy fix](https://www.pjrc.com/teensy/troubleshoot.html) by editing "/lib/udev/rules.d/77-nm-probe-modem-capabilities.rules" to add this line:
 
 > SUBSYSTEMS=="usb", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[7-9]?", GOTO="nm_modem_probe_end"
-
+* Smartrap
+   * tested by [yuyuyak](https://github.com/yuyuyak)
+   * RAMPS 1.4, Repetier firmware
+   * Pogoplug Mobile/Funtoo, everything the cheapest Chinese, works great
+   * I like pie after a movie, but the PP Mobile is $7, does it all, no issues w/setup
 
 Tested and definitely do not work
 ---------------------------------

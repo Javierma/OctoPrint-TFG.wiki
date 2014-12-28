@@ -125,3 +125,7 @@ Tested and definitely do not work
 
 * Tinkerine [Ditto+](http://www.tinkerine.com/store/3d-printers/ditto-plus/)
   * Octopi cannot connect over usb out of the box.
+* Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
+* Makerbot
+  * Makerbot up to Replicator 2: different protocol and file format (x3g), needs compatibility layer, patches welcome
+  * Makerbot Gen 5: proprietary protocol, nothing to be done, please complain to Makerbot

@@ -125,7 +125,7 @@ Tested and definitely do not work
 
 * Tinkerine [Ditto+](http://www.tinkerine.com/store/3d-printers/ditto-plus/)
   * Octopi cannot connect over usb out of the box.
-  * Should probably work just fine though by [configuring an additional poet pattern](https://github.com/foosel/OctoPrint/wiki/Configuration#serial) `/dev/cu.modem*` like described [here](http://www.tinkerine.com/forum/?page_id=5/pronterface/using-pronterface-for-ditto#p109), can anyone confirm this (@rillian?)
+  * Should probably work just fine though by [configuring an additional port pattern](https://github.com/foosel/OctoPrint/wiki/Configuration#serial) `/dev/cu.usbmodem*` like described [here](http://www.tinkerine.com/forum/?page_id=5/pronterface/using-pronterface-for-ditto#p109), can anyone confirm this (@rillian?)
 * Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
 * Makerbot
   * Makerbot up to Replicator 2: different protocol and file format (x3g), needs compatibility layer, patches welcome

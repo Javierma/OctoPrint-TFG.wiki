@@ -128,10 +128,12 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
 
 **[WIP]**
 
-  <Location /octoprint>
-    ProxyPass http://<myOctoPrintHost>:5000
-    ProxyPassReverse http://<myOctoPrintHost>:5000
+    <Location /octoprint>
+      ProxyPass http://<myOctoPrintHost>:5000
+      ProxyPassReverse http://<myOctoPrintHost>:5000
+  
+      RequestHeader set X-SCRIPT-NAME /octoprint
+      RequestHeader set X-SCHEME http
+    </Location>
 
-    RequestHeader set X-SCRIPT-NAME /octoprint
-    RequestHeader set X-SCHEME http
-  </Location>
+**Note** SockJS will not be able to communicate via native websockets with this, but it will fall back gracefully on XHR-Streaming.

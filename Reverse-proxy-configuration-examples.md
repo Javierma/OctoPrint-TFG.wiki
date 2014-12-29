@@ -27,11 +27,11 @@ If you just want to run OctoPrint on the server root of the reverse proxy with m
 
     frontend public
             bind *:80
+            http-request add-header X-Scheme https if { ssl_fc }
             use_backend webcam if { path_beg /webcam/ }
             default_backend octoprint
 
     backend octoprint
-            reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
             option forwardfor
             server octoprint1 127.0.0.1:5000
 
@@ -42,20 +42,18 @@ If you just want to run OctoPrint on the server root of the reverse proxy with m
 If you want to make it run on a different base URL, you'll need to instruct HAProxy to send a `X-Script-Name` header with each forwarded request to make OctoPrint generate correct URLs on its pages:
 
     backend octoprint
-      reqrep ^([^\ :]*)\ /(.*)  \1\ /\2
+      reqrep ^([^\ :]*)\ /octoprint/(.*)  \1\ /\2
       reqadd X-Script-Name:\ /octoprint
       option forwardfor
       server octoprint1 127.0.0.1:5000
 
-If you also want to run it SSL encrypted with HAProxy being the SSL terminator, you should also send a header of `X-Scheme` with each forwarded request to indicate `https` requests.
+If you also want to run it SSL encrypted with HAProxy being the SSL terminator, you should also send a header of `X-Scheme` with each forwarded request to indicate `https` requests. You can configure this in the frontend section like this:
 
-    backend octoprint
-      acl is-ssl  dst_port 443
-      reqrep ^([^\ :]*)\ /(.*)  \1\ /\2
-      reqadd X-Script-Name:\ /octoprint
-      reqadd X-Scheme:\ https  if is-ssl
-      option forwardfor
-      server octoprint1 127.0.0.1:5000
+    frontend public
+      ...
+      bind *:443 ssl crt /path/to/your/certificate.pem
+      http-request add-header X-Scheme https if { ssl_fc }
+      ...
 
 ## Nginx
 
@@ -125,3 +123,15 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
         proxy_set_header X-Scheme $scheme;
         proxy_set_header X-Script-Name /octoprint;
     }
+
+## Apache
+
+**[WIP]**
+
+  <Location /octoprint>
+    ProxyPass http://<myOctoPrintHost>:5000
+    ProxyPassReverse http://<myOctoPrintHost>:5000
+
+    RequestHeader set X-SCRIPT-NAME /octoprint
+    RequestHeader set X-SCHEME http
+  </Location>

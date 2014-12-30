@@ -46,12 +46,11 @@ If you want to make it run on a different base URL, you'll need to instruct HAPr
       option forwardfor
       server octoprint1 127.0.0.1:5000
 
-If you also want to run it SSL encrypted with HAProxy being the SSL terminator, you should also send a header of `X-Scheme` with each forwarded request to indicate `https` requests. You can configure this in the frontend section like this:
+If you also want to run it SSL encrypted with HAProxy being the SSL terminator, you should also send a header of `X-Scheme` with each forwarded request to indicate `https` requests. You can configure this in the backend section like this:
 
-    frontend public
+    backend octoprint
       ...
-      bind *:443 ssl crt /path/to/your/certificate.pem
-      http-request add-header X-Scheme https if { ssl_fc }
+      reqadd X-Scheme:\ https if { ssl_fc }
       ...
 
 ## Nginx

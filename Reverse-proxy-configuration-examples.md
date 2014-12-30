@@ -1,4 +1,4 @@
-If you want to run OctoPrint behind a reverse proxy such as [HAProxy](http://haproxy.1wt.eu/) or [Nginx](http://nginx.org/) you can find some configuration examples here.
+If you want to run OctoPrint behind a reverse proxy such as [HAProxy](http://haproxy.1wt.eu/) or [Nginx](http://nginx.org/) or Apache's [mod_proxy](https://httpd.apache.org/docs/current/mod/mod_proxy.html) you can find some configuration examples here.
 
 ## HAProxy
 
@@ -27,7 +27,6 @@ If you just want to run OctoPrint on the server root of the reverse proxy with m
 
     frontend public
             bind *:80
-            http-request add-header X-Scheme https if { ssl_fc }
             use_backend webcam if { path_beg /webcam/ }
             default_backend octoprint
 
@@ -89,8 +88,14 @@ For Nginx the basic forwarding configuration is something like this:
             server_name  localhost;
        	    client_max_body_size 25M;
             
+            location / {
+                proxy_pass http://octoprint/;
+                proxy_set_header Host $host;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            }
+    
             location /sockjs {
-                proxy_pass http://octoprint;   # NO trailing slash here!
+                proxy_pass http://octoprint; # NO trailing slash here!
                 proxy_http_version 1.1; 
                 proxy_set_header Upgrade $http_upgrade;    
                 proxy_set_header Connection "upgrade";    
@@ -100,12 +105,6 @@ For Nginx the basic forwarding configuration is something like this:
                 proxy_pass http://mjpg-streamer/;
             }
 
-            location / {
-                proxy_pass http://octoprint/;
-                proxy_set_header Host $host;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            }
-    
             # redirect server error pages to the static page /50x.html
             error_page   500 502 503 504  /50x.html;
             location = /50x.html {
@@ -114,7 +113,7 @@ For Nginx the basic forwarding configuration is something like this:
         }
     }
 
-If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprint`), you'll need to adjust the `location` definition slightly:
+If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprint`), you'll need to adjust the `location` definitions slightly:
 
     location /octoprint/ {
         proxy_pass http://octoprint/;
@@ -123,10 +122,29 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
         proxy_set_header X-Scheme $scheme;
         proxy_set_header X-Script-Name /octoprint;
     }
+    
+    location /octoprint/sockjs/ {
+        proxy_pass http://octoprint/sockjs; # NO trailing slash here!
+        proxy_http_version 1.1;
+        proxy_redirect off;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
 
 ## Apache
 
-**[WIP]**
+For Apache with `mod_proxy` the basic configuration is something among these lines:
+
+    <Location />
+      ProxyPass http://<myOctoPrintHost>:5000
+      ProxyPassReverse http://<myOctoPrintHost>:5000
+
+      RequestHeader set X-SCHEME http
+    </Location>
+
+If you want to use a different base URL, the configuration needs to reflect this:
 
     <Location /octoprint>
       ProxyPass http://<myOctoPrintHost>:5000

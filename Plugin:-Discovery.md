@@ -109,5 +109,3 @@ Clients should construct the full path to the OctoPrint instance from this infor
     http://[u[:p]@]host:port[path]
 
 See also [this documentation of `_http._tcp` TXT records](http://www.dns-sd.org/txtrecords.html) for more information.
-
-**Note:** A future version of the plugin will also define a field in the TXT record specifying if OctoPrint should be accessed via HTTPS instead of HTTP. The current proposal for this field's name is `s`, set to `true` for HTTPS access and unset or set to `false` for regular `HTTP` access.

@@ -86,6 +86,12 @@ The following snippet is a valid configuration example for the discovery plugin 
           
 # Announced Services
 
+## ZeroConf Service `_http._tcp`
+
+If [pybonjour](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery#installing-pybonjour) is correctly installed, OctoPrint will announce itself on the network via DNS-SD as service `_http._tcp`, with the TXT record containing the standard fields. 
+
+See also [this documentation of `_http._tcp` TXT records](http://www.dns-sd.org/txtrecords.html) for more information.
+
 ## ZeroConf Service `_octoprint._tcp`
 
 If [pybonjour](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery#installing-pybonjour) is correctly installed, OctoPrint will announce itself on the network via DNS-SD as service `_octoprint._tcp`. The TXT record may contain the following fields:
@@ -102,6 +108,6 @@ Clients should construct the full path to the OctoPrint instance from this infor
 
     http://[u[:p]@]host:port[path]
 
-See also [this documentation of `_http._tcp` TXT records](http://www.dns-sd.org/txtrecords.html) for more information on that.
+See also [this documentation of `_http._tcp` TXT records](http://www.dns-sd.org/txtrecords.html) for more information.
 
 **Note:** A future version of the plugin will also define a field in the TXT record specifying if OctoPrint should be accessed via HTTPS instead of HTTP. The current proposal for this field's name is `s`, set to `true` for HTTPS access and unset or set to `false` for regular `HTTP` access.

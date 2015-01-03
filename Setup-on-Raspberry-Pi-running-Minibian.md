@@ -13,3 +13,5 @@ Also you need a softlink:
 `sudo ln -s /usr/include/libv4l1-videodev.h /usr/include/linux/videodev.h`
 
 Don't forget to relog after adding user to the group _video_.
+
+Or follow [this guide](http://jacobsalmela.com/raspberry-pi-webcam-using-mjpg-streamer-over-internet/).

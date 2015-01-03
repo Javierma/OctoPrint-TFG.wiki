@@ -138,3 +138,19 @@ Version for OctoPrint versions less than 1.1.0 to add to `events > systemCommand
       event: PrintDone
 
 ----
+
+## Automatically start/stop mjpg_streamer via eventhooks
+
+In config.yaml add the following commands to your subscriptions for PrintStarted and PrintDone to automatically start and stop mjpg-streamer during prints in versions newer than 1.1.0.  This way the mjpg-streamer isn't running all the time as in the OctoPi implementation.
+
+Note: This recipe explains things for a scratch Raspbian based setup and does not work directly with OctoPi. It also assumes that you've got `mjpg-streamer` setup as explained [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#webcam) and listening on port 8080.
+
+    events:
+      enabled: True
+    - subscriptions:
+      - event: PrintStarted
+        command: mjpg_streamer -b -i "/usr/local/lib/input_uvc.so -n" -o "/usr/local/lib/output_http.so -w /usr/local/www"
+        type: system
+      - event: PrintDone
+        command: killall mjpg_streamer
+        type: system

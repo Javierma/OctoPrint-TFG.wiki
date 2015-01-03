@@ -57,3 +57,19 @@ Note: You'll have to add a sudo rule for the system user OctoPrint is running un
     pi@raspberrypi ~ $ sudo -s
     root@raspberrypi:/home/pi# echo "pi ALL=NOPASSWD: /usr/bin/apt-get" > /etc/sudoers.d/octoprint-aptget
     root@raspberrypi:/home/pi# exit
+
+## Add Start/Stop Webcam actions to system menu.
+In config.yaml add the following commands to your system actions collection in versions newer than 1.1.0 to enable manual start and stop of mjpg_streamer.  Compliments the eventhook method of starting stopping the webcam during prints found [here](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks#automatically-startstop-mjpg_streamer-via-eventhooks).
+
+Note: This recipe explains things for a scratch Raspbian based setup and may not work correctly with OctoPi. It also assumes that you've got `mjpg-streamer` setup as explained [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#webcam) and listening on port 8080.
+
+    system:
+      actions:
+      - action: streamon
+        command: mjpg_streamer -b -i "/usr/local/lib/input_uvc.so -n" -o "/usr/local/lib/output_http.so -w /usr/local/www"
+        confirm: false
+        name: Start Webcam
+      - action: streamoff
+        command: killall mjpg_streamer
+        confirm: false
+        name: Stop Webcam

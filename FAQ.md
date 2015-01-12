@@ -15,6 +15,7 @@
     * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
     * [Are there any other options to access OctoPrint from port 80?](https://github.com/foosel/OctoPrint/wiki/FAQ#are-there-any-other-options-to-access-octoprint-from-port-80)
     * [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
+    * [I see a lot of "communication timeout" messages in the log](https://github.com/foosel/OctoPrint/wiki/FAQ#i-see-a-lot-of-communication-timeout-messages-in-the-log)
     * [High CPU usage when mjpg-streamer is running](https://github.com/foosel/OctoPrint/wiki/FAQ#high-cpu-usage-when-mjpg-streamer-is-running)
 
   * **Updating OctoPrint**
@@ -115,7 +116,15 @@ If OctoPrint can't seem to connect to your printer although the printer appears 
     Changing monitoring state from 'Connecting' to 'Closed'
     Connection closed, closing down monitor
 
-you should try to increasing your Connection timeouts in the Settings. Open your Settings page and in the "Serial Connection" section modify the values for "Connection Timeout" and "Communication Timeout" and possibly also the others if that doesn't help on its own.
+you should try to increasing your Connection timeouts in the Settings. Open your Settings page and in the "Serial Connection" section modify the values for "Connection Timeout" and "Communication Timeout" and possibly also the others if that doesn't help on its own:
+
+![Settings with Connection and Communication Timeouts highlighted](http://i.imgur.com/nyzBqqf.png)
+
+### I see a lot of "communication timeout" messages in the log
+
+Your printer is taking a bit too long to respond and so OctoPrint assumes it has gone AWOL and tries to tickle it back into replying. This is a known issue with the current communication layer and a fix is in progress, but in the meantime please try increasing the value for your "Communication Timeout" in the Settings. Open your Settings page and in the "Serial Connection" section modify the value for "Communication Timeout":
+
+![Settings with Communication Timeout highlighted](http://i.imgur.com/KsIyywJ.png)
 
 ### High CPU usage when mjpg-streamer is running
 

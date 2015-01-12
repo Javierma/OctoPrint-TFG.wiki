@@ -50,6 +50,7 @@ Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin 
 * [growl](https://github.com/OctoPrint/OctoPrint-Growl): Get [Growl](https://en.wikipedia.org/wiki/Growl_(software)) notifications from OctoPrint
 * [netconnectd](https://github.com/OctoPrint/OctoPrint-Netconnectd): Client for [netconnectd](https://github.com/foosel/netconnectd) that allows configuration of netconnectd through OctoPrint's settings dialog. It's only available for Linux right now.
 * [Project LawnFig](https://github.com/quillford/LawnFig/tree/master/OctoPrint): Control your OctoPrint connected printer(s) with a joystick (tested with an Xbox controller)
+* [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura to your OctoPrint server with this plugin
 
 Compatibility
 -------------

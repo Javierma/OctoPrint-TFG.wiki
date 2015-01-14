@@ -6,11 +6,11 @@ Using [youtube-upload](https://code.google.com/p/youtube-upload/) and the `Movie
 
 You'll need to install `youtube-upload` first. Assuming you are on a Pi, this can accomplished via
 
-~~sudo apt-get install python-gdata~~
-~~wget http://youtube-upload.googlecode.com/files/youtube-upload-0.7.3.tgz~~
-~~tar xfz youtube-upload-0.7.3.tgz~~
-~~cd youtube-upload-0.7.3~~
-~~sudo python setup.py install~~
+    ~~sudo apt-get install python-gdata~~
+    ~~wget http://youtube-upload.googlecode.com/files/youtube-upload-0.7.3.tgz~~
+    ~~tar xfz youtube-upload-0.7.3.tgz~~
+    ~~cd youtube-upload-0.7.3~~
+    ~~sudo python setup.py install~~
 
 
     sudo apt-get install python-gdata

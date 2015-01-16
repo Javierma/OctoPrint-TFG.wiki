@@ -39,6 +39,8 @@ Addons
 * [Octowatch](https://github.com/jjg/octowatch) by [Jason Gullickson](https://github.com/jjg): A [Pebble](https://getpebble.com/) app for monitoring your printing progress directly on your wrist.
 * [OctoDroid](https://play.google.com/store/apps/details?id=de.moritz_zander.android.octoapp&hl=en) by Moritz Zander: An Android application remote control to monitor/control OctoPrint instances
 * [OctoDroid](https://play.google.com/store/apps/details?id=com.mariogrip.octoprint) by [Marius Gripsgard](https://github.com/mariogrip): An Opensource Android application remote control to monitor/control OctoPrint instances. [Source code](https://github.com/mariogrip/octodroid)
+* [Project LawnFig](https://github.com/quillford/LawnFig/tree/master/OctoPrint): Control your OctoPrint connected printer(s) with a joystick (tested with an Xbox controller)
+* [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura to your OctoPrint server with this plugin
 
 Plugins
 -------
@@ -49,8 +51,6 @@ Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin 
 * [cura (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura): Allows slicing uploaded STL files via Cura.
 * [growl](https://github.com/OctoPrint/OctoPrint-Growl): Get [Growl](https://en.wikipedia.org/wiki/Growl_(software)) notifications from OctoPrint
 * [netconnectd](https://github.com/OctoPrint/OctoPrint-Netconnectd): Client for [netconnectd](https://github.com/foosel/netconnectd) that allows configuration of netconnectd through OctoPrint's settings dialog. It's only available for Linux right now.
-* [Project LawnFig](https://github.com/quillford/LawnFig/tree/master/OctoPrint): Control your OctoPrint connected printer(s) with a joystick (tested with an Xbox controller)
-* [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura to your OctoPrint server with this plugin
 
 Compatibility
 -------------

@@ -8,6 +8,7 @@
     * [Does OctoPrint support Makerbot printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-printers)
     * [I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
     * [I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?](https://github.com/foosel/OctoPrint/wiki/FAQ#ive-created-a-port-forward-for-octoprint-in-my-router-and-i-can-now-access-octoprint-from-the-internet-just-fine-but-the-webcam-image-doesnt-work-what-do-i-need-to-do)
+    * [Why doesn't OctoPrint show me the current hotend position anywhere?](#why-doesnt-octoprint-show-me-the-current-hotend-position-anywhere)
 
   * **Running OctoPrint**
 
@@ -53,6 +54,14 @@ Another way of doing this is to use a service such as [ngrok](https://ngrok.com)
 ### I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?
 
 If you want to access OctoPrint from the internet including webcam support, I strongly suggest you [put haproxy in front of it and make everything reachable under port 80](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (**OctoPi users: No need to do anything, OctoPi already comes [preconfigured this way](https://github.com/foosel/OctoPrint/wiki/FAQ#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work), so hands off!**), because otherwise getting the webcam to work from within and without your local network will be impossible. So just configure haproxy [as described](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (or alternatively use [another reverse proxy](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)), then just forward **only port 80** in your router and configure OctoPrint to use `/webcam/?action=stream` as Stream URL. This is **not** a typo, it is a relative URL that will make it work "magically".
+
+### Why doesn't OctoPrint show me the current hotend position anywhere?
+
+Because there's no way to get it from the printer without constantly querying it. It can be queried from the printer's firmware using ``M114``, however in order for that information to be actually useful (e.g. in order to use it to trigger timelapse snapshots or do other nifty stuff) that command would have to be issued *after any command sent to the printer* and also in certain time intervals (since the printer might have moved the head due to being instructed to do that via an LCD menu or because it's printing from SD). The connection between OctoPrint and printer is limited to serial speeds, so 250000 baud at max. This transmission speed can already be maxed out now by just streaming gcode with a lot of short moves (e.g. curve segments). Imagine what would happen if OctoPrint added another command just to query the current head position from the printer after every command sent to the printer in such a scenario. The transmission rate would half, leading to blobby ugly prints, and all that just for some fancy display of where the head is right now or the possibility to trigger timelapse pictures always at the same position. That's just not worth the loss in quality.
+
+Also be aware that OctoPrint can't track that information on it's own either by just adding up any moves sent via it - what about moves not triggered by itself but the printer (see above as to how)?
+
+If you desperately need to have the printhead position displayed somewhere, take a look at [a custom feedback command](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls#get-current-position) instead. But unless firmware starts to send this information with every acknowledgement of a received command, this won't get added to OctoPrint's core code due to a wrong cost/usefulness ratio.
 
 ----
 

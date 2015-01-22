@@ -37,9 +37,9 @@
 
 ### Does OctoPrint support Makerbot printers?
 
-No, not out of the box. Makerbot talks s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and thanks to the closed source firmware also do not have any means to otherwise determine how to talk to those printers.
+No. Makerbot up to Gen5 talk s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and even if I had, I prefer to refrain from supporting  [a company with like that](http://bit.ly/say-no-to-makerbot).
 
-My suggestion is, if you want to use OctoPrint with a Makerbot printer you either try to figure out how to put some open firmware like Marlin on it, switch to an opensource printer (those have way better community support too) or -- if you are able to and have the time -- contribute a working alternative communication layer (I'd be happy to lend a helping hand in this).
+My suggestion is, if you want a web interface for your Makerbot printer to either [take a look at BotQueue](https://www.botqueue.com/), if you are able to and have the time contribute a working alternative communication layer (I'd be happy to lend a helping hand in this) or switch to an opensource printer (those have way better community support too).
 
 ### I want to access my OctoPrint installation from the internet, how do I do that?
 

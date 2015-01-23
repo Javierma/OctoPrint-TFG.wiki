@@ -40,17 +40,17 @@ Your bug report should **always follow this template**:
        System running Browser (if applicable - always 
        include if unsure):
 
-    6. Link to octoprint.log on gist.github.com or pastebin.com:
+    7. Link to octoprint.log on gist.github.com or pastebin.com:
 
-    7. Link to contents of terminal tab or serial.log on 
+    8. Link to contents of terminal tab or serial.log on 
        gist.github.com or pastebin.com (if applicable - always 
        include if unsure):
 
-    8. Link to contents of Javascript console in the browser 
+    9. Link to contents of Javascript console in the browser 
        on gist.github.com or pastebin.com (if applicable - 
        always include if unsure):
 
-    9. Screenshot(s) showing the problem (if applicable)
+    10. Screenshot(s) showing the problem (if applicable)
 
 **TO VERIFY THAT YOU'VE FOLLOWED THESE INSTRUCTIONS** you also need to add the phrase "I have read the FAQ" somewhere in the ticket -- yes, I'm serious.
 

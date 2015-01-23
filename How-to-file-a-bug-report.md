@@ -4,13 +4,22 @@ Before you do so for the first time though please take a moment to read the foll
 
 ## What should I do before submitting a ticket?
 
-First take a look into the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ) -- the issue you are encountering might already be solved or a workaround might be documented.
+1. **Read the [Contribution Guidelines](https://github.com/foosel/OctoPrint/blob/master/CONTRIBUTING.md)** -- they
+   are linked on top of every ticket submission formular and not adhering to them will get your ticket closed 
+   directly.
+2. **Read the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ)** -- the issue you are encountering 
+   might already be solved, a workaround might be documented or the issue might not be an issue but intended 
+   behaviour.
+3. Please make sure to **test out the current version** of OctoPrint to see whether the problem you are 
+   encountering still exists. To do this please update your installation of OctoPrint via `git pull && python 
+   setup.py install` (OctoPi Users: Please refer to the FAQ for update instructions).
 
-Please make sure to **test out the current version** of OctoPrint to see whether the problem you are encountering still exists. To do this please update your installation of OctoPrint via `git pull && python setup.py install`.
+   If you are feeling up to it you might also want to try the current development version of OctoPrint (if you 
+   aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an 
+   update: `git pull && python setup.py install` (OctoPi Users: Please refer to the FAQ for update instructions).
+4. The problem still exists? Then **look through the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues))** to check if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it. Take the time to filter through possible duplicates and be really sure that your problem definitely is a new one.
 
-If you are feeling up to it you might also want to try the current development version of OctoPrint (if you aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an update: `git pull && python setup.py install`.
-
-The problem still exists? Then please first **look through** the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues)) if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it.
+Tickets for which it is obvious that these steps have not been followed will be directly closed without further comment.
 
 ## What should I include in a ticket?
 
@@ -22,21 +31,26 @@ Your bug report should **always follow this template**:
 
     3. What happened instead?
 
-    4. Branch & Commit or Version:
+    4. Branch & Commit or Version of OctoPrint:
 
-    5. Printer model & used firmware incl. version
+    5. Printer model & used firmware incl. version (if applicable - always include if unsure):
+
+    6. Browser and Version of Browser, Operating System running Browser (if applicable - always include if 
+       unsure):
 
     6. Link to octoprint.log on gist.github.com or pastebin.com:
 
-    7. Link to contents of terminal tab on gist.github.com or pastebin.com:
+    7. Link to contents of terminal tab or serial.log on gist.github.com or pastebin.com (if applicable - always 
+       include if unsure):
 
-Your bug report should include **what you were doing** in the software when you encountered it, **what you were expecting** to happen and **what happened instead**.
+    8. Link to contents of Javascript console in the browser on gist.github.com or pastebin.com (if applicable - 
+       always include if unsure):
 
-In most cases it will also be necessary to take a look at a log of what happened on your end (if you are unsure if that might be relevant, please include a log nevertheless). A description of where you can find the two most important logs to please **always include** and an optional third one you may include right from the beginning to make things easier can be found below.
+    9. Screenshot(s) showing the problem (if applicable)
 
-**TO VERIFY THAT YOU'VE READ THIS** you also need to add the phrase "I love cookies" somewhere in the ticket -- yes, I'm serious.
+**TO VERIFY THAT YOU'VE FOLLOWED THESE INSTRUCTIONS** you also need to add the phrase "I have read the FAQ" somewhere in the ticket -- yes, I'm serious.
 
-**BE AWARE THAT BUG REPORTS NOT PROVIDING ALL OF THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
+**BE AWARE THAT BUG REPORTS NOT PROVIDING ALL (!) OF THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
 
 ## Where can I find which branch and commit or version I'm on?
 
@@ -44,7 +58,7 @@ You can find out all of them by taking a look into the lower left corner of the 
 
 ![Current git branch and commit or version info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)
 
-If you don't have access to the UI you can find out that information via the command line as well. Either `./run --version` or `python setup.py version` in OctoPrint's folder will tell you the version of OctoPrint you are running (note: if it doesn't then you are running a version older than 1.1.0, *please upgrade*). A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git rev-parse HEAD` will tell you the current commit. 
+If you don't have access to the UI you can find out that information via the command line as well. Either `./run --version` or `python setup.py version` in OctoPrint's folder will tell you the version of OctoPrint you are running (note: if it doesn't then you are running a version older than 1.1.0, *upgrade now*). A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git rev-parse HEAD` will tell you the current commit. 
 
 ## Where can I find those log files you keep talking about?
 
@@ -57,3 +71,11 @@ There is also **OctoPrint's application log file**, which is by default located 
 It might happen that you are asked to provide a more **thorough log of the communication with the printer** if you haven't already done so, the `serial.log`. This is not written by default due to performance reasons, but you can enable it in the settings dialog. After enabling that log, please reproduce the problem again (connect to the printer, do whatever triggers it), then copy-paste `~/.octoprint/logs/serial.log` (Windows: `%APPDATA%\OctoPrint\logs\serial.log`, MacOS: `~/Library/Application Support/OctoPrint/logs/serial.log`) to pastebin or gist and provide the link in the ticket.
 
 [develonly] You might also be asked to provide a log with an increased log level. You can find information on how to do just that in the [Configuration wiki node](https://github.com/foosel/OctoPrint/wiki/Configuration#loggingyaml).
+
+## Where can I find my browser's error console?
+
+See [How to open the Javascript Console in different browsers](https://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers)
+
+## History
+
+  * 2015-01-23: Updated ticket template and steps to follow before opening a new issue.

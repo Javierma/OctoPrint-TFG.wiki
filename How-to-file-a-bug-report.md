@@ -33,17 +33,21 @@ Your bug report should **always follow this template**:
 
     4. Branch & Commit or Version of OctoPrint:
 
-    5. Printer model & used firmware incl. version (if applicable - always include if unsure):
+    5. Printer model & used firmware incl. version
+       (if applicable - always include if unsure):
 
-    6. Browser and Version of Browser, Operating System running Browser (if applicable - always include if 
-       unsure):
+    6. Browser and Version of Browser, Operating 
+       System running Browser (if applicable - always 
+       include if unsure):
 
     6. Link to octoprint.log on gist.github.com or pastebin.com:
 
-    7. Link to contents of terminal tab or serial.log on gist.github.com or pastebin.com (if applicable - always 
+    7. Link to contents of terminal tab or serial.log on 
+       gist.github.com or pastebin.com (if applicable - always 
        include if unsure):
 
-    8. Link to contents of Javascript console in the browser on gist.github.com or pastebin.com (if applicable - 
+    8. Link to contents of Javascript console in the browser 
+       on gist.github.com or pastebin.com (if applicable - 
        always include if unsure):
 
     9. Screenshot(s) showing the problem (if applicable)

@@ -53,6 +53,7 @@ Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin 
 * [netconnectd](https://github.com/OctoPrint/OctoPrint-Netconnectd): Client for [netconnectd](https://github.com/foosel/netconnectd) that allows configuration of netconnectd through OctoPrint's settings dialog. It's only available for Linux right now.
 * [MatterSlicer](https://github.com/dattas/OctoPrint-MatterSlice): Allows slicing uploaded STL files via MatterSlicer
 * [AtCommands](https://github.com/dattas/OctoPrint-Atcommands): Allows @ commands to be read from gcode files
+* [NavbarTemp](https://github.com/imrahil/OctoPrint-NavbarTemp): Displays hotend/bed temperatures on navbar
 
 Compatibility
 -------------

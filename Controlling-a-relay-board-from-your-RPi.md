@@ -55,3 +55,34 @@ In our case we only need "gpio -g mode xx out/in". For example (in your config.y
 ## Alternative solution
 
 If you have a computer PSU. A cheaper solution (probably) is to have one of the GPIO pins pull PS_ON (green wire on the ATX connector) low. I do this with an NPN transistor: The base is connected to the GPIO pin on the Raspberry Pi in series with a resistor (in my case 5kΩ, but it of course depends on what kind of transistor you are using). The collector is connected to PS_ON, and the emitter is connected to ground on the ATX (any black wire). The RPI and PSU need to have a common ground reference. By having a USB cable connect to the printer electronics, in my case Printrboard, they automatically share ground (maybe not an optimal solution, but it works fine for me!).
+
+## Using a Grove Relay with the OctoPi image
+
+The SeeedStudio [Grove Relay Board](http://www.seeedstudio.com/wiki/Grove_-_Relay) is readily available, and very easy to get working.
+
+You will need to install WiringPi as above. 
+
+Connect the Relay board to the Raspberry Pi as follows: 
+* VCC -> 5v
+* GND -> GND
+* Signal -> any GPIO pin, I used Pin 18
+
+In /etc/init.d/octoprint, add the following at line 77, before **RETVAL="$?"**
+
+    gpio export 18 out
+
+Where "18" is the GPIO pin you're using. 
+
+Next, add to ~/.octoprint/config.yaml, in the system>actions section:
+
+    - action: printer on
+      command: gpio -g write 18 1
+      name: Turn on the printer
+    - action printer off
+      command: gpio -g write 18 0
+      confirm: You are about to turn off the printer.
+      name: Turn off the printer
+
+Next, restart your Raspberry Pi. You should now have two options in the System menu. Test them by clicking the options - the relay should turn on and off, and the LED on the Grove Relay Board will light up. Once you have confirmed the relay is working as intended, you can connect the power supply. 
+
+You should be connecting the "hot" side of the power supply - so connect the +V to one screw terminal, and a length of appropriate wire to the other one. Then connect the wire to the +V on the printer. Now the menu options should control the printer power!

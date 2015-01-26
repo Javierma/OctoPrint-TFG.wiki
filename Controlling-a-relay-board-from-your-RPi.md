@@ -78,7 +78,7 @@ Next, add to ~/.octoprint/config.yaml, in the system>actions section:
     - action: printer on
       command: gpio -g write 18 1
       name: Turn on the printer
-    - action printer off
+    - action: printer off
       command: gpio -g write 18 0
       confirm: You are about to turn off the printer.
       name: Turn off the printer

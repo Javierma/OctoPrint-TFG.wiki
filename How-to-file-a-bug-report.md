@@ -4,20 +4,28 @@ Before you do so for the first time though please take a moment to read the foll
 
 ## What should I do before submitting a ticket?
 
-1. **Read the [Contribution Guidelines](https://github.com/foosel/OctoPrint/blob/master/CONTRIBUTING.md)** -- they
+1. **Make sure you are at the right location** -- this is the Github repository of OctoPrint, which is the 3d 
+   print server and corresponding web interface itself. **This is not the Github respository of OctoPi**, which is 
+   the preconfigured Raspberry Pi image including OctoPrint among other things - that one can be found 
+   [here](https://github.com/guysoft/OctoPi). Please note that while I do have some entries regarding OctoPi in 
+   the FAQ, any bugs should be reported in the [proper bug tracker](https://github.com/guysoft/OctoPi/issues) 
+   which - again - is not here. **This is also not the Github repository of any OctoPrint Plugins you 
+   might have installed** - report any issues with those in their corresponding bug tracker (probably linked to 
+   from where you got the plugin in the first place).
+2. **Read the [Contribution Guidelines](https://github.com/foosel/OctoPrint/blob/master/CONTRIBUTING.md)** -- they
    are linked on top of every ticket submission formular and not adhering to them will get your ticket closed 
    directly.
-2. **Read the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ)** -- the issue you are encountering 
+3. **Read the [FAQ](https://github.com/foosel/OctoPrint/wiki/FAQ)** -- the issue you are encountering 
    might already be solved, a workaround might be documented or the issue might not be an issue but intended 
    behaviour.
-3. Please make sure to **test out the current version** of OctoPrint to see whether the problem you are 
+4. Please make sure to **test out the current version** of OctoPrint to see whether the problem you are 
    encountering still exists. To do this please update your installation of OctoPrint via `git pull && python 
    setup.py install` (OctoPi Users: Please refer to the FAQ for update instructions).
 
    If you are feeling up to it you might also want to try the current development version of OctoPrint (if you 
    aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an 
    update: `git pull && python setup.py install` (OctoPi Users: Please refer to the FAQ for update instructions).
-4. The problem still exists? Then **look through the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues))** to check if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it. Take the time to filter through possible duplicates and be really sure that your problem definitely is a new one.
+5. The problem still exists? Then **look through the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues))** to check if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it. Take the time to filter through possible duplicates and be really sure that your problem definitely is a new one.
 
 Tickets for which it is obvious that these steps have not been followed will be directly closed without further comment.
 
@@ -83,3 +91,4 @@ See [How to open the Javascript Console in different browsers](https://webmaster
 ## History
 
   * 2015-01-23: Updated ticket template and steps to follow before opening a new issue.
+  * 2015-01-26: Clarified that this is the repository of the OctoPrint project, not the one of OctoPi or any plugins.

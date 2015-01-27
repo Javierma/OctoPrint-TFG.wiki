@@ -241,15 +241,17 @@ For OctoPi >= 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `~/oprint/bin/python setup.py install`
-4. `sudo service octoprint restart`
+3. `find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
+4. `~/oprint/bin/python setup.py install`
+5. `sudo service octoprint restart`
 
 For OctoPi < 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `~/oprint/bin/pip install -r requirements.txt`
-4. `sudo reboot` (**This will reboot your Pi!**)
+3. `find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
+4. `~/oprint/bin/pip install -r requirements.txt`
+5. `sudo reboot` (**This will reboot your Pi!**)
 
 ### How can I switch the branch of the OctoPrint installation on my OctoPi image?
 
@@ -259,15 +261,17 @@ For OctoPi >= 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull && git checkout devel`
-3. `~/oprint/bin/python setup.py install`
-4. `sudo service octoprint restart`
+3. `~/oprint/bin/python setup.py clean`
+4. `~/oprint/bin/python setup.py install`
+5. `sudo service octoprint restart`
 
 For OctoPi < 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git checkout devel && git pull`
-3. `~/oprint/bin/pip install -r requirements.txt`
-4. `sudo reboot` (**This will reboot your Pi!**)
+3. `~/oprint/bin/python setup.py clean`
+4. `~/oprint/bin/pip install -r requirements.txt`
+5. `sudo reboot` (**This will reboot your Pi!**)
 
 To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).
 

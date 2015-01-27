@@ -82,6 +82,8 @@ Tested and works
    * Tested by [veive](https://github.com/veive)
     * Stock marlin firmware. 
     * Debian Wheezy x32 on an old netbook.
+* Solidoodle Press
+   * Tested by ymilord - Marlin Firmware @ 250000 with Z-Offset/Bed leveling Enabled
 * Mendel90
    * tested by [Learn3DP](https://github.com/Learn3DP), Raspberry Pi under Raspian, Marlin Firmware on a Melzi board with baudrate set to AUTO (250000), through the chrome web browser on an iPad Mini
 * Makibox A6

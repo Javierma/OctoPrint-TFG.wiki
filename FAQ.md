@@ -5,7 +5,7 @@
 
   * **General**
 
-    * [Does OctoPrint support Makerbot printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-printers)
+    * [Does OctoPrint support Makerbot or Flashforge printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-or-flashforge-printers)
     * [I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
     * [I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?](https://github.com/foosel/OctoPrint/wiki/FAQ#ive-created-a-port-forward-for-octoprint-in-my-router-and-i-can-now-access-octoprint-from-the-internet-just-fine-but-the-webcam-image-doesnt-work-what-do-i-need-to-do)
     * [Why doesn't OctoPrint show me the current hotend position anywhere?](#why-doesnt-octoprint-show-me-the-current-hotend-position-anywhere)
@@ -35,11 +35,11 @@
 
 ## General
 
-### Does OctoPrint support Makerbot printers?
+### Does OctoPrint support Makerbot or Flashforge printers?
 
-No. Makerbot up to Gen5 talk s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and even if I had, I prefer to refrain from supporting  [a company with business ethics like that](http://bit.ly/say-no-to-makerbot).
+No. Makerbots up to Gen5/Flashforge talk s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer or clone for working on an implementation, and even if I had, I prefer to refrain from supporting  [a company with business ethics like that](http://bit.ly/say-no-to-makerbot).
 
-My suggestion is, if you want a web interface for your Makerbot printer to either [take a look at BotQueue](https://www.botqueue.com/), if you are able to and have the time contribute a working alternative communication layer (I'd be happy to lend a helping hand in this) or switch to an opensource printer (those have way better community support too).
+My suggestion is, if you want a web interface for your Makerbot printer or clone to either [take a look at BotQueue](https://www.botqueue.com/), if you are able to and have the time contribute a working alternative communication layer (I'd be happy to lend a helping hand in this) or switch to an opensource printer (those have way better community support too).
 
 ### I want to access my OctoPrint installation from the internet, how do I do that?
 

@@ -41,6 +41,7 @@ Addons
 * [OctoDroid](https://play.google.com/store/apps/details?id=com.mariogrip.octoprint) by [Marius Gripsgard](https://github.com/mariogrip): An Opensource Android application remote control to monitor/control OctoPrint instances. [Source code](https://github.com/mariogrip/octodroid)
 * [Project LawnFig](https://github.com/quillford/LawnFig/tree/master/OctoPrint): Control your OctoPrint connected printer(s) with a joystick (tested with an Xbox controller)
 * [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura to your OctoPrint server with this plugin
+* [OctoControl](https://github.com/quillford/OctoControl): iOS app for OctoPrint
 
 Plugins
 -------

@@ -109,3 +109,7 @@ Clients should construct the full path to the OctoPrint instance from this infor
     http://[u[:p]@]host:port[path]
 
 See also [this documentation of `_http._tcp` TXT records](http://www.dns-sd.org/txtrecords.html) for more information.
+
+# Source code
+
+The source of the Discovery plugin is bundled with OctoPrint (currently [develonly]) and can be found in its source repository under ``src/octoprint/plugins/discovery``.

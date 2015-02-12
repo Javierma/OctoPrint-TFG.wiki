@@ -32,3 +32,7 @@ The Cura plugin needs to be configured with the full path to your copy of the Cu
     plugins:
       cura:
         cura_engine: /path/to/CuraEngine
+
+# Source code
+
+The source of the Cura plugin is bundled with OctoPrint (currently [develonly]) and can be found in its source repository under ``src/octoprint/plugins/cura``.

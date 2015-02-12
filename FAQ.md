@@ -254,6 +254,8 @@ For OctoPi < 0.9.0:
 4. `~/oprint/bin/pip install -r requirements.txt`
 5. `sudo reboot` (**This will reboot your Pi!**)
 
+Also take a look at the section [Updating OctoPrint](#updating-octoprint) of this FAQ!
+
 ### How can I switch the branch of the OctoPrint installation on my OctoPi image?
 
 You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
@@ -275,6 +277,8 @@ For OctoPi < 0.9.0:
 5. `sudo reboot` (**This will reboot your Pi!**)
 
 To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).
+
+Also take a look at the section [Updating OctoPrint](#updating-octoprint) of this FAQ!
 
 ### How can I change the webcam resolution on OctoPi?
 

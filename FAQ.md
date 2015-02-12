@@ -30,6 +30,7 @@
     * [How can I update the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
     * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
     * [How can I change the webcam resolution on OctoPi?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-change-the-webcam-resolution-on-octopi)
+    * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)
 
 ----
 
@@ -326,3 +327,15 @@ An example for setting your RaspiCam to the same parameters would be this line:
     camera_raspi_options="-x 1280 -y 720 -fps 20"
 
 Take note of the missing `#` in front!
+
+### I can't reach my OctoPi under octopi.local under Windows, why?
+
+That ``.local`` part makes it a special address. Linux and MacOS already know how to understand it, Windows needs a little extra help.
+
+You'll have to download the [Bonjour Print Services for Windows](http://support.apple.com/kb/DL999) and install them. Then make sure your Windows Firewall allows Traffic on UDP Port 5353 and grant internet access to the ``mDNSresponder.exe`` (part of the Bonjour support you just installed).
+
+----
+
+**Note:** This will only work if you home LAN is not set up to use ``.local`` as it's own LAN specific top level domain. This should usually not be the case, but if it is and you can't get your home LAN setup differently (e.g. by switching to ``.lan``) you'll need to access your OctoPi instance by its IP address, sorry.
+
+----

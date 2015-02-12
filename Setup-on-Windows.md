@@ -4,8 +4,8 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 
 1. Install Python 2.7 for 32bit from [here](http://python.org/download/releases/2.7.5/) (choose the "Windows x86 MSI Installer" package).
 2. Install [`setuptools`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#setuptools) and [`pip`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pip) as described in [this post on StackOverflow](http://stackoverflow.com/questions/4750806/how-to-install-pip-on-windows). Make sure `pip` is on Windows' `PATH`.
-3. Install [`numpy`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) and [`pyserial`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyserial)
-4. Install [`netifaces`](https://pypi.python.org/pypi/netifaces)
+3. Manually install the binary distributions for [`numpy`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) and [`pyserial`](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyserial)
+4. Manually install the binary distribution for [`netifaces`](https://pypi.python.org/pypi/netifaces)
 5. Acquire OctoPrint's source, either by cloning the Git respository at `https://github.com/foosel/OctoPrint.git` (you can use e.g. [TortoiseGit](https://code.google.com/p/tortoisegit/), [Git for Windows](http://msysgit.github.io/) or [Github for Windows](http://windows.github.com/)) or by downloading the current tarball of either the [`master`](https://github.com/foosel/OctoPrint/archive/master.zip) (for the stable version) or the [`development`](https://github.com/foosel/OctoPrint/archive/devel.zip) branch (for a less stable version including the most recent features being developed). If you are unsure, choose `master`. 
 6. Change into OctoPrint's source folder and perform a `python setup.py install` (or if you intend to make changes, `python setup.py develop`)
 7. Start OctoPrint simply by executing `run`.

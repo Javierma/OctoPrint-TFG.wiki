@@ -22,21 +22,21 @@ Use these two adjust speed and flow control during printing.
 
       - name: Printing Controls
         type: section
-          - children: 
-            - command: M220 S%(speed)s
-              name: Printer Speed
-              type: parametric_command
-              input: 
-              - name: (0-200%)
-                parameter: speed
-                default: 100
-            - command: M221 S%(flow)s
-              name: Flow rate
-              type: parametric_command
-              input: 
-              - name: (0-200%)
-                parameter: flow
-                default: 100
+        children: 
+        - command: M220 S%(speed)s
+          name: Printer Speed
+          type: parametric_command
+          input: 
+          - name: (0-200%)
+            parameter: speed
+            default: 100
+        - command: M221 S%(flow)s
+          name: Flow rate
+          type: parametric_command
+          input: 
+          - name: (0-200%)
+            parameter: flow
+            default: 100
 
 ## Get current position
 
@@ -59,45 +59,45 @@ feedback_command: Like command, but you can defined a regular expression that wi
 These controls allow you to quickly move between the three points used during delta calibration. Simply move to the desired point, jog the nozzle down (either with an LCD controller or octoprint), adjust your end stops, rinse and repeat. 
 
 ```
-- children:
-  - commands:
+- name: Calibrate
+  type: section
+  children:
+  - name: Move Z
+    type: parametric_commands
+    commands:
     - G28
     - G0 Z%(height)s F1500
     input:
     - default: 5
       name: Height
       parameter: height
-    name: Move Z
+  - name: Zero Z axis
     type: parametric_commands
-  - commands:
+    commands:
     - G28
     - G0 X0 Y90 Z%(height)s F1500
     input:
     - default: 5
       name: G0 X0 Y90 Z
       parameter: height
-    name: Zero Z axis
+  - name: Zero Y Axis
     type: parametric_commands
-  - commands:
+    commands:
     - G28
     - G0 X77.94 Y-45 Z%(height)s F1500
     input:
     - default: 5
       name: G0 X77.94 Y-45 Z
       parameter: height
-    name: Zero Y Axis
+  - name: Zero X Axis
     type: parametric_commands
-  - commands:
+    commands:
     - G28
     - G0 X-77.94 Y-45 Z%(height)s F1500
     input:
     - default: 5
       name: G0 X-77.94 Y-45 Z
       parameter: height
-    name: Zero X Axis
-    type: parametric_commands
-  name: Calibrate
-  type: section
 ```
 If you want to use these to also jog up and down to a specific location you can remove the G28 command. 
 

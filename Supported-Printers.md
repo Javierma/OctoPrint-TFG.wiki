@@ -122,6 +122,9 @@ Tested and works
    * Pogoplug Mobile/Funtoo, everything the cheapest Chinese, works great
    * I like pie after a movie, but the PP Mobile is $7, does it all, no issues w/setup
 
+* [http://www.typeamachines.com/products/series1-3dprinter](Series 1)
+   * tested by [https://github.com/matobago](matobago), BeagleBone Black on Ubuntu 12.04.2 LTS (GNU/Linux 3.12.1-bone8-00067-g87e8a8a armv7l), Marlin Firmware in RUMBA with baudrate of 230400
+
 Tested and definitely do not work
 ---------------------------------
 

@@ -18,6 +18,7 @@
     * [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
     * [I see a lot of "communication timeout" messages in the log](https://github.com/foosel/OctoPrint/wiki/FAQ#i-see-a-lot-of-communication-timeout-messages-in-the-log)
     * [High CPU usage when mjpg-streamer is running](https://github.com/foosel/OctoPrint/wiki/FAQ#high-cpu-usage-when-mjpg-streamer-is-running)
+    * [Adding buttons, event hooks, etc](#adding-buttons-event-hooks-etc)
 
   * **Updating OctoPrint**
 
@@ -165,6 +166,16 @@ Halving the resolution results in a 4x reduction in CPU usage!
 There is another caveat to using a Raspberry Pi as an OctoPrint host with mjpg-streamer, because it shares its USB bandwidth between all the USB peripherals and the Ethernet interface. When using mjpg-streamer at high resolutions, it is possible that the USB bandwidth available for the 3D printer serial interface is not sufficient for some prints. Again, the solution is to step down the video resolution.
 
 And finally one last note about the Raspicam: it is capable of high resolution video streaming and the video compression is handled in principle by the VideoMax core in the Broadcom SOC (in other words, low CPU usage independently of the chosen resolution). But the caveat noted above still applies, with the same solution.
+
+### Adding buttons, event hooks, etc
+
+Some things like [custom controls](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls), [event hooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks) or [system commands](https://github.com/foosel/OctoPrint/wiki/Cookbook:-System-Commands) can only be configured within OctoPrint by directly editing it's [config.yaml](https://github.com/foosel/OctoPrint/wiki/Configuration) file at the moment. To quote from [the wiki page about that file](https://github.com/foosel/OctoPrint/wiki/Configuration): 
+
+> If not specified via the command line, the main configuration file `config.yaml` for OctoPrint is expected in 
+> its settings folder, which unless defined differently via the command line is located at `~/.octoprint` on 
+> Linux, at `%APPDATA%/OctoPrint` on Windows and at `~/Library/Application Support/OctoPrint` on MacOS.
+
+YAML files are just simple text files that follow a special structure. If the file is not there yet, you can just create it using any text editor (make sure to name it ``config.yaml``). When editing this file, please make sure to *indent properly* - two spaces per indentation level - and to *not use tabs*. If you are unsure of how the configuration format works, take a look at [this primer on YAML syntax from the folks at ansible.com](http://docs.ansible.com/YAMLSyntax.html).
 
 ----
 

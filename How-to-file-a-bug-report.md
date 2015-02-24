@@ -31,7 +31,7 @@ Tickets for which it is obvious that these steps have not been followed will be 
 
 ## What should I include in a ticket?
 
-Your bug report should **always follow this template**:
+Your bug report should **always follow this template** - copy and paste it **completely** into your ticket(**!**):
 
     1. What were you doing?
  
@@ -55,12 +55,13 @@ Your bug report should **always follow this template**:
        include if unsure):
 
     9. Link to contents of Javascript console in the browser 
-       on gist.github.com or pastebin.com (if applicable - 
-       always include if unsure):
+       on gist.github.com or pastebin.com or alternatively a
+       screenshot (if applicable - always include if unsure):
 
-    10. Screenshot(s) showing the problem (if applicable)
+    10. Screenshot(s) showing the problem (if applicable - always
+        include if unsure):
 
-**TO VERIFY THAT YOU'VE FOLLOWED THESE INSTRUCTIONS** you also need to add the phrase "I have read the FAQ" somewhere in the ticket -- yes, I'm serious.
+    I have read the FAQ.
 
 **BE AWARE THAT BUG REPORTS NOT PROVIDING ALL (!) OF THE INFORMATION STATED ABOVE WILL BE CLOSED WITHOUT FURTHER INVESTIGATION!** I'm sorry for that, but it has gotten to a point were the workload caused by running after this information has grown too large to still be manageable.
 

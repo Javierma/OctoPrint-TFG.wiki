@@ -5,33 +5,34 @@
 
   * **General**
 
-    * [Does OctoPrint support Makerbot or Flashforge printers?](https://github.com/foosel/OctoPrint/wiki/FAQ#does-octoprint-support-makerbot-or-flashforge-printers)
-    * [I want to access my OctoPrint installation from the internet, how do I do that?](https://github.com/foosel/OctoPrint/wiki/FAQ#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
-    * [I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?](https://github.com/foosel/OctoPrint/wiki/FAQ#ive-created-a-port-forward-for-octoprint-in-my-router-and-i-can-now-access-octoprint-from-the-internet-just-fine-but-the-webcam-image-doesnt-work-what-do-i-need-to-do)
-    * [Why doesn't OctoPrint show me the current hotend position anywhere?](#why-doesnt-octoprint-show-me-the-current-hotend-position-anywhere)
-    * [My webcam is not working!](#my-webcam-is-not-working)
+    * [Does OctoPrint support Makerbot or Flashforge printers?](#does-octoprint-support-makerbot-or-flashforge-printers)
+    * [I want to access my OctoPrint installation from the internet, how do I do that?](#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
+    * [I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?](#ive-created-a-port-forward-for-octoprint-in-my-router-and-i-can-now-access-octoprint-from-the-internet-just-fine-but-the-webcam-image-doesnt-work-what-do-i-need-to-do)
 
   * **Running OctoPrint**
 
-    * [Binding to port 80 I get "Permission denied" when starting OctoPrint](https://github.com/foosel/OctoPrint/wiki/FAQ#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
-    * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](https://github.com/foosel/OctoPrint/wiki/FAQ#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
-    * [Are there any other options to access OctoPrint from port 80?](https://github.com/foosel/OctoPrint/wiki/FAQ#are-there-any-other-options-to-access-octoprint-from-port-80)
-    * [I can't get OctoPrint to connect to my printer](https://github.com/foosel/OctoPrint/wiki/FAQ#i-cant-get-octoprint-to-connect-to-my-printer)
-    * [I see a lot of "communication timeout" messages in the log](https://github.com/foosel/OctoPrint/wiki/FAQ#i-see-a-lot-of-communication-timeout-messages-in-the-log)
-    * [High CPU usage when mjpg-streamer is running](https://github.com/foosel/OctoPrint/wiki/FAQ#high-cpu-usage-when-mjpg-streamer-is-running)
+    * [Binding to port 80 I get "Permission denied" when starting OctoPrint](#binding-to-port-80-i-get-permission-denied-when-starting-octoprint)
+    * [Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?](#starting-octoprint-with-sudoas-root-tells-me-you-should-not-run-octoprint-as-root---why)
+    * [Are there any other options to access OctoPrint from port 80?](#are-there-any-other-options-to-access-octoprint-from-port-80)
+    * [I can't get OctoPrint to connect to my printer](#i-cant-get-octoprint-to-connect-to-my-printer)
+    * [I see a lot of "communication timeout" messages in the log](#i-see-a-lot-of-communication-timeout-messages-in-the-log)
+    * [High CPU usage when mjpg-streamer is running](#high-cpu-usage-when-mjpg-streamer-is-running)
     * [Adding buttons, event hooks, etc](#adding-buttons-event-hooks-etc)
+    * [Why doesn't OctoPrint show me the current hotend position anywhere?](#why-doesnt-octoprint-show-me-the-current-hotend-position-anywhere)
+    * [My webcam is not working!](#my-webcam-is-not-working)
+    * [OctoPrint doesn't work when connecting via HTTPS](#octoprint-doesnt-work-when-connecting-via-https)
 
   * **Updating OctoPrint**
 
-    * [Changes in OctoPrint are not reflected on the UI](https://github.com/foosel/OctoPrint/wiki/FAQ#changes-in-octoprint-are-not-reflected-on-the-ui)
-    * [Upon startup I get an error about http1connection missing](https://github.com/foosel/OctoPrint/wiki/FAQ#upon-startup-i-get-an-error-about-http1connection-missing)
+    * [Changes in OctoPrint are not reflected on the UI](#changes-in-octoprint-are-not-reflected-on-the-ui)
+    * [Upon startup I get an error about http1connection missing](#upon-startup-i-get-an-error-about-http1connection-missing)
 
   * **OctoPi**
 
-    * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
-    * [How can I update the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
-    * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
-    * [How can I change the webcam resolution on OctoPi?](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-change-the-webcam-resolution-on-octopi)
+    * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
+    * [How can I update the OctoPrint installation on my OctoPi image?](#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
+    * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
+    * [How can I change the webcam resolution on OctoPi?](#how-can-i-change-the-webcam-resolution-on-octopi)
     * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)
 
 ----
@@ -57,18 +58,6 @@ Another way of doing this is to use a service such as [ngrok](https://ngrok.com)
 ### I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?
 
 If you want to access OctoPrint from the internet including webcam support, I strongly suggest you [put haproxy in front of it and make everything reachable under port 80](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (**OctoPi users: No need to do anything, OctoPi already comes [preconfigured this way](https://github.com/foosel/OctoPrint/wiki/FAQ#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work), so hands off!**), because otherwise getting the webcam to work from within and without your local network will be impossible. So just configure haproxy [as described](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (or alternatively use [another reverse proxy](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)), then just forward **only port 80** in your router and configure OctoPrint to use `/webcam/?action=stream` as Stream URL. This is **not** a typo, it is a relative URL that will make it work "magically".
-
-### Why doesn't OctoPrint show me the current hotend position anywhere?
-
-Because there's no way to get it from the printer without constantly querying it. It can be queried from the printer's firmware using ``M114``, however in order for that information to be actually useful (e.g. in order to use it to trigger timelapse snapshots or do other nifty stuff) that command would have to be issued *after any command sent to the printer* and also in certain time intervals (since the printer might have moved the head due to being instructed to do that via an LCD menu or because it's printing from SD). The connection between OctoPrint and printer is limited to serial speeds, so 250000 baud at max. This transmission speed can already be maxed out now by just streaming gcode with a lot of short moves (e.g. curve segments). Imagine what would happen if OctoPrint added another command just to query the current head position from the printer after every command sent to the printer in such a scenario. The transmission rate would half, leading to blobby ugly prints, and all that just for some fancy display of where the head is right now or the possibility to trigger timelapse pictures always at the same position. That's just not worth the loss in quality.
-
-Also be aware that OctoPrint can't track that information on it's own either by just adding up any moves sent via it - what about moves not triggered by itself but the printer (see above as to how)?
-
-If you desperately need to have the printhead position displayed somewhere, take a look at [a custom feedback command](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls#get-current-position) instead. But unless firmware starts to send this information with every acknowledgement of a received command, this won't get added to OctoPrint's core code due to a wrong cost/usefulness ratio.
-
-### My webcam is not working!
-
-OctoPrint doesn't directly control your webcam. All it can do is embed an MJPG stream into the web interface and retrieve snapshots for the timelapse frames from the configured snapshot URL. If your webcam isn't working, it isn't something OctoPrint is at fault for or can fix.
 
 ----
 
@@ -181,6 +170,32 @@ Some things like [custom controls](https://github.com/foosel/OctoPrint/wiki/Cook
 > Linux, at `%APPDATA%/OctoPrint` on Windows and at `~/Library/Application Support/OctoPrint` on MacOS.
 
 YAML files are just simple text files that follow a special structure. If the file is not there yet, you can just create it using any text editor (make sure to name it ``config.yaml``). When editing this file, please make sure to *indent properly* - two spaces per indentation level - and to *not use tabs*. If you are unsure of how the configuration format works, take a look at [this primer on YAML syntax from the folks at ansible.com](http://docs.ansible.com/YAMLSyntax.html).
+
+### Why doesn't OctoPrint show me the current hotend position anywhere?
+
+Because there's no way to get it from the printer without constantly querying it. It can be queried from the printer's firmware using ``M114``, however in order for that information to be actually useful (e.g. in order to use it to trigger timelapse snapshots or do other nifty stuff) that command would have to be issued *after any command sent to the printer* and also in certain time intervals (since the printer might have moved the head due to being instructed to do that via an LCD menu or because it's printing from SD). The connection between OctoPrint and printer is limited to serial speeds, so 250000 baud at max. This transmission speed can already be maxed out now by just streaming gcode with a lot of short moves (e.g. curve segments). Imagine what would happen if OctoPrint added another command just to query the current head position from the printer after every command sent to the printer in such a scenario. The transmission rate would half, leading to blobby ugly prints, and all that just for some fancy display of where the head is right now or the possibility to trigger timelapse pictures always at the same position. That's just not worth the loss in quality.
+
+Also be aware that OctoPrint can't track that information on it's own either by just adding up any moves sent via it - what about moves not triggered by itself but the printer (see above as to how)?
+
+If you desperately need to have the printhead position displayed somewhere, take a look at [a custom feedback command](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls#get-current-position) instead. But unless firmware starts to send this information with every acknowledgement of a received command, this won't get added to OctoPrint's core code due to a wrong cost/usefulness ratio.
+
+### My webcam is not working!
+
+OctoPrint doesn't directly control your webcam. All it can do is embed an MJPG stream into the web interface and retrieve snapshots for the timelapse frames from the configured snapshot URL. If your webcam isn't working, it isn't something OctoPrint is at fault for or can fix.
+
+### OctoPrint doesn't work when connecting via HTTPS
+
+Make sure the reverse proxy you are using for SSL termination is setting the ``X-Scheme`` header to ``https`` so OctoPrint knows it is being accessed through HTTPS and not HTTP and knows to generate the correct URLs.
+
+Example: If you've set up your reverse proxy to serve OctoPrit on its address under ``https://<your server>`` you'll need to make it set the header ``X-Scheme: https`` in its requests to OctoPrint.
+
+There are [examples on the wiki](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples) on how to set everything up correctly. Alternatively, you can force OctoPrint to always assume HTTPS by [editing the configuration file](https://github.com/foosel/OctoPrint/wiki/Configuration#server).
+
+### OctoPrint doesn't work when connecting via a different URL
+
+Make sure the reverse proxy you are using to rewrite OctoPrint's URLs is setting the ``X-Script-Name`` header to your selected URL prefix so OctoPrint knows it is being accessed this way and knows to generate the correct URLs. Example: if you've set up your reverse proxy to serve OctoPrint on its address under ``http://<your server>/some/octoprint/installation`` you'll need to make it set the header ``X-Script-Name: /some/octoprint/installation`` in its requests to OctoPrint.
+
+There are [examples on the wiki](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples) on how to set everything up correctly. Alternatively, you can force OctoPrint to always assume a specific base URL by [editing the configuration file](https://github.com/foosel/OctoPrint/wiki/Configuration#server).
 
 ----
 

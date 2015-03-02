@@ -52,7 +52,7 @@ Your bug report should **always follow this template** - copy and paste it **com
 
     8. Link to contents of terminal tab or serial.log on 
        gist.github.com or pastebin.com (if applicable - always 
-       include if unsure):
+       include if unsure or reporting communication issues):
 
     9. Link to contents of Javascript console in the browser 
        on gist.github.com or pastebin.com or alternatively a

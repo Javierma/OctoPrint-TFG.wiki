@@ -56,10 +56,11 @@ Your bug report should **always follow this template** - copy and paste it **com
 
     9. Link to contents of Javascript console in the browser 
        on gist.github.com or pastebin.com or alternatively a
-       screenshot (if applicable - always include if unsure):
+       screenshot (if applicable - always include if unsure
+       or reporting UI issues):
 
     10. Screenshot(s) showing the problem (if applicable - always
-        include if unsure):
+        include if unsure or reporting UI issues):
 
     I have read the FAQ.
 

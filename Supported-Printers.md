@@ -64,6 +64,11 @@ Tested and works
    * tested by [adambyram](https://github.com/adambyram).
    * RAMBo board running Marlin
    * Raspberry Pi w/ Raspbian @ 115200 baud
+* LulzBot TAZ 4
+   * tested by [hippich](https://github.com/hippich).
+   * RAMBo board running Marlin
+   * Raspberry Pi B+ w/ Raspbian @ 115200 baud
+   * Mounted inside case extension - http://www.thingiverse.com/thing:711491
 * Portabee
   * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto).
 * [SmoothieBoard](http://smoothieware.org/smoothieboard) on [Aluminatus](http://trinitylabs.com/pages/aluminatus-overview)

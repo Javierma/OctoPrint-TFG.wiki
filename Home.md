@@ -43,6 +43,7 @@ Addons
 * [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura to your OctoPrint server with this plugin
 * [Print from Cura](https://github.com/scotthraban/octoprint-printer-connection-plugin-for-cura): Another plugin that allows you to print directly to an OctoPrint server from Cura
 * [OctoControl](https://github.com/quillford/OctoControl): iOS app for OctoPrint
+* [PrinterView](https://github.com/quillford/PrinterView): a simple web app for viewing the status of multiple OctoPrint instances. Also works well on mobile.
 
 Plugins
 -------

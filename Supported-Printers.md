@@ -53,7 +53,7 @@ Tested and works
    * tested by [daftscience](https://github.com/daftscience). Raspberry Pi with Raspian, Repetier Firmare on a RAMBo 1.0 board. Used a baudrate of 57600.
    * tested my [mhackney](https://github.com/mhackney). Raspberry Pi with Raspian, Repetier Firmware on a RAMBo 1.1 board. Wifi setup on Raspberry Pi.Connect to printer at 230400 baud. 
 * Spiderbot V1.x with Dual Head
-   * Tested by M-square, march-2015. Full Octoprint kit of 31-JAN-2015 on standard Raspberry Pi with cameramodule. Via USB (set to 250000 on port ttyUSB0) to Megatronics V3 running Reptier 0.92(sub version for Spiderbots special dual head). WiFi or cable both OK.
+   * Tested by [M-square](https://github.com/M-square), march-2015. Full Octoprint kit of 31-JAN-2015 on standard Raspberry Pi with cameramodule. Via USB (set to 250000 on port ttyUSB0) to Megatronics V3 running Reptier 0.92(sub version for Spiderbots special dual head). WiFi or cable both OK.
 * Kossel 
    * tested by [mattschoenholz](https://github.com/mattschoenholz). 
    * [Delta fork of Marlin](https://github.com/jcrocholl/Marlin) running on Azteeg X3 @ 115200.

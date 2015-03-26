@@ -15,6 +15,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Logitech QuickCam Ultra Vision SE on a Raspberry Pi, tested by [fractalclockwork] (https://github.com/fractalclockwork)
 * Logitech Webcam C160 on a Raspberry Pi, tested by [AndrewBCN] (https://github.com/AndrewBCN)
 * Logitech Webcam C170 on a Raspberry Pi, tested by [Joske447] (https://github.com/Joske447)
+(C170 is not working with the last release. Error is: Unable to set format: 1196444237 res: 640x480)
 * Logitech Webcam C210 on a Raspberry Pi, tested by [Wabba2] (https://github.com/Wabba2)
 * Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel)
 * Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner)

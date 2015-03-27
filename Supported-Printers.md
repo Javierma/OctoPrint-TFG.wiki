@@ -85,6 +85,10 @@ Tested and works
    * tested by [pesce](https://github.com/pesce) Raspberry Pi under Raspbian, Marlin firmware with baudrate of auto
    * tested by ymilord - UDOO Dual running Debian, Printrboard /w Marlin Firmware. In conjunction with Blink1 (to control the LEDs in the printer) and a SSR to provide a E-Stop and remote power-up & shutdown. Both controllable via Octoprint WebGUI.
    * didn't work for me if I selected the baudrate
+* Solidoodle 3
+   * Tested by [glenn](https://github.com/net127)
+   * Stock marlin firmware. 
+   * Lubuntu 14.04 on an old lapbook.
 * Solidoodle 4
    * Tested by [veive](https://github.com/veive)
     * Stock marlin firmware. 

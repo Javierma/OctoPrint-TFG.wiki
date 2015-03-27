@@ -13,7 +13,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Logitech Quickcam Pro 9000 on a Raspberry Pi, tested by [voxSchurman] (http://github.com/voxSchurman) & [jbarberillo] (http://github.com/jbarberillo) 
   * default settings 640x480 pretty good.  First Video: http://youtu.be/32B-ezaCKe8
 * Logitech QuickCam Ultra Vision SE on a Raspberry Pi, tested by [fractalclockwork] (https://github.com/fractalclockwork)
-* Logitech Webcam C110 on a Raspberry Pi, tested by [rocket59](https://github.com/rocket59) using same start option as for the Playstation Eye: './mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"', thanks to [gluetolf] 
+* Logitech Webcam C110 on a Raspberry Pi, tested by [rocket59](https://github.com/rocket59) using same start option as for the Playstation Eye: `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"`, thanks to [gluetolf] 
 * Logitech Webcam C160 on a Raspberry Pi, tested by [AndrewBCN] (https://github.com/AndrewBCN)
 * Logitech Webcam C170 on a Raspberry Pi, tested by [Joske447] (https://github.com/Joske447)
 (C170 is not working with the last release. Error is: Unable to set format: 1196444237 res: 640x480)

@@ -16,7 +16,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Logitech Webcam C110 on a Raspberry Pi, tested by [rocket59](https://github.com/rocket59) using same start option as for the Playstation Eye: `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"`, thanks to [gluetolf] 
 * Logitech Webcam C160 on a Raspberry Pi, tested by [AndrewBCN] (https://github.com/AndrewBCN)
 * Logitech Webcam C170 on a Raspberry Pi, tested by [Joske447] (https://github.com/Joske447)
-`Add to /boot/octopi.txt: camera_usb_options="-r 1024x760 -f 30"`
+Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"`
 * Logitech Webcam C210 on a Raspberry Pi, tested by [Wabba2] (https://github.com/Wabba2)
 * Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel)
 * Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner)

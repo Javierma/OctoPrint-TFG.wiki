@@ -7,8 +7,8 @@
 
     * [Does OctoPrint support Makerbot or Flashforge printers?](#does-octoprint-support-makerbot-or-flashforge-printers)
     * [I want to access my OctoPrint installation from the internet, how do I do that?](#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
+    * [I want to access my OctoPrint installation from the internet but I only want people I know to be able to see anything](#i-want-to-access-my-octoprint-installation-from-the-internet-but-i-only-want-people-i-know-to-be-able-to-see-anything)
     * [I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?](#ive-created-a-port-forward-for-octoprint-in-my-router-and-i-can-now-access-octoprint-from-the-internet-just-fine-but-the-webcam-image-doesnt-work-what-do-i-need-to-do)
-    * [I want to access my OctoPrint installation from the internet but I only want people I know to be able to see anything]()
 
   * **Running OctoPrint**
 

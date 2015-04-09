@@ -120,21 +120,22 @@ Version for OctoPrint versions less than 1.1.0 to add to `events > systemCommand
 
 You'll need to register for an account and install the app. Then you can either make a new channel for your printer, send it to all devices, or just to one.
 
-Go into your [account settings](https://www.pushbullet.com/account) and find the access token. If you wish to only send it to a certain device, find the iden token for that device. Else, if it is a channel, insert the channel tag. If you wish to send it to all your devices, don't fill in either. 
+Go into your [account settings](https://www.pushbullet.com/account) and find the access token. If you wish to only send it to a certain device, find the iden token for that device. Else, if it is a channel, insert the channel tag. If you wish to send it to all your devices, don't fill in either and remove the lines from the call. 
 
 
 The event hook will just do a simple CURL request:
 
     - event: PrintDone
-      command: curl -s 
-        -u "YOUR_ACCESS_TOKEN_HERE"
-    #   -d "channel_tag=YOUR_CHANNEL_HERE"
-    #   -d "device_iden=YOUR_DEVICE_IDENTIFIER"
-        -d "body=Completed {file}" 
-        -d "title=OctoPrint" 
-        https://api.pushbullet.com/v2/pushes
+      command: "curl
+                --header 'Authorization: Bearer YOUR_ACCESS_TOKEN_HERE'
+                -X POST https://api.pushbullet.com/v2/pushes
+                --header 'Content-Type: application/json'
+                --data-binary '{{\"type\": \"note\",
+                                 \"device_iden\": \"YOUR_DEVICE_IDENTIFIER\",
+                                 \"channel_tag\": \"YOUR_CHANNEL_HERE\",
+                                 \"title\": \"OctoPrint\", 
+                                 \"body\": \"Completed {file}\"}}'"
       type: system
-
 
 ---
 ## Push notifications to iOS via Mail

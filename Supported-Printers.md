@@ -136,6 +136,9 @@ Tested and works
 * [Series 1](http://www.typeamachines.com/products/series1-3dprinter)
    * tested by [matobago](https://github.com/matobago), BeagleBone Black on Ubuntu 12.04.2 LTS (GNU/Linux 3.12.1-bone8-00067-g87e8a8a armv7l), Marlin Firmware in RUMBA with baudrate of 230400
 
+* [Renkforce RF1000] (http://www.conrad.de/ce/de/product/1007507/3D-Drucker-Bausatz-Renkforce-RF1000-Single-Extruder)
+   *  tested by [r0oland](https://github.com/r0oland) with Octopi @250000 baudrate running on Model B+ and using Chrome
+
 Tested and definitely do not work
 ---------------------------------
 

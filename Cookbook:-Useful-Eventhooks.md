@@ -126,15 +126,15 @@ Go into your [account settings](https://www.pushbullet.com/account) and find the
 The event hook will just do a simple CURL request:
 
     - event: PrintDone
-      command: "curl
+      command: 'curl
                 --header 'Authorization: Bearer YOUR_ACCESS_TOKEN_HERE'
                 -X POST https://api.pushbullet.com/v2/pushes
                 --header 'Content-Type: application/json'
-                --data-binary '{{\"type\": \"note\",
-                                 \"device_iden\": \"YOUR_DEVICE_IDENTIFIER\",
-                                 \"channel_tag\": \"YOUR_CHANNEL_HERE\",
-                                 \"title\": \"OctoPrint\", 
-                                 \"body\": \"Completed {file}\"}}'"
+                --data-binary ''{{"type": "note",
+                                 "device_iden": "YOUR_DEVICE_IDENTIFIER",
+                                 "channel_tag": "YOUR_CHANNEL_HERE",
+                                 "title": "OctoPrint", 
+                                 "body": "Completed {file}"}}'''
       type: system
 
 ---

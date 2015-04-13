@@ -28,6 +28,7 @@ Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"`
 * Logitech Webcam C615 on a Raspberry Pi, tested by [gmit2](https://github.com/gmit2)
 ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"`
 * Logitech 1080p Webcam Pro C910 on a Raspberry Pi, tested by [alexncus] (https://github.com/alexncus)
+* Logitech 720p Webcam C209 on a Raspberry Pi, tested by [eovnu87435ds] (https://github.com/eovnu87435ds) works, but the camera cannot be focused. Focus stuck at ~ 300mm
 * Logitech Webcam C920 on a Raspberry Pi, tested by [ryanturner](http://github.com/ryanturner)
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
   * sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270

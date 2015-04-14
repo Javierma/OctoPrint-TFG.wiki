@@ -40,6 +40,6 @@ To see the OctoPrint web interface on the host (via Network)
 ifconfig
 Lookup IP for BBB eth0
 
-http://<BBB eth0 IP>:5000
+http://(BBB eth0 IP):5000
 
 

@@ -9,10 +9,10 @@ _cd /etc/init.d_
 _nano cpufrequtils_
 Change GOVERNOR to performance (_GOVERNOR="performance"_)
 
-**Setup user octo **  
-_adduser octo_
-_adduser octo tty_
-_adduser octo sudo_
+**Setup user octo**  
+_adduser octo_  
+_adduser octo tty_  
+_adduser octo sudo_  
 
 **Logout and reconnect as octo**  
 _reboot_

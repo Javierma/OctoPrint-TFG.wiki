@@ -49,6 +49,7 @@ Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"`
 * Trust Trino 720P on PI with OctoPi image, tested by [LangBalthazar] (https://github.com/LangBalthazar) (standard settings/no change)
 * Xbox360 Vision Camera on PI with OctoPi image (Standard settings/no changes needed)
 * Inexpensive (can be found for <$5) Made in China webcam (USB device 1e4e:0110 Cubeternet), marked "zoom f=3.85mm Megapixel" around the lens, use same parameters as Hama PC-Webcam above to start.
+* Inexpensive webcam with a clamp and 6 LED lights around the lens (recognized as Z-Star Microelectronics Corp. ZC0301 Webcam by `lsusb`), works. Simply add the line `camera_usb_options="-r 640x480 -f 30"` to `/boot/octopi.txt`
 * The Raspberry Pi Camera works right out of the box with [Octopi] (https://github.com/guysoft/OctoPi).
 
 # Troubleshooting

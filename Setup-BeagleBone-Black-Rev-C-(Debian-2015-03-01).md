@@ -41,4 +41,4 @@ Lookup IP for BBB eth0
 
 _http://(BBB eth0 IP):5000_
 
-Note: If you later use the instructions to auto start OctoPrint you will need edit the octoprint file in defaults to cahnge the user to octo or create a user pi (same as steps for octo above)
+Note: If you later use the instructions to auto start OctoPrint you will need edit the octoprint file in defaults to change the user to octo or create a user pi (same as steps for octo above)

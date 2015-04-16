@@ -9,7 +9,7 @@ _cd /etc/init.d_
 _nano cpufrequtils_
 Change GOVERNOR to performance (_GOVERNOR="performance"_)
 
-**Setup user octo**  
+**Setup user octo** (use pi if you want to autostart without editing defaults later)    
 _adduser octo_  
 _adduser octo tty_  
 _adduser octo sudo_  
@@ -41,3 +41,4 @@ Lookup IP for BBB eth0
 
 _http://(BBB eth0 IP):5000_
 
+Note: If you later use the instructions to auto start OctoPrint you will need edit the octoprint file in defaults to cahnge the user to octo or create a user pi (same as steps for octo above)

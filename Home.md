@@ -22,6 +22,7 @@ Assorted Guides
 * [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
 * [Setup on a Raspberry Pi running Minibian](https://github.com/foosel/OctoPrint/wiki/Setup-on-Raspberry-Pi-running-Minibian)
 * [Setup on a BeagleBone Black running Ångström](https://github.com/foosel/OctoPrint/wiki/Setup-on-BeagleBone-Black-running-%C3%85ngstr%C3%B6m) **[WIP]**
+* [Setup on a BeagleBone Black running Debian](https://github.com/foosel/OctoPrint/wiki/Setup-BeagleBone-Black-Rev-C-(Debian-2015-03-01)) **[WIP]**
 * [Setup on a Cosino with Mega 2560 extension running Debian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Cosino-with-Mega-2560-extension-running-Debian)
 * [Setup on Windows](https://github.com/foosel/OctoPrint/wiki/Setup-on-Windows)
 * [Setup on Mac](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac)

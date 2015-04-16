@@ -19,7 +19,7 @@ _adduser pi sudo_
 _reboot_
 
 **Get OctoPrint**  
-_sudo git clone https://github.com/fooselOctoPrint.git OctoPrint_
+_sudo git clone https://github.com/foosel/OctoPrint.git OctoPrint_
 
 **Switch to OctoPrint directory**  
 _cd OctoPrint_

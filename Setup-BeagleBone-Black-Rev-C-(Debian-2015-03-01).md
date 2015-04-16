@@ -7,7 +7,8 @@ _passwd_
 **Setup BBB to run in performance mode**  
 _cd /etc/init.d_  
 _nano cpufrequtils_  
-Change GOVERNOR to performance (_GOVERNOR="performance"_)  
+Scroll down and change GOVERNOR to performance (_GOVERNOR="performance"_)  
+_cd ~_  
 
 **Setup user pi**    
 _adduser pi_  

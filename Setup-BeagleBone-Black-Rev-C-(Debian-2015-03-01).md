@@ -9,12 +9,12 @@ _cd /etc/init.d_
 _nano cpufrequtils_
 Change GOVERNOR to performance (_GOVERNOR="performance"_)
 
-**Setup user octo** (use pi if you want to autostart without editing defaults later)    
-_adduser octo_  
-_adduser octo tty_  
-_adduser octo sudo_  
+**Setup user pi**    
+_adduser pi_  
+_adduser pi tty_  
+_adduser pi sudo_  
 
-**Logout and reconnect as octo**  
+**Logout and reconnect as pi**  
 _reboot_
 
 **Get OctoPrint**  
@@ -41,4 +41,14 @@ Lookup IP for BBB eth0
 
 _http://(BBB eth0 IP):5000_
 
-Note: If you later use the instructions to auto start OctoPrint you will need edit the octoprint file in defaults to change the user to octo or create a user pi (same as steps for octo above)
+**To setup OctoPrint to automatically start at boot**  
+_sudo cp OctoPrint/scripts/octoprint.init /etc/init.d/octoprint_  
+_sudo chmod +x /etc/init.d/octoprint_  
+_sudo cp OctoPrint/scripts/octoprint.default /etc/default/octoprint
+_sudo update-rc.d octoprint defaults
+
+
+**Credits**  
+Dereck Malloy - setting performance mode on BBB  
+Gina Häußge - Basic flow for setting up Raspberry PI and auto start instructions  
+

@@ -5,9 +5,9 @@ Assumes fresh Debian install and drivers for USB setup on host.  BBB must be con
 _passwd_
 
 **Setup BBB to run in performance mode**  
-_cd /etc/init.d_
-_nano cpufrequtils_
-Change GOVERNOR to performance (_GOVERNOR="performance"_)
+_cd /etc/init.d_  
+_nano cpufrequtils_  
+Change GOVERNOR to performance (_GOVERNOR="performance"_)  
 
 **Setup user pi**    
 _adduser pi_  

@@ -45,8 +45,8 @@ _http://(BBB eth0 IP):5000_
 **To setup OctoPrint to automatically start at boot**  
 _sudo cp OctoPrint/scripts/octoprint.init /etc/init.d/octoprint_  
 _sudo chmod +x /etc/init.d/octoprint_  
-_sudo cp OctoPrint/scripts/octoprint.default /etc/default/octoprint
-_sudo update-rc.d octoprint defaults
+_sudo cp OctoPrint/scripts/octoprint.default /etc/default/octoprint_  
+_sudo update-rc.d octoprint defaults_
 
 
 **Credits**  

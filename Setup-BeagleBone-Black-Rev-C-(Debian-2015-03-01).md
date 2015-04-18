@@ -43,11 +43,14 @@ Lookup IP for BBB eth0
 _http://(BBB eth0 IP):5000_
 
 **To setup OctoPrint to automatically start at boot**  
+_cd ~_  
 _sudo cp OctoPrint/scripts/octoprint.init /etc/init.d/octoprint_  
 _sudo chmod +x /etc/init.d/octoprint_  
 _sudo cp OctoPrint/scripts/octoprint.default /etc/default/octoprint_  
 _sudo update-rc.d octoprint defaults_
 
+**To test**
+_sudo service octoprint start_ or _reboot_ 
 
 **Credits**  
 Dereck Malloy - setting performance mode on BBB  

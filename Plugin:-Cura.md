@@ -16,7 +16,7 @@ You'll need a current build of [CuraEngine](http://github.com/Ultimaker/CuraEngi
 
 ---
 
-**Note:** A binary of CuraEngine precompiled on Raspbian 2015-01-31 is available [here](https://drive.google.com/folderview?id=0ByuNfeP3KbSsdjZDV1Q1OU5SNEE&usp=sharing). Don't forget to make it executable after copying it to your prefered destination on your Pi (suggestiong: `/usr/local/bin`) with `chmod +x cura_engine`. Use at your own risk.
+**Note:** A binary of CuraEngine precompiled on Raspbian 2015-01-31 is available [here](http://bit.ly/octoprint_cura_engine_14_12). Don't forget to make it executable after copying it to your prefered destination on your Pi (suggestiong: `/usr/local/bin`) with `chmod +x cura_engine`. Use at your own risk.
 
 ---
 

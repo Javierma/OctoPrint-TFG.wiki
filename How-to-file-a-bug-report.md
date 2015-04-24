@@ -86,7 +86,7 @@ There is also **OctoPrint's application log file**, which is by default located 
 
 It might happen that you are asked to provide a more **thorough log of the communication with the printer** if you haven't already done so, the `serial.log`. This is not written by default due to performance reasons, but you can enable it in the settings dialog. After enabling that log, please reproduce the problem again (connect to the printer, do whatever triggers it), then copy-paste `~/.octoprint/logs/serial.log` (Windows: `%APPDATA%\OctoPrint\logs\serial.log`, MacOS: `~/Library/Application Support/OctoPrint/logs/serial.log`) to pastebin or gist and provide the link in the ticket.
 
-[develonly] You might also be asked to provide a log with an increased log level. You can find information on how to do just that in the [Configuration wiki node](https://github.com/foosel/OctoPrint/wiki/Configuration#loggingyaml).
+[develonly] You might also be asked to provide a log with an increased log level. You can find information on how to do just that in the [docs](http://docs.octoprint.org/en/devel/configuration/logging_yaml.html).
 
 ## Where can I find my browser's error console?
 

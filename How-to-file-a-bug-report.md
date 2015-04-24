@@ -48,11 +48,13 @@ Your bug report should **always follow this template** - copy and paste it **com
        System running Browser (if applicable - always 
        include if unsure):
 
-    7. Link to octoprint.log on gist.github.com or pastebin.com:
+    7. Link to octoprint.log on gist.github.com or pastebin.com
+       (ALWAYS INCLUDE AND DO NOT TRUNCATE):
 
     8. Link to contents of terminal tab or serial.log on 
        gist.github.com or pastebin.com (if applicable - always 
-       include if unsure or reporting communication issues):
+       include if unsure or reporting communication issues AND
+       DO NOT TRUNCATE):
 
     9. Link to contents of Javascript console in the browser 
        on gist.github.com or pastebin.com or alternatively a
@@ -92,5 +94,6 @@ See [How to open the Javascript Console in different browsers](https://webmaster
 
 ## History
 
+  * 2015-04-24: Updated ticket template, logs should never be truncated
   * 2015-01-23: Updated ticket template and steps to follow before opening a new issue.
   * 2015-01-26: Clarified that this is the repository of the OctoPrint project, not the one of OctoPi or any plugins.

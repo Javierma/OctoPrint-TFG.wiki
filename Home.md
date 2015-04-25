@@ -60,6 +60,7 @@ Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin 
 * [NavbarTemp](https://github.com/imrahil/OctoPrint-NavbarTemp): Displays hotend/bed temperatures on navbar
 * [Filetab](https://gist.github.com/foosel/86157172899666cc0658): Moves the "Files" component from the sidebar to the tab area (needs some manual fumbling around since it's mostly provided as a proof of concept, README is included)
 * [PrintHistory](https://github.com/imrahil/OctoPrint-PrintHistory): Saves filenames, print times and filament usage for all historical prints. Displays charts with print count from last week or month. You can add notes about each print and export data to CSV or Excel.
+* [GPX](https://github.com/markwal/OctoPrint-GPX): Wraps serial communication with MakerBots and clones to make them look like gcode printers to OctoPrint.
 
 Compatibility
 -------------

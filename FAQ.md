@@ -42,9 +42,11 @@
 
 ### Does OctoPrint support Makerbot or Flashforge printers?
 
-No. Makerbots up to Gen5/Flashforge talk s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer or clone for working on an implementation, and even if I had, I prefer to refrain from supporting  [a company with business ethics like that](http://bit.ly/say-no-to-makerbot).
+Not officially yet.  The next release of OctoPrint will have plugins and @markwal is working on one for Makerbots and clones that runs on Raspberry Pi.   See [OctoPrint-GPX](https://github.com/markwal/OctoPrint-GPX).  Makerbots up to Gen5 and clones talk s3g/x3g instead of Gcode.  That's why you print the x3g file instead of the gcode file.  GPX is a tool that maps from gcode to x3g.  The OctoPrint-GPX plugin wraps GPX for two-way printer communication.
 
-My suggestion is, if you want a web interface for your Makerbot printer or clone to either [take a look at BotQueue](https://www.botqueue.com/), if you are able to and have the time contribute a working alternative communication layer (I'd be happy to lend a helping hand in this) or switch to an opensource printer (those have way better community support too).
+You can try it out now, if you're willing to run the development version of OctoPrint.  See the instructions on [OctoPrint-GPX](https://github.com/markwal/OctoPrint-GPX).
+
+You may also want to [take a look at BotQueue](https://www.botqueue.com/) or switch to an opensource printer (those have way better community support too).  I prefer to refrain from supporting  [a company with business ethics like that](http://bit.ly/say-no-to-makerbot).
 
 ### I want to access my OctoPrint installation from the internet, how do I do that?
 

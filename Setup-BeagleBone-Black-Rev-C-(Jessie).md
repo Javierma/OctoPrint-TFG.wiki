@@ -51,9 +51,9 @@ On BBB Ctrl-C to stop OctoPrint server
 `sudo cp OctoPrint/scripts/octoprint.default /etc/default/octoprint`  
 `sudo update-rc.d octoprint defaults`
 
-**To test**
-`sudo service octoprint start` or `reboot` 
-In your browser, navigate to `http://beaglebone.local:5000/`
+**To test the startup**  
+`sudo service octoprint start` or `reboot`   
+In your browser, navigate to `http://beaglebone.local:5000/`  
 
 **Credits**  
 Dereck Malloy - setting performance mode on BBB  

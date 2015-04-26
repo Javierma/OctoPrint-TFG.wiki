@@ -1,22 +1,31 @@
-**OctoPrint on BeagleBone Black Debian 2015-03-01**  
-Assumes fresh Debian install and drivers for USB setup on host.  BBB must be connected to network to get correct time at startup.  
+**OctoPrint on BeagleBone Black Debian Jessie**  
+
+This installs the testing Jessie Debian image from eLinux.org and then walks through setup of OctoPrint on that image.
+
+**Download Jessie image and install**  
+`http://elinux.org/Beagleboard:BeagleBoneBlack_Debian#Jessie_Snapshot_lxqt`  
+Unpack (with Windows use 7zip)  
+Write to SD Card (with Windows use Win32DiskImager)  
+Insert SD Card into BBB  
+Start BBB with Boot Switch pressed (hold until LEDS flash)  
+When Cylon pattern is complete, remove SD Card and restart BBB  
 
 **Login as root and change password**  
-_passwd_
+`passwd`
 
 **Setup BBB to run in performance mode**  
-_cd /etc/init.d_  
-_nano cpufrequtils_  
+`cd /etc/init.d`  
+`nano cpufrequtils`  
 Scroll down and change GOVERNOR to performance (_GOVERNOR="performance"_)  
-_cd ~_  
+`cd ~`  
 
 **Setup user pi**    
-_adduser pi_  
-_adduser pi tty_  
-_adduser pi sudo_  
+`adduser pi`  
+`adduser pi tty`  
+`adduser pi sudo`  
 
 **Logout and reconnect as pi**  
-_reboot_
+`reboot`
 
 **Get OctoPrint**  
 _sudo git clone https://github.com/foosel/OctoPrint.git OctoPrint_

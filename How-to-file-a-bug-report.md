@@ -25,8 +25,8 @@ Before you do so for the first time though please take a moment to read the foll
    If you are feeling up to it you might also want to try the current development version of OctoPrint (if you 
    aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an 
    update: `git pull && python setup.py install` (OctoPi Users: Please refer to the FAQ for update instructions).
-4. **Uninstall or disable all 3rd party plugins**. Your plugin might not be caused by OctoPrint itself but by misbehaving plugin, in which case it should be reported on the plugin's bug tracker.
-5. The problem still exists? Then **look through the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues))** to check if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it. Take the time to filter through possible duplicates and be really sure that your problem definitely is a new one.
+5. **Uninstall or disable all 3rd party plugins**. Your problem might not be caused by OctoPrint itself but by misbehaving plugin, in which case it should be reported on the plugin's bug tracker.
+6. The problem still exists? Then **look through the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues))** to check if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it. Take the time to filter through possible duplicates and be really sure that your problem definitely is a new one.
 
 Tickets for which it is obvious that these steps have not been followed will be directly closed without further comment.
 

@@ -28,14 +28,12 @@ In this guide, it is assumed you are going to be using the latest version of Ras
 For the basic package you'll need Python 2.7 (should be installed by default) and pip. OctoPrint's dependencies will be installed by the `setup.py` script:  
 
     cd ~
-    sudo apt-get install python-pip python-dev git
-    sudo apt-get install python-setuptools
+    sudo apt-get install python-pip python-dev python-setuptools python-virtualenv git
     git clone https://github.com/foosel/OctoPrint.git
     cd OctoPrint
-    sudo python setup.py install
+    virtualenv --system-site-packages venv
+    ./venv/bin/python setup.py install
     mkdir ~/.octoprint
-
-Alternatively you may of course also install OctoPrint into a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 You may need to add the pi user to the dialout group and tty so that the user can access the serial ports:
 
@@ -44,16 +42,8 @@ You may need to add the pi user to the dialout group and tty so that the user ca
 
 You should then be able to start the OctoPrint server:
 
-    pi@raspberrypi ~ $ octoprint
+    pi@raspberrypi ~ $ ~/OctoPrint/venv/bin/octoprint
      * Running on http://0.0.0.0:5000/
-
-or alternatively you can also start it directly from the source folder (interesting e.g. when developing):
-
-    pi@raspberrypi ~ $ cd ~/OctoPrint
-    pi@raspberrypi ~/OctoPrint $ ./run
-     * Running on http://0.0.0.0:5000/
-
-If you installed OctoPrint into a virtual environment your `octoprint` executable will be located in that virtual environment's `bin` folder, so you'll have to refer to it by that path.
 
 ### Updating & Switching Branches
 
@@ -67,14 +57,14 @@ In order to update your installation to the current status from the repository, 
 
     cd ~/OctoPrint/
     git pull
-    sudo python setup.py install
+    ./venv/bin/python setup.py install
 
 If you want to switch to a different branch, e.g. `devel` or a feature branch, perform the following commands:
 
     cd ~/OctoPrint/
     git pull
     git checkout <branch>
-    sudo python setup.py install
+    ./venv/bin/python setup.py install
 
 The stable branch is `master`, the development branch is `devel`, feature branches vary depending on the current development focus.
 
@@ -88,7 +78,6 @@ If you also want webcam and timelapse support, you'll need to download and compi
     git clone https://github.com/jacksonliam/mjpg-streamer.git
     cd mjpg-streamer/mjpg-streamer-experimental
     make
-    sudo make install
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server using:
 
@@ -110,6 +99,12 @@ This should give the following output:
 For some webcams (including the PS3 Eye) you'll need to force the YUV mode by using the following start command:
 
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
+
+----
+
+**Note:** If your webcam requires switching to YUV mode in order to work at all, it is strongly recommended to instead use a webcam that natively supports MJPG. For YUV cameras mjpg_streamer will need to transcode all data from the camera to MJPG on your Raspberry Pi, which will put a lot of strain on its CPU (YUV mode at around 30-40% vs MJPG mode at around 1-2%). This MIGHT negatively influence print quality, so better get yourself a cheap MJPG compatible webcam. See [this wiki page](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work) for a compatibility list and steer clear of cams that require `-y` to work.
+
+----
 
 If you want to use the official RaspberryPi Camera Module you need to run
 
@@ -136,6 +131,8 @@ If you want to view the stream directly on your Pi, please be aware that Midori 
 
     sudo apt-get install chromium-browser
 
+In any case this is only recommended for debugging purposes during setup, running a graphical user interface on the Pi will put a lot of unnecessary load on the CPU which might negatively influence print results.
+
 ***
 
 Automatic start up
@@ -146,6 +143,10 @@ Copy the script files to their respective folders and make the init script execu
     sudo cp scripts/octoprint.init /etc/init.d/octoprint
     sudo chmod +x /etc/init.d/octoprint
     sudo cp scripts/octoprint.default /etc/default/octoprint
+
+Make sure to adjust the paths to your `octoprint` binary accordingly. If you set it up in a virtualenv as described above make sure your `/etc/default/octoprint` is modified like this:
+
+    DAEMON=/home/pi/OctoPrint/venv/bin/octoprint
 
 Then add the script to autostart using `sudo update-rc.d octoprint defaults`.
 

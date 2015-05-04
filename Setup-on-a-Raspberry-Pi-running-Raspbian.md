@@ -53,7 +53,7 @@ You should then be able to start the OctoPrint server:
 
 ***
 
-In order to update your installation to the current status from the repository, ``git pull`` in OctoPrint's checkout folder and then run ``setup.py install`` again using the correct ``python`` binary for your setup. If you followed the current version of this guide to initially setup your OctoPrint instance:
+In order to update your installation to the current status from the repository, perform the following commands:
 
     cd ~/OctoPrint/
     git pull
@@ -61,7 +61,7 @@ In order to update your installation to the current status from the repository, 
 
 ----
 
-**Note:** If you followed an older version of this guide, substitute the last line with ``sudo python setup.py install``.
+**Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last line with ``sudo python setup.py install``.
 
 ----
 
@@ -74,7 +74,7 @@ If you want to switch to a different branch, e.g. `devel` or a feature branch, p
 
 ----
 
-**Note:** If you followed an older version of this guide, substitute the last line with ``sudo python setup.py install``.
+**Note:** If you followed an older version of this guide which did not yet use a virtualenv, substitute the last line with ``sudo python setup.py install``.
 
 ----
 

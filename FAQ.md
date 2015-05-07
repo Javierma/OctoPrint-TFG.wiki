@@ -304,6 +304,14 @@ Also take a look at the section [Updating OctoPrint](#updating-octoprint) of thi
 
 You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
 
+For OctoPi >= 1.0.0:
+
+1. `cd ~/OctoPrint`
+2. `git pull && git checkout devel`
+3. `python setup.py clean`
+4. `python setup.py install`
+5. `sudo service octoprint restart`
+
 For OctoPi >= 0.9.0:
 
 1. `cd ~/OctoPrint`

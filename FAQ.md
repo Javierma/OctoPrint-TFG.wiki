@@ -308,8 +308,8 @@ For OctoPi >= 1.0.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull && git checkout devel`
-3. `python setup.py clean`
-4. `python setup.py install`
+3. `./venv/bin/python setup.py clean`
+4. `./venv/bin/python setup.py install`
 5. `sudo service octoprint restart`
 
 For OctoPi >= 0.9.0:

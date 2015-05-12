@@ -171,7 +171,7 @@ Note: This recipe explains things for a scratch Raspbian based setup and does no
 
     events:
       enabled: True
-    - subscriptions:
+      subscriptions:
       - event: PrintStarted
         command: mjpg_streamer -b -i "/usr/local/lib/input_uvc.so -n" -o "/usr/local/lib/output_http.so -w /usr/local/www"
         type: system

@@ -20,17 +20,17 @@ Adds two controls, one parametric control for enabling the fan which also allows
 ## ATX Power Supply Control
 Turn on and off your ATC power supply.
 
-`
-  - name: PSU
-    type: section
-    children:
-      - name: Power On
-        type: command
-        command: M80
-      - name: Power Off
-        type: command
-        command: M81
-`
+
+      - name: PSU
+        type: section
+        children:
+          - name: Power On
+            type: command
+            command: M80
+          - name: Power Off
+            type: command
+            command: M81
+
 
 ## Print speed and flow control
 Use these two adjust speed and flow control during printing. 

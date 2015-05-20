@@ -28,7 +28,7 @@ In this guide, it is assumed you are going to be using the latest version of Ras
 For the basic package you'll need Python 2.7 (should be installed by default) and pip. OctoPrint's dependencies will be installed by the `setup.py` script:  
 
     cd ~
-    sudo apt-get install python-pip python-dev python-setuptools python-virtualenv git
+    sudo apt-get install python-pip python-dev python-setuptools python-virtualenv git libyaml-dev
     git clone https://github.com/foosel/OctoPrint.git
     cd OctoPrint
     virtualenv --system-site-packages venv

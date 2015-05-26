@@ -1,6 +1,12 @@
 The OctoPrint Cura plugin comes bundled with OctoPrint (starting with the current `devel` branch, which adds plugin support).
 
-It allows slicing of STL files uploaded to OctoPrint directly via the [CuraEngine](http://github.com/Ultimaker/CuraEngine) and supersedes the slicing support integrated into OctoPrint so far.
+It allows slicing of STL files uploaded to OctoPrint directly via the [CuraEngine](http://github.com/Ultimaker/CuraEngine) **up to and including version 15.04** and supersedes the slicing support integrated into OctoPrint so far.
+
+----
+
+**Note**: The current development version of CuraEngine has changed its calling parameters in such a way that the current implementation of the Cura plugin is not compatible to it. Until the plugin can be updated to be compatible to these changes, please use only CuraEngine versions up to and including 15.04 (or the ``legacy`` branch in the CuraEngine repository).
+
+----
 
 The plugin offers a settings module that allows configuring the path to the CuraEngine executable to use, as well as importing and managing slicing profiles to be used. Please note that the Cura Plugin will use the printer parameters you configured within OctoPrint (meaning bed size and extruder count and offsets) for slicing.
 
@@ -16,7 +22,7 @@ You'll need a current build of [CuraEngine](http://github.com/Ultimaker/CuraEngi
 
 ---
 
-**Note:** A binary of CuraEngine precompiled on Raspbian 2015-01-31 is available [here](http://bit.ly/octopi_cura_engine_1412). Don't forget to make it executable after copying it to your prefered destination on your Pi (suggestiong: `/usr/local/bin`) with `chmod +x cura_engine`. Use at your own risk.
+**Note:** A binary of CuraEngine 14.12 precompiled on Raspbian 2015-01-31 is available [here](http://bit.ly/octopi_cura_engine_1412). Don't forget to make it executable after copying it to your preferred destination on your Pi (suggestion: `/usr/local/bin`) with `chmod +x cura_engine`. Use at your own risk.
 
 ---
 

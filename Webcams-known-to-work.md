@@ -42,6 +42,7 @@ Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"`
 `sudo -s`
 `rpi-update`
 `reboot`
+* NOTE:  (Added by triestelaporte) - For PS3 Playstation Eye I used camera_usb_options="-y -q 75 -f 1", nothing else seemed to work.  The -y made the big difference.
 * Rocketfish 720p HD on Raspberry Pi with Occidentalis, tested by [jwygralak67](https://github.com/jwygralak67) (only tested at 640x480 resolution, so far)
 * Gigaware - 25-496 (1.3MP) on a Rasberry Pi, tested by [engunneer](https://github.com/engunneer) (use `./mjpg_streamer -i "./input_uvc.so -y -r 640x480 -f 10" -o "./output_http.so -w www"` to start)
 * Hama PC-Webcam "AC-150" on Raspberry Pi, tested by [StefanBurger](https://github.com/StefanBurger) (use `./mjpg_streamer -o output_http.so -w ./www -i input_uvc.so -y -r 640x480 -f 10` to start)

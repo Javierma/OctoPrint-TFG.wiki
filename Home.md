@@ -52,16 +52,16 @@ Plugins
 
 Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin system in place that allows extending OctoPrint's functionality (see [the documentation](http://docs.octoprint.org/en/devel/plugins/index.html) for some more details on this). 
 
-*For a list of available plugins, please refer to the official [OctoPrint Plugin Repository](http://plugins.octoprint.org).*
+**For a list of available plugins, please refer to the official [OctoPrint Plugin Repository](http://plugins.octoprint.org).**
 
-There are *further plugins* available that are not yet registered with the plugin repository:
+There are **further plugins** available that are not yet registered with the plugin repository:
 
 * [netconnectd](https://github.com/OctoPrint/OctoPrint-Netconnectd): Client for [netconnectd](https://github.com/foosel/netconnectd) that allows configuration of netconnectd through OctoPrint's settings dialog. It's only available for Linux right now.
 * [MatterSlicer](https://github.com/dattas/OctoPrint-MatterSlice): Allows slicing uploaded STL files via MatterSlicer
 * [AtCommands](https://github.com/dattas/OctoPrint-Atcommands): Allows @ commands to be read from gcode files. (Does not seem to be working with current versions of Octoprint - https://github.com/dattas/OctoPrint-Atcommands/issues/1).
 * [Filetab](https://gist.github.com/foosel/86157172899666cc0658): Moves the "Files" component from the sidebar to the tab area (needs some manual fumbling around since it's mostly provided as a proof of concept, README is included)
 
-Additionally, OctoPrint *bundles* the following plugins:
+Additionally, OctoPrint **bundles** the following plugins:
 
 * [Cura (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura): Allows slicing uploaded STL files via Cura.
 * [Discovery (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery): Makes OctoPrint discoverable via SSDP/UPNP and - if [pybonjour](https://pypi.python.org/pypi/pybonjour) is installed - also via Zeroconf/Bonjour/Avahi. See [the wiki](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery) for details on how to set this up so that you can enjoy *all* its functionality.

@@ -50,18 +50,22 @@ Addons
 Plugins
 -------
 
-Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin system in place that allows extending OctoPrint's functionality (see [the documentation](http://docs.octoprint.org/en/devel/plugins/index.html) for some more details on this). Right now the following plugins are available:
+Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin system in place that allows extending OctoPrint's functionality (see [the documentation](http://docs.octoprint.org/en/devel/plugins/index.html) for some more details on this). 
 
-* [discovery (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery): Makes OctoPrint discoverable via SSDP/UPNP and - if [pybonjour](https://pypi.python.org/pypi/pybonjour) is installed - also via Zeroconf/Bonjour/Avahi. See [the wiki](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery) for details on how to set this up so that you can enjoy *all* its functionality.
-* [cura (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura): Allows slicing uploaded STL files via Cura.
-* [growl](https://github.com/OctoPrint/OctoPrint-Growl): Get [Growl](https://en.wikipedia.org/wiki/Growl_(software)) notifications from OctoPrint
+*For a list of available plugins, please refer to the official [OctoPrint Plugin Repository](http://plugins.octoprint.org).*
+
+There are *further plugins* available that are not yet registered with the plugin repository:
+
 * [netconnectd](https://github.com/OctoPrint/OctoPrint-Netconnectd): Client for [netconnectd](https://github.com/foosel/netconnectd) that allows configuration of netconnectd through OctoPrint's settings dialog. It's only available for Linux right now.
 * [MatterSlicer](https://github.com/dattas/OctoPrint-MatterSlice): Allows slicing uploaded STL files via MatterSlicer
 * [AtCommands](https://github.com/dattas/OctoPrint-Atcommands): Allows @ commands to be read from gcode files. (Does not seem to be working with current versions of Octoprint - https://github.com/dattas/OctoPrint-Atcommands/issues/1).
-* [NavbarTemp](https://github.com/imrahil/OctoPrint-NavbarTemp): Displays hotend/bed temperatures on navbar
 * [Filetab](https://gist.github.com/foosel/86157172899666cc0658): Moves the "Files" component from the sidebar to the tab area (needs some manual fumbling around since it's mostly provided as a proof of concept, README is included)
-* [PrintHistory](https://github.com/imrahil/OctoPrint-PrintHistory): Saves filenames, print times and filament usage for all historical prints. Displays charts with print count from last week or month. You can add notes about each print and export data to CSV or Excel.
-* [GPX](https://github.com/markwal/OctoPrint-GPX): Wraps serial communication with MakerBots and clones to make them look like gcode printers to OctoPrint.
+
+Additionally, OctoPrint *bundles* the following plugins:
+
+* [Cura (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura): Allows slicing uploaded STL files via Cura.
+* [Discovery (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery): Makes OctoPrint discoverable via SSDP/UPNP and - if [pybonjour](https://pypi.python.org/pypi/pybonjour) is installed - also via Zeroconf/Bonjour/Avahi. See [the wiki](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery) for details on how to set this up so that you can enjoy *all* its functionality.
+* [Plugin Manager (bundled with OctoPrint](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager): Allows installing and managing plugins
 
 Compatibility
 -------------

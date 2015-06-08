@@ -5,6 +5,7 @@
 
   * **General**
 
+    * [I have a problem with my OctoPi installation](#i-have-a-problem-with-my-octopi-installation)
     * [Does OctoPrint support Makerbot or Flashforge printers?](#does-octoprint-support-makerbot-or-flashforge-printers)
     * [I want to access my OctoPrint installation from the internet, how do I do that?](#i-want-to-access-my-octoprint-installation-from-the-internet-how-do-i-do-that)
     * [I want to access my OctoPrint installation from the internet but I only want people I know to be able to see anything](#i-want-to-access-my-octoprint-installation-from-the-internet-but-i-only-want-people-i-know-to-be-able-to-see-anything)
@@ -39,6 +40,14 @@
 ----
 
 ## General
+
+### I have a problem with my OctoPi installation...
+
+**Please refer to the [OctoPi Github project](https://github.com/guysoft/OctoPi) for any problems you have with the SD card image OctoPi.**
+
+While this FAQ also [contains a section about OctoPi specific frequently asked questions](#OctoPi), this is just for you convenience. This FAQ is mainly about OctoPrint, which is the host software that talks to your printer. OctoPi - the custom distribution that includes said software among other things - [is a project of itself](https://github.com/guysoft/OctoPi) maintained by [Guy Sheffer](https://github.com/guysoft). You are welcome to discuss all things OctoPi related on the Mailinglist or in the G+ community, but this Github project you are looking at here is the one of OctoPrint, so please help to keep things manageable.
+
+In short: Before [opening any tickets on this project's tracker here](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report), first make sure it's really related to OctoPrint (problems with the web interface, connection or other communication issues with your printer, etc) and not just about the SD card image you installed to get up and running quickly (download problems, flashing problems, webcam support, network connectivity, software versions including the version of OctoPrint, etc).
 
 ### Does OctoPrint support Makerbot or Flashforge printers?
 

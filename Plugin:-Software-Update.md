@@ -49,13 +49,13 @@ plugins:
   * ``github_commit``: Checks against commits pushed to Github. ``user`` and ``repo`` of the repository to check need to be specified. A ``branch`` to check that differs from ``master`` may be specified as well.
   * ``git_commit``: Checks a git repository at a ``checkout_folder`` (which also needs to be specified) for new commits on its configured remote.
   * ``command_line``: Uses the provided script to determine whether an update is available. The script is expected to return a ``0`` return code if an update is available and to return the display name of the available version as the final and optionally the display name of the current version as the next to final line on stdout.
-  * ``python_checker``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config"). A python callable which returns version information and whether the current version is up-to-date or not, see below for details.
+  * ``python_checker``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config). A python callable which returns version information and whether the current version is up-to-date or not, see below for details.
 
 ### Update methods
 
   * ``pip``: An URL to provide to ``pip install`` in order to perform the update. May contain a placeholder ``{target}`` which will be the most recent version specifier as retrieved from the update check.
   * ``update_script``: A script to execute in order to perform the update. May contain placeholders ``{target}`` (for the most recent version specified as retrieved from the update check), ``{folder}`` for the working directory of the script and ``{python}`` for the python executable OctoPrint is running under. The working directory must be specified either by an ``update_folder`` setting or if the ``git_commit`` check is used its ``checkout_folder`` setting.
-  * ``python_updater``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config"). A python callable which performs the update, see below for details.
+  * ``python_updater``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config). A python callable which performs the update, see below for details.
 
 ### Common configuration patterns
 
@@ -104,7 +104,56 @@ plugins:
 
 ### octoprint.plugin.softwareupdate.check_config
 
-TODO
+`hook(*args, **kwargs)`
+
+Returns additional check configurations for the Software Update plugin.
+
+Handlers should return a Python dict containing one entry per check. Usually this will probably only be the check configuration for the plugin providing the handler itself, using the plugin's identifier as key.
+
+The check configuration must match the format expected in the configuration (see description above). Handlers may also utilize the ``python_checker`` and ``python_updater`` properties to return Python callables that take care of performing the version check or the update.
+
+``python_checker`` is expected to be a callable matching signature and return value of the ``get_latest`` methods found in the provided version checkers in ``src/octoprint/plugins/softwareupdate/version_checks``. ``python_updater`` is expected to be a callable matching signature and return value of the ``perform_update`` methods found in the provided updaters in ``src/octoprint/plugins/softwareupdate/updaters``.
+
+**Example**
+
+The example single-file-plugin updates itself from Github releases published at the (fictional) repository ``https://github.com/someUser/OctoPrint-UpdatePluginDemo``.
+
+``` python
+# coding=utf-8
+from __future__ import absolute_import
+
+def get_update_information(*args, **kwargs):
+    return dict(
+        updateplugindemo=dict(
+            type="github_release",
+            user="someUser",
+            repo="OctoPrint-UpdatePluginDemo",
+            pip="https://github.com/someUser/OctoPrint-UpdatePluginDemo/archive/{target}.zip"
+        )
+    )
+
+__plugin_hooks__ = {
+    "octoprint.plugin.softwareupdate.check_config": get_update_information
+}
+```
+
+## Helpers
+
+### version_checks
+
+`version_checks` module of the Software Update plugin, allows reusing the bundled version check variants from plugins (e.g. wrapped in a `python_checker`).
+
+### updaters
+
+`updaters` module of the Software Update plugin, allows reusing the bundled updater variants from plugins (e.g. wrapped in a `python_updater`).
+
+### exceptions
+
+`exceptions` module of the Software Update plugin.
+
+### util
+
+`util` module of the Software Update plugin.
 
 ## Source Code
 

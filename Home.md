@@ -66,7 +66,8 @@ Additionally, OctoPrint **bundles** the following plugins:
 
 * [Cura (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura): Allows slicing uploaded STL files via Cura.
 * [Discovery (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery): Makes OctoPrint discoverable via SSDP/UPNP and - if [pybonjour](https://pypi.python.org/pypi/pybonjour) is installed - also via Zeroconf/Bonjour/Avahi. See [the wiki](https://github.com/foosel/OctoPrint/wiki/Plugin:-Discovery) for details on how to set this up so that you can enjoy *all* its functionality.
-* [Plugin Manager (bundled with OctoPrint](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager): Allows installing and managing plugins
+* [Plugin Manager (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager): Allows installing and managing plugins.
+* [Software Update (bundled with OctoPrint)](https://github.com/foosel/OctoPrint/wiki/Plugin:-Software-Update): Allows to receive and act on update notifications for OctoPrint and plugins.
 
 Compatibility
 -------------

@@ -49,13 +49,13 @@ plugins:
   * ``github_commit``: Checks against commits pushed to Github. ``user`` and ``repo`` of the repository to check need to be specified. A ``branch`` to check that differs from ``master`` may be specified as well.
   * ``git_commit``: Checks a git repository at a ``checkout_folder`` (which also needs to be specified) for new commits on its configured remote.
   * ``command_line``: Uses the provided script to determine whether an update is available. The script is expected to return a ``0`` return code if an update is available and to return the display name of the available version as the final and optionally the display name of the current version as the next to final line on stdout.
-  * ``python_checker``: Can only be specified by plugins through the [hook](#Hook-octoprintpluginsoftwareupdatecheck_config"). A python callable which returns version information and whether the current version is up-to-date or not, see below for details.
+  * ``python_checker``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config"). A python callable which returns version information and whether the current version is up-to-date or not, see below for details.
 
 ### Update methods
 
   * ``pip``: An URL to provide to ``pip install`` in order to perform the update. May contain a placeholder ``{target}`` which will be the most recent version specifier as retrieved from the update check.
   * ``update_script``: A script to execute in order to perform the update. May contain placeholders ``{target}`` (for the most recent version specified as retrieved from the update check), ``{folder}`` for the working directory of the script and ``{python}`` for the python executable OctoPrint is running under. The working directory must be specified either by an ``update_folder`` setting or if the ``git_commit`` check is used its ``checkout_folder`` setting.
-  * ``python_updater``: Can only be specified by plugins through the [hook](#Hook-octoprintpluginsoftwareupdatecheck_config"). A python callable which performs the update, see below for details.
+  * ``python_updater``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config"). A python callable which performs the update, see below for details.
 
 ### Common configuration patterns
 
@@ -100,7 +100,9 @@ plugins:
         update_folder: /home/pi/OctoPrint
 ```
 
-## Hook "octoprint.plugin.softwareupdate.check_config"
+## Hooks 
+
+### octoprint.plugin.softwareupdate.check_config
 
 TODO
 

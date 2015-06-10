@@ -1,4 +1,4 @@
-The OctoPrint Discovery Plugin comes bundled with OctoPrint (starting with the current `devel` branch, which adds plugin support).
+The OctoPrint Discovery Plugin comes bundled with OctoPrint (starting with 1.2.0).
 
 It allows discovery of the OctoPrint instances via SSDP/UPNP and optionally (if [pybonjour](https://pypi.python.org/pypi/pybonjour) is installed, see below for instructions on how to do that) also via ZeroConf/Bonjour/Avahi.
 
@@ -112,4 +112,4 @@ See also [this documentation of `_http._tcp` TXT records](http://www.dns-sd.org/
 
 # Source code
 
-The source of the Discovery plugin is bundled with OctoPrint (currently [develonly]) and can be found in its source repository under ``src/octoprint/plugins/discovery``.
+The source of the Discovery plugin is bundled with OctoPrint and can be found in its source repository under ``src/octoprint/plugins/discovery``.

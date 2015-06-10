@@ -1,3 +1,9 @@
+----
+
+**Note**: Starting with OctoPrint 1.2.0, the configuration is now documented on [docs.octoprint.org](http://docs.octoprint.org/en/master/configuration/index.html). Please refer to that if you are running 1.2.0 or later. This wiki page is only provided as an archive.
+
+----
+
 ## config.yaml
 
 If not specified via the command line, the main configuration file `config.yaml` for OctoPrint is expected in its settings folder, which unless defined differently via the command line is located at `~/.octoprint` on Linux, at `%APPDATA%/OctoPrint` on Windows and at `~/Library/Application Support/OctoPrint` on MacOS. **If the file is not there, you can just create it** - it will only get created by OctoPrint once you save settings that deviate from the default settings.

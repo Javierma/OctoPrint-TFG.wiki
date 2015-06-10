@@ -1,4 +1,4 @@
-The OctoPrint Plugin Manager comes bundled with OctoPrint (starting with the current devel branch, which adds plugin support).
+The OctoPrint Plugin Manager comes bundled with OctoPrint (starting with 1.2.0).
 
 It allows management of installed plugins (listing, enabling, disabling and uninstalling) and installing new plugins from the official [OctoPrint Plugin Repository](http://plugins.octoprint.org), web addresses or uploaded file archives.
 
@@ -27,4 +27,4 @@ The Plugin Manager plugin only has two configuration settings which normally won
 
 ## Source Code
 
-The source of the Plugin Manager is bundled with OctoPrint (currently [develonly]) and can be found in its source repository under ``src/octoprint/plugins/pluginmanager``.
+The source of the Plugin Manager is bundled with OctoPrint and can be found in its source repository under ``src/octoprint/plugins/pluginmanager``.

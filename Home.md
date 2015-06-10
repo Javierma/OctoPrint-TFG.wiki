@@ -51,7 +51,7 @@ Addons
 Plugins
 -------
 
-Starting with OctoPrint 1.2.0-dev-195 (current `devel` branch) there's a plugin system in place that allows extending OctoPrint's functionality (see [the documentation](http://docs.octoprint.org/en/devel/plugins/index.html) for some more details on this). 
+Starting with OctoPrint 1.2.0 there's a plugin system in place that allows extending OctoPrint's functionality (see [the documentation](http://docs.octoprint.org/en/master/plugins/index.html) for some more details on this). 
 
 **For a list of available plugins, please refer to the official [OctoPrint Plugin Repository](http://plugins.octoprint.org).**
 

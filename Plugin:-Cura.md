@@ -1,4 +1,4 @@
-The OctoPrint Cura plugin comes bundled with OctoPrint (starting with the current `devel` branch, which adds plugin support).
+The OctoPrint Cura plugin comes bundled with OctoPrint (starting with 1.2.0).
 
 It allows slicing of STL files uploaded to OctoPrint directly via the [CuraEngine](http://github.com/Ultimaker/CuraEngine) **up to and including version 15.04** and supersedes the slicing support integrated into OctoPrint so far.
 
@@ -47,4 +47,4 @@ The Cura plugin needs to be configured with the full path to your copy of the Cu
 
 # Source code
 
-The source of the Cura plugin is bundled with OctoPrint (currently [develonly]) and can be found in its source repository under ``src/octoprint/plugins/cura``.
+The source of the Cura plugin is bundled with OctoPrint and can be found in its source repository under ``src/octoprint/plugins/cura``.

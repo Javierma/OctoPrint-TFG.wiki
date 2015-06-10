@@ -1,4 +1,4 @@
-The Software Update plugin comes bundled with OctoPrint (starting with the current devel branch, which adds plugin support).
+The Software Update plugin comes bundled with OctoPrint (starting with 1.2.0).
 
 It allows receiving notifications about new releases of OctoPrint or installed plugins which registered with it and also applying the found updates.
 
@@ -157,4 +157,4 @@ __plugin_hooks__ = {
 
 ## Source Code
 
-The source of the Software Update plugin is bundled with OctoPrint (currently [develonly]) and can be found in its source repository under `src/octoprint/plugins/softwareupdate`.
+The source of the Software Update plugin is bundled with OctoPrint and can be found in its source repository under `src/octoprint/plugins/softwareupdate`.

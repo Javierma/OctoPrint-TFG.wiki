@@ -1,6 +1,6 @@
 ----
 
-**Note** The Cura Integration in the current `devel` branch has changed massively. It now directly calls CuraEngine instead of the full Cura installation and runs as a plugin. Please see [the documentation of the Cura plugin](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura) for information on how to setup slicing via Cura if you are running a recent `devel` build.
+**Note**: The Cura Integration has changed massively with OctoPrint 1.2.0. It now directly calls CuraEngine instead of the full Cura installation and runs as a plugin. Please see [the documentation of the Cura plugin](https://github.com/foosel/OctoPrint/wiki/Plugin:-Cura) for information on how to setup slicing via Cura if you are running OctoPrint 1.2.0 or later. This page here is only for older versions.
 
 ----
 

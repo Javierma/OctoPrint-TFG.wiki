@@ -10,7 +10,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Creative Live! Cam Vista IM (VF0420) on BeagleBone Black, tested by [imrahil] (https://github.com/imrahil)
 * GEMBIRD (cheap chinese cam id via lsusb) `./mjpg_streamer -i "./input_uvc.so -f 15 -r 320x200 -y" -o "./output_http.so -w ./www"` change /scripts/webcamdaemon to `camera_usb_options="-r 640x480 -f 15"`
 and `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"`, tested by [Carsten3P](http://github.com/Carsten3P)
-* Hercules Twist webcam (standard settings)[tested by nwalkner]
+* Hercules Twist webcam (on Raspberry Pi standard settings)[tested by nwalkner]
 * Logitech Quickcam E3500 on a Raspberry Pi, tested by [foosel](https://github.com/foosel)
 * Logitech Quickcam for Notebooks Pro (model V-UAR38) on a Raspberry Pi, tested by [OneEyeLeft]
 * Logitech Quickcam Pro 9000 on a Raspberry Pi, tested by [voxSchurman] (http://github.com/voxSchurman) & [jbarberillo] (http://github.com/jbarberillo) 

@@ -18,13 +18,15 @@ The plugin offers a settings module that allows configuring the path to the Cura
 
 You'll need a current build of [CuraEngine](http://github.com/Ultimaker/CuraEngine) in order to be able to use the Cura OctoPrint plugin. You can take this from a full install of [Cura](http://github.com/daid/Cura) (you'll find it in the installation directory) or alternatively compile it yourself. 
 
+If you previously used the [old variant of the Cura integration](https://github.com/foosel/OctoPrint/wiki/Cura-Integration), you probably still have a fully functional binary lying around in the installation folder of the full install of Cura you used then -- just put the path to that in the plugin settings.
+
 ## Compiling for Raspbian
 
----
+----
 
 **Note:** A binary of CuraEngine 14.12 precompiled on Raspbian 2015-01-31 is available [here](http://bit.ly/octopi_cura_engine_1412). Don't forget to make it executable after copying it to your preferred destination on your Pi (suggestion: `/usr/local/bin`) with `chmod +x cura_engine`. Use at your own risk.
 
----
+----
 
 You'll need to install a new version of gcc and g++ and patch CuraEngine's Makefile (see [this post](http://umforum.ultimaker.com/index.php?/topic/5943-recent-build-of-curaengine-wont-compile-on-raspberry-pi/#entry58539)) in order for the compilation to work on current Raspbian builds (e.g. OctoPi):
 

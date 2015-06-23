@@ -125,9 +125,14 @@ from __future__ import absolute_import
 def get_update_information(*args, **kwargs):
     return dict(
         updateplugindemo=dict(
+            displayName=self._plugin_name,
+            displayVersion=self._plugin_version,
+
             type="github_release",
+            current=self._plugin_version,
             user="someUser",
             repo="OctoPrint-UpdatePluginDemo",
+
             pip="https://github.com/someUser/OctoPrint-UpdatePluginDemo/archive/{target}.zip"
         )
     )

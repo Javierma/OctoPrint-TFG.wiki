@@ -45,7 +45,7 @@ plugins:
 
 ### Version checks
 
-  * ``github_release``: Checks against releases published on Github. ``user`` and ``repo`` of the repository to check need to be specified.
+  * ``github_release``: Checks against releases published on Github. ``user`` and ``repo`` of the repository to check need to be specified. if ``prerelease`` is True also includes pre-releases.
   * ``github_commit``: Checks against commits pushed to Github. ``user`` and ``repo`` of the repository to check need to be specified. A ``branch`` to check that differs from ``master`` may be specified as well.
   * ``git_commit``: Checks a git repository at a ``checkout_folder`` (which also needs to be specified) for new commits on its configured remote.
   * ``command_line``: Uses the provided script to determine whether an update is available. The script is expected to return a ``0`` return code if an update is available and to return the display name of the available version as the final and optionally the display name of the current version as the next to final line on stdout.

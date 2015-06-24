@@ -39,7 +39,7 @@ You'll need to install a new version of gcc and g++ and patch CuraEngine's Makef
 
 After this has completed, you'll find your shiny new build of CuraEngine in the `build` folder (full path for above example: `~/CuraEngine/build/CuraEngine`).
 
-If you are having issues getting gcc and g++ to update, you can also follow the instructions set out in the [pre-Cura 1.2 instructions](https://github.com/foosel/OctoPrint/wiki/Cura-Integration). once you get to the point in the old instructions where you can successfully run "Make", resume with the rest of the steps below.
+If you are having issues getting gcc and g++ to update, you can also follow the instructions set out in the [pre-1.2 OctoPrint instructions](https://github.com/foosel/OctoPrint/wiki/Cura-Integration). Once you get to the point in the old instructions where you can successfully run "Make", resume with the rest of the steps below.
 
 # Configuring the plugin
 

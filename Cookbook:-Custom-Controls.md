@@ -18,7 +18,7 @@ Adds two controls, one parametric control for enabling the fan which also allows
       command: M107
 
 ## ATX Power Supply Control
-Turn on and off your ATC power supply.
+Turn on and off your ATX power supply.
 
 
       - name: PSU

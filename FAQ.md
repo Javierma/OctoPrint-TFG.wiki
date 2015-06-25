@@ -53,7 +53,7 @@ In short: Before [opening any tickets on this project's tracker here](https://gi
 
 Not yet.  The next release of OctoPrint will have plugins and @markwal is working on one for Makerbots and clones that runs on Raspberry Pi.   See [OctoPrint-GPX](https://github.com/markwal/OctoPrint-GPX).  Makerbots up to Gen5 and clones talk s3g/x3g instead of Gcode.  That's why you print the x3g file instead of the gcode file.  GPX is a tool that maps from gcode to x3g.  The OctoPrint-GPX plugin wraps GPX for two-way printer communication.
 
-You can try it out now, if you're willing to run the development version of OctoPrint.  See the instructions on [OctoPrint-GPX](https://github.com/markwal/OctoPrint-GPX).
+You can try it out now, if you are running OctoPrint 1.2.0 or above.  See the instructions on [OctoPrint-GPX](https://github.com/markwal/OctoPrint-GPX).
 
 You may also want to [take a look at BotQueue](https://www.botqueue.com/) or switch to an opensource printer (those have way better community support too).  I prefer to refrain from supporting  [a company with business ethics like that](http://bit.ly/say-no-to-makerbot).
 
@@ -231,7 +231,7 @@ If you made changes to OctoPrint's config file (e.g. adding custom controls or s
 
 If that doesn't help try clearing your browser's cache by doing a hard reload of the OctoPrint page in your browser: hold down the Shift key, then click the reload button. Clearing your browser cache is also required if you have stopped/started the mjpeg-streamer daemon.
 
-### Upon startup I get an error about http1connection missing
+### Upon startup I get a weird "no module named..." error
 
 If you get an error like the following upon startup:
 
@@ -246,26 +246,17 @@ If you get an error like the following upon startup:
       File "/home/pi/OctoPrint_git/src/octoprint/server/util/tornado.py", line 24, in <module>
     ImportError: No module named http1connection
 
-then you've probably just switched back from the current `devel` branch (1.2.0-dev) to the `master` branch (1.1.0 or below) and have still some compiled Python binaries in your folder that Python is now wrongly using when starting OctoPrint instead of the correct code. The reason is that git is not aware of those files (since they are created by the Python runtime and not part of the git repository) and hence not automatically removed when switching branches. 
-
-For the specific case quoted above you can just delete `src/octoprint/server/util` (in `devel` it's a folder, in `master` the necessary code instead lies in `src/octoprint/server/util.py` and that the folder also stays due to the contained `pyc` files is the reason of that weird error), e.g. on OctoPi do:
-
-    cd ~/OctoPrint
-    rm -r src/octoprint/server/util
+then you've probably just switched around branches and have still some compiled Python binaries in your folder that Python is now wrongly using when starting OctoPrint instead of the correct code. The reason is that git is not aware of those files (since they are created by the Python runtime and not part of the git repository) and hence not automatically removed when switching branches. 
 
 In general you can (under Linux or Git Bash) get rid of the `pyc` files via the following commandline (see also [this answer on Stack Overflow](https://stackoverflow.com/questions/785519/how-do-i-remove-all-pyc-files-from-a-project)):
 
     find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm
 
-----
-
-**[develonly]** The same functionality has also been integrated into the `clean` command of the `setup.py` script on the `devel` branch, so if you are on that branch, a simple
+The same functionality has also been integrated into the `clean` command of the `setup.py` script on version 1.2.0 and up, so if you are running this, a simple
 
     python setup.py clean
 
 will be enough.
-
-----
 
 Alternatively, if you are absolutely sure that you have no custom changes made to your OctoPrint source folder, you can also instruct git to clean up anything that's not under source control via [git clean](http://git-scm.com/docs/git-clean):
 

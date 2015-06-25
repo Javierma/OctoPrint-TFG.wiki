@@ -73,7 +73,7 @@ Your bug report should **always follow this template** - copy and paste it **com
 
 You can find out all of them by taking a look into the lower left corner of the OctoPrint UI:
 
-![Current git branch and commit or version info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)
+![Current version and git branch info in OctoPrint's UI](http://i.imgur.com/HyHMlY2.png)
 
 If you don't have access to the UI you can find out that information via the command line as well. Either `./run --version` or `python setup.py version` in OctoPrint's folder will tell you the version of OctoPrint you are running (note: if it doesn't then you are running a version older than 1.1.0, *upgrade now*). A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git rev-parse HEAD` will tell you the current commit. 
 
@@ -87,7 +87,7 @@ There is also **OctoPrint's application log file**, which is by default located 
 
 It might happen that you are asked to provide a more **thorough log of the communication with the printer** if you haven't already done so, the `serial.log`. This is not written by default due to performance reasons, but you can enable it in the settings dialog. After enabling that log, please reproduce the problem again (connect to the printer, do whatever triggers it), then copy-paste `~/.octoprint/logs/serial.log` (Windows: `%APPDATA%\OctoPrint\logs\serial.log`, MacOS: `~/Library/Application Support/OctoPrint/logs/serial.log`) to pastebin or gist and provide the link in the ticket.
 
-[develonly] You might also be asked to provide a log with an increased log level. You can find information on how to do just that in the [docs](http://docs.octoprint.org/en/devel/configuration/logging_yaml.html).
+You might also be asked to provide a log with an increased log level. You can find information on how to do just that in the [docs](http://docs.octoprint.org/en/master/configuration/logging_yaml.html).
 
 ## Where can I find my browser's error console?
 

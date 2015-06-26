@@ -41,7 +41,7 @@ After this has completed, you'll find your shiny new build of CuraEngine in the 
 
 ----
 
-*Note*: If you are having issues getting gcc and g++ to update, you can also follow the instructions set out in the [pre-1.2 OctoPrint instructions](https://github.com/foosel/OctoPrint/wiki/Cura-Integration) using the Jesse stream. Once you get to the point in the old instructions where you can successfully run "Make", resume with the rest of the steps above.
+**Note**: If you are having issues getting gcc and g++ to update, you can also follow the instructions set out in the [pre-1.2 OctoPrint instructions](https://github.com/foosel/OctoPrint/wiki/Cura-Integration) using the Jesse stream. Once you get to the point in the old instructions where you can successfully run "Make", resume with the rest of the steps above.
 
 ----
 

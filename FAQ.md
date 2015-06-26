@@ -305,7 +305,7 @@ Also take a look at the section [Updating OctoPrint](#updating-octoprint) of thi
 **Note**: If you get an error about `gnet.homelinux.com` not being available during the `git pull` step, your OctoPi installation has a bug that happened during its build and that causes the checkout folder of OctoPrint to still point to the repository used during build for performance reasons. This can easily be fixed however:
 
     cd ~/OctoPrint
-    git remote origin set-url https://github.com/foosel/OctoPrint.git
+    git remote set-url origin https://github.com/foosel/OctoPrint.git
 
 ----
 

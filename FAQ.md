@@ -300,6 +300,15 @@ For OctoPi < 0.9.0:
 
 Also take a look at the section [Updating OctoPrint](#updating-octoprint) of this FAQ!
 
+----
+
+**Note**: If you get an error about `gnet.homelinux.com` not being available during the `git pull` step, your OctoPi installation has a bug that happened during its build and that causes the checkout folder of OctoPrint to still point to the repository used during build for performance reasons. This can easily be fixed however:
+
+    cd ~/OctoPrint
+    git remote set-url https://github.com/foosel/OctoPrint.git
+
+----
+
 ### How can I switch the branch of the OctoPrint installation on my OctoPi image?
 
 You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
@@ -331,6 +340,15 @@ For OctoPi < 0.9.0:
 To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).
 
 Also take a look at the section [Updating OctoPrint](#updating-octoprint) of this FAQ!
+
+----
+
+**Note**: If you get an error about `gnet.homelinux.com` not being available during the `git pull` step, your OctoPi installation has a bug that happened during its build and that causes the checkout folder of OctoPrint to still point to the repository used during build for performance reasons. This can easily be fixed however:
+
+    cd ~/OctoPrint
+    git remote set-url https://github.com/foosel/OctoPrint.git
+
+----
 
 ### How can I change the webcam resolution on OctoPi?
 

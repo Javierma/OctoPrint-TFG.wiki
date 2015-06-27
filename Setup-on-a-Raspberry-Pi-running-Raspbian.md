@@ -23,6 +23,8 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 In this guide, it is assumed you are going to be using the latest version of Raspbian available from the Raspberry Foundation. In any case, please check this [OctoPrint wiki page](https://github.com/foosel/OctoPrint/wiki/OctoPrint-support-for-250000-baud-rate-on-Raspbian) for a detailed discussion about this issue.
 
+Before installing OctoPrint on a virgin copy of Raspbian, first run "sudo apt-get update" to ensure that you are installing to the latest updates as there are a few routines that are not current that OctoPrint will need.
+
 ### Basic setup
 
 For the basic package you'll need Python 2.7 (should be installed by default) and pip. OctoPrint's dependencies will be installed by the `setup.py` script:  

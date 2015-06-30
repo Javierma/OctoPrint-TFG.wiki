@@ -100,6 +100,42 @@ plugins:
         update_folder: /home/pi/OctoPrint
 ```
 
+### Making OctoPrint updateable on existing installations
+
+---
+
+**Note**: OctoPi releases 0.12.0 and later ship with this already setup for you!
+
+---
+
+If you updated OctoPrint to 1.2.0 or later from a previous existing install, you'll probably want to set up its software update configuration to allow it to update itself from now on. For this you'll need to edit `config.yaml` and make sure it contains an entry for plugins > softwareupdate > checks > octoprint like this (`# ...` indicates where your `config.yaml` might contain additional lines that are not of interest here):
+
+``` yaml
+# ...
+plugins:
+  # ...
+  softwareupdate:
+    # ...
+    checks:
+      # ...
+      octoprint:
+        update_folder: /home/pi/OctoPrint
+# ...
+```
+
+If you are not running OctoPi or didn't setup OctoPrint following the [Raspberry Pi setup guide](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian) you'll need to substitute `/home/pi/OctoPrint` with the folder you originally cloned OctoPrint into during initial setup.
+
+Save the file, exit the editor, restart OctoPrint. Whenever new releases become available, you should now be able to update right from the update notification.
+
+---
+
+**Note**: OctoPi 0.11.0 users, please also take note of [the note at the very end of this FAQ entry](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image). Due to a little issue in that release you might have to fix the URL your OctoPrint checkout is using for updating from:
+
+    cd ~/OctoPrint
+    git remote set-url origin https://github.com/foosel/OctoPrint.git
+
+---
+
 ## Hooks 
 
 ### octoprint.plugin.softwareupdate.check_config

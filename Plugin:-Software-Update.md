@@ -110,7 +110,7 @@ plugins:
 
 ---
 
-**Note for OctoPi 0.11.0 users**: Please also take note of [the note at the very end of this FAQ entry](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image). Due to a little issue in that release you might have to fix the URL your OctoPrint checkout is using for updating from:
+**Note for OctoPi 0.11.0 users**: Please also take a look at [the note at the very end of this FAQ entry](https://github.com/foosel/OctoPrint/wiki/FAQ#how-can-i-update-the-octoprint-installation-on-my-octopi-image). Due to a little issue in that OctoPi release you might have to fix the URL your OctoPrint checkout is using for updating. This can easily be done by SSHing into your OctoPi instance and doing this:
 
     cd ~/OctoPrint
     git remote set-url origin https://github.com/foosel/OctoPrint.git

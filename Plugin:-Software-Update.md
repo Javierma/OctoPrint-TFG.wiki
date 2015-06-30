@@ -45,11 +45,21 @@ plugins:
 
 ### Version checks
 
-  * ``github_release``: Checks against releases published on Github. ``user`` and ``repo`` of the repository to check need to be specified. if ``prerelease`` is True also includes pre-releases.
-  * ``github_commit``: Checks against commits pushed to Github. ``user`` and ``repo`` of the repository to check need to be specified. A ``branch`` to check that differs from ``master`` may be specified as well.
-  * ``git_commit``: Checks a git repository at a ``checkout_folder`` (which also needs to be specified) for new commits on its configured remote.
-  * ``command_line``: Uses the provided script to determine whether an update is available. The script is expected to return a ``0`` return code if an update is available and to return the display name of the available version as the final and optionally the display name of the current version as the next to final line on stdout.
-  * ``python_checker``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config). A python callable which returns version information and whether the current version is up-to-date or not, see below for details.
+  * ``github_release``: Checks against releases published on Github. Additional config parameters (mandatory in bold):
+    * **``user``**: Github user the repository to check belongs to
+    * **``repo``**: Github repository to check
+    * ``prerelease``: ``True`` or ``False``, default ``False``, set to ``True`` to also include releases on Github marked as prerelease.
+    * ``release_compare``: Method to use to compare between current version information and release versions on Github. One of ``python`` (version comparison using `pkg_resources.parse_version`, newer version detected if remote > current), ``semantic`` (version comparison using `semantic_version` package, newer version detected if remote > current) and ``unequal`` (string comparison, newer version detected if remote != current).
+  * ``github_commit``: Checks against commits pushed to Github. Additional config parameters (mandatory in bold):
+    * **``user``**: Github user the repository to check belongs to
+    * **``repo``**: Github repository to check
+    * ``branch``: Branch of the Github repository to check, defaults to `master` if not set.
+  * ``git_commit``: Checks a local git repository for new commits on its configured remote. Additional config parameters (mandatory in bold):
+    * **``checkout_folder``**: The full path to the folder with a valid git repository to check.
+  * ``command_line``: Uses a provided script to determine whether an update is available. Additional config parameters (mandatory in bold):
+    * **``command``**: The full path to the script to execute. The script is expected to return a ``0`` return code if an update is available and to return the display name of the available version as the final and optionally the display name of the current version as the next to final line on stdout.
+  * ``python_checker``: Can only be specified by plugins through the [hook](#octoprintpluginsoftwareupdatecheck_config). Additional config parameters (mandatory in bold): 
+    * **``python_checker``**: A python callable which returns version information and whether the current version is up-to-date or not, see below for details.
 
 ### Update methods
 

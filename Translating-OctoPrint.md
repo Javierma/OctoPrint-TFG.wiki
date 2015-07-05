@@ -18,6 +18,8 @@ Start off by forking OctoPrint into your own Github account, then cloning that f
 
     git clone git@github.com:your_username/OctoPrint.git
     cd OctoPrint
+    virtualenv venv
+    source venv/bin/activate
 
 In order to be able to refresh the pot file you must run
 
@@ -36,7 +38,7 @@ You might want to check from time to time that everything looks fine. To do that
     python setup.py babel_compile
     python setup.py babel_bundle --locale=<locale>
 
-Then startup OctoPrint and take a look at your translation results. To request a specific locale to display the UI in, you may append the query parameter `l10n` with the desired locale to OctoPrint's URL, e.g.
+Then startup OctoPrint (`octoprint`) and take a look at your translation results. To request a specific locale to display the UI in, you may append the query parameter `l10n` with the desired locale to OctoPrint's URL, e.g.
 
     http://localhost:5000/?l10n=de
 

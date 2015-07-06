@@ -8,3 +8,5 @@ Cookbooks:
   * [Custom Controls](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls)
   * [System Commands](https://github.com/foosel/OctoPrint/wiki/Cookbook:-System-Commands)
   * [Useful Eventhooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks)
+
+[Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)

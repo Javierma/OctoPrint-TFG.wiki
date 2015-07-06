@@ -31,6 +31,7 @@ Assorted Guides
 * [Setup OctoPrint with Smoothie](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-with-Smoothie)
 * [Cura integration: adding Cura as a slicing engine to OctoPrint] (https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
 * [Reverse proxy configuration examples] (https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)
+* [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
 
 Addons
 ------

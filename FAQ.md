@@ -34,7 +34,7 @@
     * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
     * [How can I update the OctoPrint installation on my OctoPi image?](#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
     * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
-    * [Why doesn't OctoPi load the WLAN?](#why-doesn't-octopi-load-wlan)
+    * [Why does OctoPi not load the WLAN?](#why-does-octopi-not-load-wlan)
     * [How can I change the webcam resolution on OctoPi?](#how-can-i-change-the-webcam-resolution-on-octopi)
     * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)
 
@@ -351,7 +351,7 @@ Also take a look at the section [Updating OctoPrint](#updating-octoprint) of thi
 
 ----
 
-### Why doesn't OctoPi load the WLAN?
+### Why does OctoPi not load the WLAN?
 
 As of OctoPrint version 1.2.2 the method of which you setup the Wireless LAN has changed, now all you have to do is edit ``octopi-network.txt`` in the boot folder of the SD card from your computer or laptop.
 You can read the full processs on the [OctoPi wiki](https://github.com/guysoft/OctoPi#how-to-use-it)

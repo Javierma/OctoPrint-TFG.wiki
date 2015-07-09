@@ -149,7 +149,7 @@ plugins:
 
 **Note**: You can copy and paste this YAML snippet into the [Yamlpatcher](http://plugins.octoprint.org/plugins/yamlpatcher/) to apply it to your `config.yaml` without having to edit it manually: 
 
-![Yamlpatcher preview](http://i.imgur.com/I6DTH9B.png).
+![Yamlpatcher preview](http://i.imgur.com/I6DTH9B.png)
 
 ---
 

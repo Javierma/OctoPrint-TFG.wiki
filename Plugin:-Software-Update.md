@@ -127,7 +127,7 @@ plugins:
 
 ---
 
-If you updated OctoPrint to 1.2.0 or later from a previous existing install, you'll probably want to set up its software update configuration to allow it to update itself from now on. For this you'll need to edit `config.yaml` and make sure it contains an entry for plugins > softwareupdate > checks > octoprint like this (`# ...` indicates where your `config.yaml` might contain additional lines that are not of interest here):
+If you updated OctoPrint to 1.2.0 or later from a previous existing install, you'll probably want to set up its software update configuration to allow it to update itself from now on. For this you'll need to edit `config.yaml` and make it look like this (`# ...` indicates where your `config.yaml` might contain additional lines that are not of interest here):
 
 ``` yaml
 # ...
@@ -139,8 +139,17 @@ plugins:
       # ...
       octoprint:
         update_folder: /home/pi/OctoPrint
+      # ...
+    octoprint_restart_command: sudo service octoprint restart
+    environment_restart_command: sudo shutdown -r now
 # ...
 ```
+
+---
+
+**Note**: You can copy and paste this YAML snippet into the [Yamlpatcher](http://plugins.octoprint.org/plugins/yamlpatcher/) to apply it to your `config.yaml` without having to edit it manually, see [here for a screenshot to compare your preview with](http://i.imgur.com/I6DTH9B.png).
+
+---
 
 If you are not running OctoPi or didn't setup OctoPrint following the [Raspberry Pi setup guide](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian) you'll need to substitute `/home/pi/OctoPrint` with the folder you originally cloned OctoPrint into during initial setup.
 

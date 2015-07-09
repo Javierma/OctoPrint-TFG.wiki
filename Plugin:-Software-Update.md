@@ -147,7 +147,9 @@ plugins:
 
 ---
 
-**Note**: You can copy and paste this YAML snippet into the [Yamlpatcher](http://plugins.octoprint.org/plugins/yamlpatcher/) to apply it to your `config.yaml` without having to edit it manually, see [here for a screenshot to compare your preview with](http://i.imgur.com/I6DTH9B.png).
+**Note**: You can copy and paste this YAML snippet into the [Yamlpatcher](http://plugins.octoprint.org/plugins/yamlpatcher/) to apply it to your `config.yaml` without having to edit it manually: 
+
+![Yamlpatcher preview](http://i.imgur.com/I6DTH9B.png).
 
 ---
 

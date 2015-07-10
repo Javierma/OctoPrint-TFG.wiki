@@ -23,11 +23,13 @@
     * [Why doesn't OctoPrint show me the current hotend position anywhere?](#why-doesnt-octoprint-show-me-the-current-hotend-position-anywhere)
     * [My webcam is not working!](#my-webcam-is-not-working)
     * [OctoPrint doesn't work when connecting via HTTPS](#octoprint-doesnt-work-when-connecting-via-https)
+    * [I installed a broken plugin, how do I uninstall it again?](#i-installed-a-broken-plugin-how-do-i-uninstall-it-again)
 
   * **Updating OctoPrint**
 
     * [Changes in OctoPrint are not reflected on the UI](#changes-in-octoprint-are-not-reflected-on-the-ui)
     * [Upon startup I get an error about http1connection missing](#upon-startup-i-get-an-error-about-http1connection-missing)
+    * [OctoPrint tells me I have an update available but I can't apply it](#octoprint-tells-me-i-have-an-update-available-but-i-cant-apply-it)
 
   * **OctoPi**
 
@@ -220,6 +222,16 @@ Make sure the reverse proxy you are using to rewrite OctoPrint's URLs is setting
 
 There are [examples on the wiki](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples) on how to set everything up correctly. Alternatively, you can force OctoPrint to always assume a specific base URL by [editing the configuration file](https://github.com/foosel/OctoPrint/wiki/Configuration#server).
 
+### I installed a broken plugin, how do I uninstall it again?
+
+If you have installed a plugin which broke your installation so that the server doesn't come up anymore, you still can uninstall the offending plugin via the command line with ``pip``:
+
+    pip uninstall <plugin>
+
+**Heads-up OctoPi users!!!** For you it is ``~/oprint/bin/pip uninstall <plugin>``.
+
+Note that ``<plugin>`` will usually be something like ``OctoPrint-<PluginName>``, so for example if you wanted to uninstall the ``Autoselect`` plugin, you'd need to supply ``OctoPrint-Autoselect`` as the name to uninstall. If that doesn't work for you and you don't know the name, try ``pip freeze | grep OctoPrint`` (``~/oprint/bin/pip`` on OctoPi!), it will show up in that list and you will hopefully be able to recognize it that way.
+
 ----
 
 ## Updating OctoPrint
@@ -266,6 +278,12 @@ Alternatively, if you are absolutely sure that you have no custom changes made t
 Be careful though, that really will delete anything in the OctoPrint source directory that's not under source control (your config should not be located in there unless you've moved it there yourself, so don't worry about that), so be very sure that this is really what you want -- best do a dry-run first with `git clean -d -n` to be on the safe side.
 
 I'll look into somehow making a safe clean up part of the setup script.
+
+### OctoPrint tells me I have an update available but I can't apply it
+
+You probably are running OctoPrint on a setup you upgraded from an older version and simply [haven't yet set it up to be able to update itself](https://github.com/foosel/OctoPrint/wiki/Plugin:-Software-Update#making-octoprint-updateable-on-existing-installations).
+
+I can't ship this update configuration with OctoPrint's bundled Software Update plugin since there's no configuration that will work for everyone. People who installed OctoPrint themselves from source and did it differently than instructed would get a broken configuration if I shipped the OctoPi specific one.
 
 ----
 

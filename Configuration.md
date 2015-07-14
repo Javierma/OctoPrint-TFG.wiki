@@ -416,13 +416,13 @@ You can use it to change the log levels of the individual components within Octo
 
 If you need to change the default logging level within OctoPrint, create the file with a text editor of your choice (it's usually not there). The general format is this:
 
-    logger:
+    loggers:
       <component>:
         level: <loglevel>
 
 with `<component>` being the internal OctoPrint component for which to change the loglevel, and `<loglevel>` being the new log level to set. An example for increasing the log level of the events and the file management components to `DEBUG` (the highest amount of logging) would be this `logging.yaml`:
 
-    logger:
+    loggers:
       octoprint.events:
         level: DEBUG
       octoprint.filemanager:

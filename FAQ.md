@@ -305,16 +305,16 @@ For OctoPi >= 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
-4. `~/oprint/bin/python setup.py install`
+3. `sudo find . -iname '*.pyc' -print0 | sudo xargs -0 --no-run-if-empty  rm`
+4. `sudo ~/oprint/bin/python setup.py install`
 5. `sudo service octoprint restart`
 
 For OctoPi < 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
-4. `~/oprint/bin/pip install -r requirements.txt`
+3. `sudo find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
+4. `sudo ~/oprint/bin/pip install -r requirements.txt`
 5. `sudo reboot` (**This will reboot your Pi!**)
 
 Also take a look at the section [Updating OctoPrint](#updating-octoprint) of this FAQ!

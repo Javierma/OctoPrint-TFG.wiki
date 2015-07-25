@@ -139,6 +139,11 @@ Tested and works
 * [Renkforce RF1000] (http://www.conrad.de/ce/de/product/1007507/3D-Drucker-Bausatz-Renkforce-RF1000-Single-Extruder)
    *  tested by [r0oland](https://github.com/r0oland) with Octopi @250000 baudrate running on Model B+ and using Chrome
 
+Needs a plugin to work
+----------------------
+
+* Makerbot up to Replicator 2 & Clones (e.g. Flashforge, ...): needs the [GPX Plugin](http://plugins.octoprint.org/plugins/gpx/)
+
 Tested and definitely do not work
 ---------------------------------
 
@@ -147,5 +152,4 @@ Tested and definitely do not work
   * Should probably work just fine though by [configuring an additional port pattern](https://github.com/foosel/OctoPrint/wiki/Configuration#serial) `/dev/cu.usbmodem*` like described [here](http://www.tinkerine.com/forum/?page_id=5/pronterface/using-pronterface-for-ditto#p109), can anyone confirm this (@rillian?)
 * Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
 * Makerbot
-  * Makerbot up to Replicator 2: different protocol and file format (x3g), needs compatibility layer, patches welcome
   * Makerbot Gen 5: proprietary protocol, nothing to be done, please complain to Makerbot

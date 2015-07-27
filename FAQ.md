@@ -364,7 +364,7 @@ Also take a look at the section [Updating OctoPrint](#updating-octoprint) of thi
 ### Why does OctoPi not load the WLAN?
 
 As of OctoPi version 0.12.0 the method of which you setup the Wireless LAN has changed, now all you have to do is edit ``octopi-network.txt`` in the boot folder of the SD card from your computer or laptop.
-You can read the full processs on the [OctoPi wiki](https://github.com/guysoft/OctoPi#how-to-use-it)
+You can read about the full process in the [OctoPi README](https://github.com/guysoft/OctoPi#how-to-use-it)
 
 ### How can I change the webcam resolution on OctoPi?
 

@@ -4,14 +4,14 @@ Before you do so for the first time though please take a moment to read the foll
 
 ## What should I do before submitting a ticket?
 
-1. **Make sure you are at the right location** -- this is the Github repository of OctoPrint, which is the 3d 
+1. **Make sure you are at the right location** -- this is the Github repository of the official version of OctoPrint, which is the 3d 
    print server and corresponding web interface itself. **This is not the Github respository of OctoPi**, which is 
    the preconfigured Raspberry Pi image including OctoPrint among other things - that one can be found 
    [here](https://github.com/guysoft/OctoPi). Please note that while I do have some entries regarding OctoPi in 
    the FAQ, any bugs should be reported in the [proper bug tracker](https://github.com/guysoft/OctoPi/issues) 
    which - again - is not here. **This is also not the Github repository of any OctoPrint Plugins you 
    might have installed** - report any issues with those in their corresponding bug tracker (probably linked to 
-   from where you got the plugin in the first place).
+   from where you got the plugin in the first place). Finally, **this is also not the right issue tracker if you are running an forked version of OctoPrint** - seek help for such unofficial versions from the people maintaining them instead.
 2. **Read the [Contribution Guidelines](https://github.com/foosel/OctoPrint/blob/master/CONTRIBUTING.md)** -- they
    are linked on top of every ticket submission formular and not adhering to them will get your ticket closed 
    directly.
@@ -95,6 +95,7 @@ See [How to open the Javascript Console in different browsers](https://webmaster
 
 ## History
 
+  * 2015-08-04: Clarified that only tickets for the official OctoPrint version should be directed at this territory's issue tracker.
   * 2015-06-25: Updated for release 1.2.0
   * 2015-04-27: Added a note to disable all 3rd party plugins to test if any observed problems still exist then.
   * 2015-04-24: Updated ticket template, logs should never be truncated.

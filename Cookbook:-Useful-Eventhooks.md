@@ -127,10 +127,12 @@ The event hook will just do a simple CURL request:
 
     - event: PrintDone
       command: 'curl
-                --header ''Authorization: Bearer YOUR_ACCESS_TOKEN_HERE''
+                --header 'Authorization: Bearer YOUR_ACCESS_TOKEN_HERE'
                 -X POST https://api.pushbullet.com/v2/pushes
-                --header ''Content-Type: application/json''
+                --header 'Content-Type: application/json'
                 --data-binary ''{{"type": "note",
+                                 "device_iden": "YOUR_DEVICE_IDENTIFIER",
+                                 "channel_tag": "YOUR_CHANNEL_HERE",
                                  "title": "OctoPrint", 
                                  "body": "Completed {file}"}}'''
       type: system

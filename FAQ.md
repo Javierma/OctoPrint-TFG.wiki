@@ -22,6 +22,7 @@
     * [Adding buttons, event hooks, etc](#adding-buttons-event-hooks-etc)
     * [Why doesn't OctoPrint show me the current hotend position anywhere?](#why-doesnt-octoprint-show-me-the-current-hotend-position-anywhere)
     * [My webcam is not working!](#my-webcam-is-not-working)
+    * [Why is there no access control for the webcam in OctoPrint?](#why-is-there-no-access-control-for-the-webcam-in-octoprint)
     * [OctoPrint doesn't work when connecting via HTTPS](#octoprint-doesnt-work-when-connecting-via-https)
     * [I installed a broken plugin, how do I uninstall it again?](#i-installed-a-broken-plugin-how-do-i-uninstall-it-again)
 
@@ -207,6 +208,14 @@ If you desperately need to have the printhead position displayed somewhere, take
 ### My webcam is not working!
 
 OctoPrint doesn't directly control your webcam. All it can do is embed an MJPG stream into the web interface and retrieve snapshots for the timelapse frames from the configured snapshot URL. If your webcam isn't working, it isn't something OctoPrint is at fault for or can fix.
+
+### Why is there no access control for the webcam in OctoPrint?
+
+Because OctoPrint doesn't serve the webcam stream itself, it only embeds it and thus cannot possibly control access to it. Yes, it could just not display it for not logged in users, but that wouldn't keep anyone from just just guessing your webcam's URL and just accessing the image that way. If you want to limit the access to your webcam, you need to do this a layer above OctoPrint, e.g. your reverse proxy ("haproxy") or your router's firewall.
+
+An analogy: Your house is not safe from unwelcome guests just by hanging a big "keep out" sign on its door but leaving that door a) clearly visible behind the sign and b) unlocked. Just because the publicly accessible webcam is not embedded into a webpage doesn't make it less publicly accessible. 
+
+Proper network security management is not OctoPrint's job, and adding security by obscurity "features" such as just hiding otherwise accessible components like the webcam stream for anonymous users will just lead to people to think they don't have to properly secure their things when in fact they do, and this is something we here certainly don't want on our consciences.
 
 ### OctoPrint doesn't work when connecting via HTTPS
 

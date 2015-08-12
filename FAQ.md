@@ -28,7 +28,7 @@
 
   * **When your printer is running the Marlin firmware...**
 
-    * [I cannot start prints from SD card](#i-cannot-start-prints-from-sd-card)
+    * [I cannot select files on the printer's SD card](#i-cannot-select-files-on-the-printers-sd-card)
     * [I cannot select and start printing files on the printer's SD card](#i-cannot-select-and-start-printing-files-on-the-printers-sd-card)
     * [I cannot write to files on the printer's SD card](#i-cannot-write-to-files-on-the-printers-sd-card)
     * [When I delete a file from the printer's SD card, the communication stalls](#when-i-delete-a-file-from-the-printers-sd-card-the-communication-stalls)

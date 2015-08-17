@@ -352,7 +352,9 @@ For reference, the current configuration settings are:
 
 ### How can I update the OctoPrint installation on my OctoPi image?
 
-You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
+If you are running OctoPrint 1.2 stable and later on OctoPi 0.12 and later, OctoPrint will offer to update itself automatically via the bundled [Software Update plugin](https://github.com/foosel/OctoPrint/wiki/Plugin:-Software-Update) when a new release is out. If you see there's an update available but can't apply it, please refer to ["OctoPrint tells me I have an update available but I can't apply it"](#octoprint-tells-me-i-have-an-update-available-but-i-cant-apply-it) above.
+
+Otherwise (or if you are running another branch than the stable `master` branch) you'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
 
 ----
 
@@ -366,21 +368,11 @@ In order to fix your permissions, please do the following (yes, here `sudo` is u
 
 ----
 
-For OctoPi >= 0.9.0:
-
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `find . -iname '*.pyc' -print0 | sudo xargs -0 --no-run-if-empty  rm`
+3. `~/oprint/bin/python setup.py clean`
 4. `~/oprint/bin/python setup.py install`
 5. `sudo service octoprint restart`
-
-For OctoPi < 0.9.0:
-
-1. `cd ~/OctoPrint`
-2. `git pull`
-3. `find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
-4. `~/oprint/bin/pip install -r requirements.txt`
-5. `reboot` (**This will reboot your Pi!**)
 
 Also take a look at the section [Updating OctoPrint](#updating-octoprint) of this FAQ!
 
@@ -409,21 +401,11 @@ In order to fix your permissions, please do the following (yes, here `sudo` is u
 
 ----
 
-For OctoPi >= 0.9.0:
-
 1. `cd ~/OctoPrint`
 2. `git pull && git checkout devel`
 3. `~/oprint/bin/python setup.py clean`
 4. `~/oprint/bin/python setup.py install`
 5. `sudo service octoprint restart`
-
-For OctoPi < 0.9.0:
-
-1. `cd ~/OctoPrint`
-2. `git checkout devel && git pull`
-3. `~/oprint/bin/python setup.py clean`
-4. `~/oprint/bin/pip install -r requirements.txt`
-5. `sudo reboot` (**This will reboot your Pi!**)
 
 To revert back to the `master` branch (or switch to any other branch you might want to try), substitute `devel` in the `git checkout` statement with `master` (or the name of the other branch).
 

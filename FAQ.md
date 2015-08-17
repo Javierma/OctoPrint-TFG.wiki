@@ -46,6 +46,7 @@
     * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
     * [How can I update the OctoPrint installation on my OctoPi image?](#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
     * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
+    * [I cannot update/switch branches, I get something about permissions](#i-cannot-update-switch-branches-i-get-something-about-permissions)
     * [Why does OctoPi not load the WLAN?](#why-does-octopi-not-load-the-wlan)
     * [How can I change the webcam resolution on OctoPi?](#how-can-i-change-the-webcam-resolution-on-octopi)
     * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)
@@ -353,21 +354,33 @@ For reference, the current configuration settings are:
 
 You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
 
+----
+
+**DO NOT USE SUDO FOR ANY `git` OR `python` COMMANDS HERE!** If you need `sudo` in order to update your OctoPi, you broke something on your OctoPi installation (probably by using `sudo` accidentally earlier) and you need to fix your permissions, not just blindly put `sudo` in front of commands until stuff works. 
+
+In order to fix your permissions, please do the following (yes, here `sudo` is used intentionally):
+
+    sudo chown -R pi.pi ~/oprint ~/OctoPrint
+    
+**DO NOT EDIT BELOW INSTRUCTIONS TO CONTAIN SUDO!**
+
+----
+
 For OctoPi >= 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `sudo find . -iname '*.pyc' -print0 | sudo xargs -0 --no-run-if-empty  rm`
-4. `sudo ~/oprint/bin/python setup.py install`
+3. `find . -iname '*.pyc' -print0 | sudo xargs -0 --no-run-if-empty  rm`
+4. `~/oprint/bin/python setup.py install`
 5. `sudo service octoprint restart`
 
 For OctoPi < 0.9.0:
 
 1. `cd ~/OctoPrint`
 2. `git pull`
-3. `sudo find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
-4. `sudo ~/oprint/bin/pip install -r requirements.txt`
-5. `sudo reboot` (**This will reboot your Pi!**)
+3. `find . -iname '*.pyc' -print0 | xargs -0 --no-run-if-empty  rm`
+4. `~/oprint/bin/pip install -r requirements.txt`
+5. `reboot` (**This will reboot your Pi!**)
 
 Also take a look at the section [Updating OctoPrint](#updating-octoprint) of this FAQ!
 
@@ -383,6 +396,18 @@ Also take a look at the section [Updating OctoPrint](#updating-octoprint) of thi
 ### How can I switch the branch of the OctoPrint installation on my OctoPi image?
 
 You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
+
+----
+
+**DO NOT USE SUDO FOR ANY `git` OR `python` COMMANDS HERE!** If you need `sudo` in order to update your OctoPi, you broke something on your OctoPi installation (probably by using `sudo` accidentally earlier) and you need to fix your permissions, not just blindly put `sudo` in front of commands until stuff works. 
+
+In order to fix your permissions, please do the following (yes, here `sudo` is used intentionally):
+
+    sudo chown -R pi.pi ~/oprint ~/OctoPrint
+    
+**DO NOT EDIT BELOW INSTRUCTIONS TO CONTAIN SUDO!**
+
+----
 
 For OctoPi >= 0.9.0:
 
@@ -412,6 +437,16 @@ Also take a look at the section [Updating OctoPrint](#updating-octoprint) of thi
     git remote set-url origin https://github.com/foosel/OctoPrint.git
 
 ----
+
+### I cannot update/switch branches, I get something about permissions
+
+You probably misused `sudo` during an earlier update/branch switch. **Never use `sudo` on OctoPi unless you need to restart the OctoPrint service**. That means **no** `sudo git ...`, **no** `sudo ~/oprint/bin/python ...` etc. **The only thing your need sudo for** usually is `sudo service octoprint restart`.
+
+If you get a permission error, you broke your file system permissions by using `sudo` wrongly. Yes, you could just ignore this and use `sudo` with everything from now on, but that will break things. Instead you need to fix those file system permissions (and yes, in order to do this you **do** need `sudo`):
+
+    sudo chown -R pi.pi ~/oprint ~/OctoPrint
+
+After that, the update/branch switch instructions from above should a) work without permission errors and b) also get you a properly setup OctoPrint install.
 
 ### Why does OctoPi not load the WLAN?
 

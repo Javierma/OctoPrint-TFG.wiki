@@ -46,7 +46,7 @@
     * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
     * [How can I update the OctoPrint installation on my OctoPi image?](#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
     * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
-    * [I cannot update/switch branches, I get something about permissions](#i-cannot-update-switch-branches-i-get-something-about-permissions)
+    * [I cannot update/switch branches, I get something about permissions](#i-cannot-updateswitch-branches-i-get-something-about-permissions)
     * [Why does OctoPi not load the WLAN?](#why-does-octopi-not-load-the-wlan)
     * [How can I change the webcam resolution on OctoPi?](#how-can-i-change-the-webcam-resolution-on-octopi)
     * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)

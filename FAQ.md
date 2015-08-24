@@ -25,6 +25,7 @@
     * [Why is there no access control for the webcam in OctoPrint?](#why-is-there-no-access-control-for-the-webcam-in-octoprint)
     * [OctoPrint doesn't work when connecting via HTTPS](#octoprint-doesnt-work-when-connecting-via-https)
     * [I installed a broken plugin, how do I uninstall it again?](#i-installed-a-broken-plugin-how-do-i-uninstall-it-again)
+    * [I'm using the Edge browser von Microsoft and...](#im-using-the-edge-browser-from-microsoft-and)
 
   * **When your printer is running the Marlin firmware...**
 
@@ -94,6 +95,10 @@ Keep in mind: OctoPrint is a print server. It is not a full fledged network secu
 ### I've created a port forward for OctoPrint in my router, and I can now access OctoPrint from the internet just fine, but the webcam image doesn't work, what do I need to do?
 
 If you want to access OctoPrint from the internet including webcam support, I strongly suggest you [put haproxy in front of it and make everything reachable under port 80](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (**OctoPi users: No need to do anything, OctoPi already comes [preconfigured this way](https://github.com/foosel/OctoPrint/wiki/FAQ#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work), so hands off!**), because otherwise getting the webcam to work from within and without your local network will be impossible. So just configure haproxy [as described](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (or alternatively use [another reverse proxy](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)), then just forward **only port 80** in your router and configure OctoPrint to use `/webcam/?action=stream` as Stream URL. This is **not** a typo, it is a relative URL that will make it work "magically".
+
+### I'm using the Edge browser from Microsoft and...
+
+... you are running into problems with OctoPrint? No surprise there, [Edge still has some serious issues](http://textslashplain.com/2015/07/20/microsoft-edge-bugs-and-omissions/). Please use a stable browser, such as Chrome or Firefox instead.
 
 ----
 

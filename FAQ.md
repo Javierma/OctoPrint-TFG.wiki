@@ -96,10 +96,6 @@ Keep in mind: OctoPrint is a print server. It is not a full fledged network secu
 
 If you want to access OctoPrint from the internet including webcam support, I strongly suggest you [put haproxy in front of it and make everything reachable under port 80](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (**OctoPi users: No need to do anything, OctoPi already comes [preconfigured this way](https://github.com/foosel/OctoPrint/wiki/FAQ#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work), so hands off!**), because otherwise getting the webcam to work from within and without your local network will be impossible. So just configure haproxy [as described](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) (or alternatively use [another reverse proxy](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)), then just forward **only port 80** in your router and configure OctoPrint to use `/webcam/?action=stream` as Stream URL. This is **not** a typo, it is a relative URL that will make it work "magically".
 
-### I'm using the Edge browser from Microsoft and...
-
-... you are running into problems with OctoPrint? No surprise there, [Edge still has some serious issues](http://textslashplain.com/2015/07/20/microsoft-edge-bugs-and-omissions/). Please use a stable browser, such as Chrome or Firefox instead.
-
 ----
 
 ## Running OctoPrint
@@ -255,6 +251,10 @@ If you have installed a plugin which broke your installation so that the server 
 **Heads-up OctoPi users!!!** For you it is ``~/oprint/bin/pip uninstall <plugin>``.
 
 Note that ``<plugin>`` will usually be something like ``OctoPrint-<PluginName>``, so for example if you wanted to uninstall the ``Autoselect`` plugin, you'd need to supply ``OctoPrint-Autoselect`` as the name to uninstall. If that doesn't work for you and you don't know the name, try ``pip freeze | grep OctoPrint`` (``~/oprint/bin/pip`` on OctoPi!), it will show up in that list and you will hopefully be able to recognize it that way.
+
+### I'm using the Edge browser from Microsoft and...
+
+... you are running into problems with OctoPrint? No surprise there, [Edge still has some serious issues](http://textslashplain.com/2015/07/20/microsoft-edge-bugs-and-omissions/). Please use a stable browser, such as Chrome or Firefox instead.
 
 ----
 

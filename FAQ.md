@@ -25,7 +25,7 @@
     * [Why is there no access control for the webcam in OctoPrint?](#why-is-there-no-access-control-for-the-webcam-in-octoprint)
     * [OctoPrint doesn't work when connecting via HTTPS](#octoprint-doesnt-work-when-connecting-via-https)
     * [I installed a broken plugin, how do I uninstall it again?](#i-installed-a-broken-plugin-how-do-i-uninstall-it-again)
-    * [I'm using the Edge browser von Microsoft and...](#im-using-the-edge-browser-from-microsoft-and)
+    * [I'm using the Edge browser from Microsoft and...](#im-using-the-edge-browser-from-microsoft-and)
 
   * **When your printer is running the Marlin firmware...**
 

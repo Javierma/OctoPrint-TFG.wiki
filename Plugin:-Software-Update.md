@@ -105,6 +105,8 @@ plugins:
 
 If you updated OctoPrint to 1.2.0 or later from a previous existing install, you'll probably want to set up its software update configuration to allow it to update itself from now on.
 
+This instructions are going to outline how to achieve that for standard installations (checked out from git, installed locally). If your setup differs from that, you'll need to adjust the update process accordingly, look at the available updaters and version checks above, maybe you can already tailor something from that to fit your specific setup.
+
 ---
 
 **Note**: OctoPi releases 0.12.0 and later ship with this already setup for you!

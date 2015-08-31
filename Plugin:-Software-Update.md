@@ -4,9 +4,9 @@ It allows receiving notifications about new releases of OctoPrint or installed p
 
 ![Update notification](http://i.imgur.com/jCiId9A.png)
 
-![Overview of current versions](http://i.imgur.com/Jj0tiUX.png)
+![Overview of current versions](http://i.imgur.com/sV1MERe.png)
 
-![Configuration dialog for plugin settings](http://i.imgur.com/Z5RP8xK.png)
+![Configuration dialog for plugin settings](http://i.imgur.com/3k1oi5i.png)
 
 ![Update in progress](http://i.imgur.com/VYtcyrH.png)
 
@@ -19,12 +19,6 @@ plugins:
   softwareupdate:
     # the time-to-live of the version cache, in minutes
     cache_ttl: 60
-
-    # command to restart OctoPrint (no automatic restart if unset)
-    octoprint_restart_command: sudo service octoprint restart
-
-    # command to reboot OctoPrint's host (no automatic reboot if unset)
-    environment_restart_command: sudo shutdown -r now
 
     # configured version check and update methods
     checks:
@@ -103,14 +97,13 @@ plugins:
   softwareupdate:
     checks:
       octoprint:
-        type: github_commit
-        user: foosel
-        repo: OctoPrint
-        branch: devel
-        update_folder: /home/pi/OctoPrint
+        type: git_commit
+        checkout_folder: /home/pi/OctoPrint
 ```
 
 ### Making OctoPrint updateable on existing installations
+
+If you updated OctoPrint to 1.2.0 or later from a previous existing install, you'll probably want to set up its software update configuration to allow it to update itself from now on.
 
 ---
 
@@ -127,7 +120,18 @@ plugins:
 
 ---
 
-If you updated OctoPrint to 1.2.0 or later from a previous existing install, you'll probably want to set up its software update configuration to allow it to update itself from now on. For this you'll need to edit `config.yaml` and make it look like this (`# ...` indicates where your `config.yaml` might contain additional lines that are not of interest here):
+#### OctoPrint >= 1.2.5
+
+In your Software Update Plugin's settings dialog, click on the little button with the wrench in the upper right corner. Enter the checkout folder of you OctoPrint installation (on OctoPi that will be `/home/pi/OctoPi` - if you installed your OctoPrint instance manually you'll have to adjust that path accordingly). Select "Release" tracking. Then save your changes.
+
+If you also want OctoPrint to automatically be restarted on its own after an update, you'll also need to setup the global restart command. Still in the Settings, under "Server", fill out at least the restart command (on OctoPi that will be `sudo service octoprint restart`). Save your changes.
+
+Finally restarty OctoPrint.
+
+Whenever new releases become available, you should now be able to update right from the update notification.
+
+#### OctoPrint < 1.2.5
+In OctoPrint versions older than 1.2.5 you'll need to edit `config.yaml` and make it look like this (`# ...` indicates where your `config.yaml` might contain additional lines that are not of interest here):
 
 ``` yaml
 # ...

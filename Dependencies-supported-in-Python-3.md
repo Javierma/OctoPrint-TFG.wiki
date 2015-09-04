@@ -1,5 +1,3 @@
-Dependencies supported in Python 3
-==================================
 
 Analysis of which of OctoPrint's dependencies are supported in Python 3.
 

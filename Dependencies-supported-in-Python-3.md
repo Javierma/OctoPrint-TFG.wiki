@@ -17,7 +17,7 @@ Analysis of which of OctoPrint's dependencies are supported in Python 3.
 | netaddr                  | 0.7.17         | YES         |                          |
 | watchdog                 | 0.8.3          | YES         |                          |
 | sarge                    | 0.1.4          | YES         |                          |
-| netifaces                | 0.10           | YES         |                          |
+| netifaces                | 0.10           | YES         | 0.10.4                   |
 | pylru                    | 1.0.9          | YES         |                          |
 | rsa                      | 3.2            | YES         |                          |
 | pkginfo                  | 1.2.1          | YES         |                          |
@@ -26,7 +26,7 @@ Analysis of which of OctoPrint's dependencies are supported in Python 3.
 | psutil                   | 3.1.1          | YES         |                          |
 | mock                     | 1.0.1          | YES         |                          |
 | nose                     | 1.3.0          | YES         |                          |
-| ddt                      |                | YES         | For 1.3.1                |
+| ddt                      |                | YES         | For 1.0.0                |
 | sphinx                   | 1.3            | YES         | 1.3.1                    |
 | sphinxcontrib-httpdomain |                | UNKNOWN     |                          |
-| sphinx_rdt_theme         | 0.1.8          | YES         |                          |
+| sphinx_rdt_theme         |                | YES         | 0.1.8                    |

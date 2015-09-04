@@ -26,7 +26,7 @@ Analysis of which of OctoPrint's dependencies are supported in Python 3.
 | psutil                   | 3.1.1          | YES         |                          |
 | mock                     | 1.0.1          | YES         |                          |
 | nose                     | 1.3.0          | YES         |                          |
-| ddt                      |                | YES         | For 1.0.0                |
+| ddt                      |                | YES         | 1.0.0                    |
 | sphinx                   | 1.3            | YES         | 1.3.1                    |
 | sphinxcontrib-httpdomain |                | UNKNOWN     |                          |
 | sphinx_rdt_theme         |                | YES         | 0.1.8                    |

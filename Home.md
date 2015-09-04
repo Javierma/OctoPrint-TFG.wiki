@@ -75,6 +75,7 @@ Compatibility
 
 * [Supported Printers](https://github.com/foosel/OctoPrint/wiki/Supported-Printers)
 * [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work)
+* [Dependencies support for Python 3](https://github.com/foosel/OctoPrint/wiki/Dependencies-support-python3)
 
 Development
 -----------

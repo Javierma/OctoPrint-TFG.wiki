@@ -37,10 +37,10 @@ For the basic package you'll need Python 2.7 (should be installed by default), p
     git clone http://github.com/foosel/OctoPrint
     cd OctoPrint
     su
-    pip install -r requirements-bbb.txt
+    pip install .
     exit
 
-Note: If "pip install -r requrements-bbb.txt" gives an error regarding SSL, e.g. 
+Note: If "pip install ." gives an error regarding SSL, e.g. 
 ```
 Could not fetch URL https://pypi.python.org/simple/flask/: There was a problem confirming the ssl certificate:
 <urlopen error [Errno 1] _ssl.c:504: error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate

@@ -28,13 +28,10 @@ Scroll down and change GOVERNOR to performance (_GOVERNOR="performance"_)
 `reboot`
 
 **Get OctoPrint**  
-`sudo git clone https://github.com/foosel/OctoPrint.git OctoPrint`
+`git clone https://github.com/foosel/OctoPrint.git OctoPrint`
 
 **Switch to OctoPrint directory**  
 `cd OctoPrint`
-
-**Setup required python packages**  
-`sudo pip install -r requirements-bbb.txt`
 
 **Install OctoPrint**  
 `sudo python setup.py install`

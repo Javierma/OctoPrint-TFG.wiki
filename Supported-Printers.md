@@ -124,7 +124,9 @@ Tested and works
    * tested by [WayneBuckhanan](https://github.com/WayneBuckhanan), Raspberry Pi running Raspbian @ 115200 baud rate
    * [Teensylu](http://reprap.org/wiki/Teensylu) control board [loaded](http://www.geeetech.com/wiki/index.php/Teensylu#Building_and_Programming_the_Firmware_.28For_LUFA_CDC_bootloader_pre-installed.29) with Teacup or Sprinter firmwares (both confirmed to work with the OctoPrint jog buttons and loading appropriate gcode). 
    * Teensylu on-board USB serial was extremely slow to be detected so applied a [Teensy fix](https://www.pjrc.com/teensy/troubleshoot.html) by editing "/lib/udev/rules.d/77-nm-probe-modem-capabilities.rules" to add this line:
-* MendelMax 3.0 with RAMBO, MarlinKimbra and Raspberry Pi 2: no issues.
+* MendelMax 3
+   * Using RAMBO, MarlinKimbra firmware and Raspberry Pi 2 @250000. Dual extruders. No problems.
+   * tested by [phizz166]
 
 > SUBSYSTEMS=="usb", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[7-9]?", GOTO="nm_modem_probe_end"
 

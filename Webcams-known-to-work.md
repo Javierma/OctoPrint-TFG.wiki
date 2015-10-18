@@ -8,7 +8,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * IP Camera (adding your external ip address and port into the stream url (e.g http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480) tested by [LocalSpice](https://github.com/LocalSpice)    
 * Creative Live Cam Optia AF on Raspberry Pi, tested by [daprice](https://github.com/daprice) (only seems to work at 10-30fps and may not work with certain USB hubs)
 * Creative Live! Cam Vista IM (VF0420) on BeagleBone Black, tested by [imrahil] (https://github.com/imrahil)
-* Digitech 720p (Jaycar QC3203) `./mjpg_streamer -i "./input_uvc.so -y -d /dev/video0 -f 30 -r 640x480" -o "./output_http.so -w ./www"` needed to disable webcamd and autorun script to get working
+* Digitech 720p (Jaycar QC3203) `./mjpg_streamer -i "./input_uvc.so -y -d /dev/video0 -f 30 -r 640x480" -o "./output_http.so -w ./www"` needed to disable webcamd and autorun script to get working tested by [Flirtle]
 * GEMBIRD (cheap chinese cam id via lsusb) `./mjpg_streamer -i "./input_uvc.so -f 15 -r 320x200 -y" -o "./output_http.so -w ./www"` change /scripts/webcamdaemon to `camera_usb_options="-r 640x480 -f 15"`
 and `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"`, tested by [Carsten3P](http://github.com/Carsten3P)
 * Hercules Twist webcam (on Raspberry Pi standard settings)[tested by nwalkner]

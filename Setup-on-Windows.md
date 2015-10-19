@@ -1,3 +1,9 @@
+----
+
+**Note** Needs some work to make sure instructions are still up to date. Any help welcome.
+
+----
+
 While OctoPrint's intended use case is to be run on low-powered embedded devices with Linux, it is being developed under Windows 7 and therefore also compatible to that.
 
 To install OctoPrint from source under Windows, you'll need to do the following:

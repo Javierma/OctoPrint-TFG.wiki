@@ -124,7 +124,7 @@ This instructions are going to outline how to achieve that for standard installa
 
 #### OctoPrint >= 1.2.5
 
-In your Software Update Plugin's settings dialog, click on the little button with the wrench in the upper right corner. Enter the checkout folder of you OctoPrint installation (on OctoPi that will be `/home/pi/OctoPi` - if you installed your OctoPrint instance manually you'll have to adjust that path accordingly). Select "Release" tracking. Then save your changes.
+In your Software Update Plugin's settings dialog, click on the little button with the wrench in the upper right corner. Enter the checkout folder of you OctoPrint installation (on OctoPi that will be `/home/pi/OctoPrint` - if you installed your OctoPrint instance manually you'll have to adjust that path accordingly). Select "Release" tracking. Then save your changes.
 
 If you also want OctoPrint to automatically be restarted on its own after an update, you'll also need to setup the global restart command. Still in the Settings, under "Server", fill out at least the restart command (on OctoPi that will be `sudo service octoprint restart`). Save your changes.
 

@@ -5,56 +5,59 @@ If you have a webcam in use with `mjpg-streamer` that is not listed here already
 You might have to play around with mjpg-streamer's [configuration parameters](https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration) to get a cam to work. If so, please document the options you used here as well.
 
 # Tested and works
-* IP Camera (adding your external ip address and port into the stream url (e.g http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480) tested by [LocalSpice](https://github.com/LocalSpice)    
-* Creative Live Cam Optia AF on Raspberry Pi, tested by [daprice](https://github.com/daprice) (only seems to work at 10-30fps and may not work with certain USB hubs)
-* Creative Live! Cam Vista IM (VF0420) on BeagleBone Black, tested by [imrahil] (https://github.com/imrahil)
-* Digitech 720p (Jaycar QC3203) `./mjpg_streamer -i "./input_uvc.so -y -d /dev/video0 -f 30 -r 640x480" -o "./output_http.so -w ./www"` needed to disable webcamd and autorun script to get working. Tested by [Flirtle](https://github.com/Flirtle)
-* GEMBIRD (cheap chinese cam id via lsusb) `./mjpg_streamer -i "./input_uvc.so -f 15 -r 320x200 -y" -o "./output_http.so -w ./www"` change /scripts/webcamdaemon to `camera_usb_options="-r 640x480 -f 15"`
-and `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"`, tested by [Carsten3P](http://github.com/Carsten3P)
-* Hercules Twist webcam (on Raspberry Pi standard settings)[tested by nwalkner]
-* Logitech Quickcam E3500 on a Raspberry Pi, tested by [foosel](https://github.com/foosel)
-* Logitech Quickcam for Notebooks Pro (model V-UAR38) on a Raspberry Pi, tested by [OneEyeLeft]
-* Logitech Quickcam Pro 9000 on a Raspberry Pi, tested by [voxSchurman] (http://github.com/voxSchurman) & [jbarberillo] (http://github.com/jbarberillo) 
-  * default settings 640x480 pretty good.  First Video: http://youtu.be/32B-ezaCKe8
-* Logitech QuickCam Ultra Vision SE on a Raspberry Pi, tested by [fractalclockwork] (https://github.com/fractalclockwork)
-* Logitech Webcam C110 on a Raspberry Pi, tested by [rocket59](https://github.com/rocket59) using same start option as for the Playstation Eye: `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"`, thanks to [gluetolf] 
-* Logitech Webcam C160 on a Raspberry Pi, tested by [AndrewBCN] (https://github.com/AndrewBCN)
-* Logitech Webcam C170 on a Raspberry Pi, tested by [Joske447] (https://github.com/Joske447)
-Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"`
-* Logitech Webcam C210 on a Raspberry Pi, tested by [Wabba2] (https://github.com/Wabba2)
-* Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel)
-* Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner)
-* Logitech Webcam C500 on a Raspberry Pi, tested by [mattgolt](https://github.com/mattgolt)
-` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"`
-* Logitech Webcam C525 on a Raspberry Pi, tested by [R1p2u] (https://github.com/R1p2u)
-* Logitech Webcam C615 on a Raspberry Pi, tested by [gmit2](https://github.com/gmit2)
-` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"`
-* Logitech 1080p Webcam Pro C910 on a Raspberry Pi, tested by [alexncus] (https://github.com/alexncus)
-* Logitech 720p Webcam C209 on a Raspberry Pi, tested by [eovnu87435ds] (https://github.com/eovnu87435ds) works, but the camera cannot be focused. Focus stuck at ~ 300mm
-* Logitech Webcam C920 on a Raspberry Pi, tested by [ryanturner](http://github.com/ryanturner)
-* Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
-  * sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270
-* Microsoft LifeCam Cinema on CubieBoard2 1280x720 @ 10-15fps, tested by [chron0](https://github.com/chron0)
-  `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "output_http.so -p 8080"`
-* Microsoft Lifecam HD-3000, tested by Wade Hovind (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work) `./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "./output_http.so -p 8080"` tested by [neurohide] and restart the Rpi.
-* Microsoft Lifecam VX-3000 on a Raspberry Pi, tested by [cjmarzano](https://github.com/cjmarzano) @cjmarzano, please share your settings. VX-3000 does not work by default for me. [I-AM-EXFOLIATING] (https://github.com/I-AM-EXFOLIATING) (use `"$MJPEG_STREAMER_HOME/input_uvc.so -r VGA -f 10" -o "$MJPEG_STREAMER_HOME/output_http.so" &` to start)
-* Philips SPC300NC on Ubuntu 13.10 tested by [superzerg](https://github.com/gluetolf) (use `mjpg_streamer -i "/usr/local/lib/input_uvc.so -d /dev/video0 -r 352x288" -o "/usr/local/lib/output_http.so -w ./www"`)
-* PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` to start)
+
+
+| Camera | Command to Start | Testers | Notes |
+|--------|------------------|---------|-------|
+| IP Camera | | [LocalSpice](https://github.com/LocalSpice) | (adding your external ip address and port into the stream url (e.g http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480) |
+| Creative Live Cam Optia AF | | [daprice](https://github.com/daprice) | Tested on Raspberry Pi; only seems to work at 10-30fps and may not work with certain USB hubs |
+| Creative Live! Cam Vista IM (VF0420) | | [imrahil](https://github.com/imrahil) | Tested on BeagleBone Black |
+| Digitech 720p (Jaycar QC3203) | `./mjpg_streamer -i "./input_uvc.so -y -d /dev/video0 -f 30 -r 640x480" -o "./output_http.so -w ./www"` | [Flirtle](https://github.com/Flirtle) | needed to disable webcamd and autorun script to get working. |
+ GEMBIRD (cheap chinese cam id via lsusb) | `./mjpg_streamer -i "./input_uvc.so -f 15 -r 320x200 -y" -o "./output_http.so -w ./www"` | [Carsten3P](http://github.com/Carsten3P) | change /scripts/webcamdaemon to `camera_usb_options="-r 640x480 -f 15"` and `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"`|
+| Hercules Twist webcam | | nwalkner | Tested on Raspberry Pi standard settings |
+| Logitech Quickcam E3500 | | [foosel](https://github.com/foosel) | Tested on Raspberry Pi |
+| Logitech Quickcam for Notebooks Pro (model V-UAR38) | | OneEyeLeft | Tested on Raspberry Pi |
+| Logitech Quickcam Pro 9000 on a Raspberry Pi | | [voxSchurman](http://github.com/voxSchurman) & [jbarberillo](http://github.com/jbarberillo) | default settings 640x480 pretty good.  First Video: http://youtu.be/32B-ezaCKe8 |
+| Logitech QuickCam Ultra Vision SE | | [fractalclockwork] (https://github.com/fractalclockwork) | Tested on Raspberry Pi |
+| Logitech Webcam C110 on a Raspberry Pi | `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` | [rocket59](https://github.com/rocket59) | Using same start option as for the Playstation Eye: , thanks to [gluetolf] |
+| Logitech Webcam C160 | | [AndrewBCN] (https://github.com/AndrewBCN) | Tested on Raspberry Pi |
+| Logitech Webcam C170 | | [Joske447] (https://github.com/Joske447) | Tested on Raspberry Pi | Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"` |
+| Logitech Webcam C210 | | [Wabba2] (https://github.com/Wabba2) |
+| Logitech Webcam C270 | | [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel) | Tested on Raspberry Pi
+| Logitech Webcam C310 | | [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner) | Tested on Raspberry Pi |
+| Logitech Webcam C500 | ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"` | [mattgolt](https://github.com/mattgolt) | Tested on Raspberry Pi |
+| Logitech Webcam C525 | | [R1p2u] (https://github.com/R1p2u) | Tested on Raspberry Pi | 
+| Logitech Webcam C615 | ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"` | [gmit2](https://github.com/gmit2) | Tested on Raspberry Pi |
+| Logitech 1080p Webcam Pro C910 | | [alexncus] (https://github.com/alexncus) | Tested on Raspberry Pi |
+| Logitech 720p Webcam C209 on a Raspberry Pi | | [eovnu87435ds] (https://github.com/eovnu87435ds) | Tested on Raspberry Pi; works, but the camera cannot be focused. Focus stuck at ~ 300mm |
+| Logitech Webcam C920 | | [ryanturner](http://github.com/ryanturner) | Tested on Raspberry Pi |
+| Microsoft Lifecam Cinema | | [foosel](https://github.com/foosel) | sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270 |
+| Microsoft LifeCam Cinema | `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "output_http.so -p 8080"` | [chron0](https://github.com/chron0) | Tested on CubieBoard2 1280x720 @ 10-15fps |
+| Microsoft Lifecam HD-3000 | `./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "./output_http.so -p 8080"` | Wade Hovind | (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work)  tested by [neurohide] and restart the Rpi.
+| Microsoft Lifecam VX-3000 | `"$MJPEG_STREAMER_HOME/input_uvc.so -r VGA -f 10" -o "$MJPEG_STREAMER_HOME/output_http.so" &` | [cjmarzano](https://github.com/cjmarzano) | | @cjmarzano, please share your settings. VX-3000 does not work by default for me. [I-AM-EXFOLIATING] (https://github.com/I-AM-EXFOLIATING) (use  to start) |
+| Philips SPC300NC on Ubuntu 13.10 | `mjpg_streamer -i "/usr/local/lib/input_uvc.so -d /dev/video0 -r 352x288" -o "/usr/local/lib/output_http.so -w ./www"` | [superzerg](https://github.com/gluetolf) |
+| PlayStation Eye | `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` | [gluetolf](https://github.com/gluetolf) | Tested on Raspberry Pi; See talk below | 
+| Rocketfish 720p HD | | [jwygralak67](https://github.com/jwygralak67) | Tested on Raspberry Pi with Occidentalis (only tested at 640x480 resolution, so far) |
+| Gigaware - 25-496 (1.3MP) |  `./mjpg_streamer -i "./input_uvc.so -y -r 640x480 -f 10" -o "./output_http.so -w www"` | [engunneer](https://github.com/engunneer) |
+| Hama PC-Webcam "AC-150" on Raspberry Pi | `./mjpg_streamer -o output_http.so -w ./www -i input_uvc.so -y -r 640x480 -f 10` | [StefanBurger](https://github.com/StefanBurger) |
+| Trust Spotlight | | | Tested on Octopi (octopi.txt: camera_usb_options="-r 640x480 -f 1 -y") |
+| Trust Trino 720P | | [LangBalthazar] (https://github.com/LangBalthazar) | Tested on OctoPi; standard settings/no change) |
+| Xbox360 Vision Camera | | | Tested on OctoPi; (Standard settings/no changes needed) |
+| Raspberry Pi Camera | | | Tested on OctoPi |
+
+## Unbranded Webcams
+* Inexpensive (can be found for <$5) Made in China webcam (USB device 1e4e:0110 Cubeternet), marked "zoom f=3.85mm Megapixel" around the lens, use same parameters as Hama PC-Webcam above to start.
+  * Try omitting the framerate parameter `-f ...` if USB device 1e4e:0110 doesn't seem to work with these settings - [tkoester](https://github.com/tkoester)
+
+* Inexpensive webcam with a clamp and 6 LED lights around the lens (recognized as Z-Star Microelectronics Corp. ZC0301 Webcam by `lsusb`), works. Simply add the line `camera_usb_options="-r 640x480 -f 30"` to `/boot/octopi.txt`
+* The Raspberry Pi Camera 
+
+## Playstation Eye
 * NOTE: (Added by OCybress)for the PlayStation Eye you may need to run a few commands to get it running.
 `sudo -s`
 `rpi-update`
 `reboot`
 * NOTE:  (Added by triestelaporte) - For PS3 Playstation Eye I used camera_usb_options="-y -q 75 -f 1", nothing else seemed to work.  The -y made the big difference.
-* Rocketfish 720p HD on Raspberry Pi with Occidentalis, tested by [jwygralak67](https://github.com/jwygralak67) (only tested at 640x480 resolution, so far)
-* Gigaware - 25-496 (1.3MP) on a Rasberry Pi, tested by [engunneer](https://github.com/engunneer) (use `./mjpg_streamer -i "./input_uvc.so -y -r 640x480 -f 10" -o "./output_http.so -w www"` to start)
-* Hama PC-Webcam "AC-150" on Raspberry Pi, tested by [StefanBurger](https://github.com/StefanBurger) (use `./mjpg_streamer -o output_http.so -w ./www -i input_uvc.so -y -r 640x480 -f 10` to start)
-* Trust Spotlight on PI with OctoPi image (octopi.txt: camera_usb_options="-r 640x480 -f 1 -y")
-* Trust Trino 720P on PI with OctoPi image, tested by [LangBalthazar] (https://github.com/LangBalthazar) (standard settings/no change)
-* Xbox360 Vision Camera on PI with OctoPi image (Standard settings/no changes needed)
-* Inexpensive (can be found for <$5) Made in China webcam (USB device 1e4e:0110 Cubeternet), marked "zoom f=3.85mm Megapixel" around the lens, use same parameters as Hama PC-Webcam above to start.
-  * Try omitting the framerate parameter `-f ...` if USB device 1e4e:0110 doesn't seem to work with these settings - [tkoester](https://github.com/tkoester)
-* Inexpensive webcam with a clamp and 6 LED lights around the lens (recognized as Z-Star Microelectronics Corp. ZC0301 Webcam by `lsusb`), works. Simply add the line `camera_usb_options="-r 640x480 -f 30"` to `/boot/octopi.txt`
-* The Raspberry Pi Camera works right out of the box with [Octopi] (https://github.com/guysoft/OctoPi).
 
 # Troubleshooting
 * Use input_testpicture if you can't get the streamer to run with your webcam. If you are able to get two alternating jpg frames with the following arguments then the output is working correctly and your input_uvc settings may be incorrect.

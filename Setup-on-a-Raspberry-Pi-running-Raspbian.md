@@ -91,6 +91,7 @@ If you also want webcam and timelapse support, you'll need to download and compi
     sudo apt-get install subversion libjpeg8-dev imagemagick libav-tools cmake
     git clone https://github.com/jacksonliam/mjpg-streamer.git
     cd mjpg-streamer/mjpg-streamer-experimental
+    export LD_LIBRARY_PATH=.
     make
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server using:

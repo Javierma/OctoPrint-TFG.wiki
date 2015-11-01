@@ -155,9 +155,9 @@ Automatic start up
 
 Copy the script files to their respective folders and make the init script executable:
 
-    sudo cp scripts/octoprint.init /etc/init.d/octoprint
+    sudo cp ~/OctoPrint/scripts/octoprint.init /etc/init.d/octoprint
     sudo chmod +x /etc/init.d/octoprint
-    sudo cp scripts/octoprint.default /etc/default/octoprint
+    sudo cp ~/OctoPrint/scripts/octoprint.default /etc/default/octoprint
 
 Make sure to adjust the paths to your `octoprint` binary accordingly. If you set it up in a virtualenv as described above make sure your `/etc/default/octoprint` is modified like this:
 

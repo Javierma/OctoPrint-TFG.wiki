@@ -4,15 +4,30 @@ It allows slicing of STL files uploaded to OctoPrint directly via the [CuraEngin
 
 ----
 
-**Note**: The current development version of CuraEngine has changed its calling parameters in such a way that the current implementation of the Cura plugin is not compatible to it. Until the plugin can be updated to be compatible to these changes, please use only CuraEngine versions up to and including 15.04 (or the ``legacy`` branch in the CuraEngine repository).
+**Note**: The current development version of CuraEngine has changed its calling parameters in such a way that the current implementation of the Cura plugin is not compatible to it. Since also the profile format changed, a new plugin will be provided once the new version of Cura and CuraEngine becomes stable (it is still considered Beta at the time of writing this and the interface is still changing). Until this becomes available please use only CuraEngine versions up to and including 15.04 (or the ``legacy`` branch in the CuraEngine repository).
 
 ----
 
-The plugin offers a settings module that allows configuring the path to the CuraEngine executable to use, as well as importing and managing slicing profiles to be used. Please note that the Cura Plugin will use the printer parameters you configured within OctoPrint (meaning bed size and extruder count and offsets) for slicing.
+The plugin offers a settings module that allows configuring the path to the CuraEngine executable to use, as well as importing and managing Cura slicing profiles to be used (`.ini` files as can be exported from Cura up to and including version 15.04). Please note that the Cura Plugin will use the printer parameters you configured within OctoPrint (meaning bed size and extruder count and offsets) for slicing, not those included within the profile.
 
 ![Cura plugin settings dialog](http://i.imgur.com/yjTpav4l.png)
 
 ![Importing an existing Cura profile](http://i.imgur.com/MIBZmQDl.png)
+
+# Initial setup
+
+Before OctoPrint allows you to slice uploaded STL files through the Cura plugin you need to make sure some initial setup has been done:
+
+  1. Configure the full path to your copy of the `CuraEngine` binary.
+    
+     This needs to be the absolute path to the actual `CuraEngine` binary, version up to and including 15.04. Make sure the binary is executable. Please see [below for more information](#installing_curaengine).
+
+     **Note: If you are running OctoPi >= 0.12 then this has already been taken care of for you.**
+  2. Import at least one Cura slicing profile to use.
+
+     Please be aware that the profile import accepts **only Cura `.ini` profiles from versions up to 15.04**. Neither the `.json` profile format from Cura versions starting with 15.06 is supported, nor are the custom Cura profile formats that third party tools like e.g. Repetier create.
+
+These steps can be performed in the settings dialog of the plugin within OctoPrint. 
 
 # Installing CuraEngine
 
@@ -45,13 +60,20 @@ After this has completed, you'll find your shiny new build of CuraEngine in the 
 
 ----
 
-# Configuring the plugin
+# Configuration options
 
-The Cura plugin needs to be configured with the full path to your copy of the CuraEngine executable that it's supposed to use. You can do this either via the Cura plugin settings dialog or by manually configuring the path to the executable via ``config.yaml``, example:
+``` yaml
+plugins:
+  cura:
+    # path to the CuraEngine <= 15.04 binary to use
+    cura_engine: /path/to/CuraEngine
 
-    plugins:
-      cura:
-        cura_engine: /path/to/CuraEngine
+    # whether to log the slicing output to plugin_cura_engine.log
+    debug_logging: false
+
+    # identifier of the default profile to use for slicing
+    default_profile: some_profile
+```
 
 # Source code
 

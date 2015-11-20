@@ -1,3 +1,7 @@
+**Note**: This guide still suggests to install OctoPrint globally instead of into a virtual environment. Anyone currently being able to test on a BBB and being able to document how to do it properly: Please update this page correspondingly, it's a wiki!
+
+----
+
 **Important:** This guide expects you to have a basic grasp of the Linux command line. In order to follow it you'll need to know
 
   * how to issue commands on the shell,
@@ -26,39 +30,41 @@ First things first: If you haven't already, please create a user account for run
 
 Then login as that user.
 
-For the basic package you'll need Python 2.7 (should be installed by default), pip and a couple of dependencies listed in `requirements-bbb.txt`:  
+For the basic package you'll need Python 2.7 (should be installed by default), pip and a couple of dependencies:  
 
     cd ~
     su
+    ntpdate -b -s -u pool.ntp.org
     opkg update
     opkg install python python-modules python-pyserial python-numpy python-setuptools python-misc python-pip git
     exit
-    git config --global http.sslverify false (The version of git with Ångström doesn't properly handle ssl auth with github so we turn it off.)
     git clone http://github.com/foosel/OctoPrint
     cd OctoPrint
     su
     pip install .
     exit
 
-Note: If "pip install ." gives an error regarding SSL, e.g. 
+----
+
+**Note**: Without the `ntpdate` line in the above steps, `git` or `pip` might give an error regarding SSL, e.g. 
+
 ```
 Could not fetch URL https://pypi.python.org/simple/flask/: There was a problem confirming the ssl certificate:
 <urlopen error [Errno 1] _ssl.c:504: error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate
 verify failed>)
 ```
-It's because your bbb thinks it's 2000. Running ntpdate is a temporary fix for this. It will reset again when the BB restarts. 
-```   
-su
-ntpdate -b -s -u pool.ntp.org
-exit
-```
-A a more permanent solution that will sync the time when an internet connection is available:
+
+caused by your BBB thinking it's 2000. Running `ntpdate` is a temporary fix for this. It will reset again when the BB restarts. A more permanent solution that will sync the time when an internet connection is available:
+
 ```   
 su
 opkg update ; opkg --force-reinstall install connman-angstrom-settings
 exit
 ```
+
 Here you can find another [permanent solution](http://derekmolloy.ie/automatically-setting-the-beaglebone-black-time-using-ntp/) that uses NTP to sync the clock periodically. This also protects against bug clock skews due to a bug in the AM335x processor silicon.
+
+----
 
 You may need to add the pi user to the dialout group and tty so that the user can access the serial ports:
 

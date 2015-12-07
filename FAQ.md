@@ -370,7 +370,7 @@ You probably are running OctoPrint on a setup you upgraded from an older version
 
 I can't ship this update configuration with OctoPrint's bundled Software Update plugin since there's no configuration that will work for everyone. People who installed OctoPrint themselves from source and did it differently than instructed would get a broken configuration if I shipped the OctoPi specific one.
 
-If you already have setup everything and are running into an issue where you can't upgrade OctoPrint version 1.2.7, [please see the next item](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why).
+If you already have setup everything and are running into an issue where you can't upgrade OctoPrint version 1.2.7, [please see the next item](#im-running-127-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-im-still-on-127-after-restart).
 
 ### I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!
 

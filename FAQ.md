@@ -42,6 +42,7 @@
     * [Changes in OctoPrint are not reflected on the UI](#changes-in-octoprint-are-not-reflected-on-the-ui)
     * [Upon startup I get an error about http1connection missing](#upon-startup-i-get-an-error-about-http1connection-missing)
     * [OctoPrint tells me I have an update available but I can't apply it](#octoprint-tells-me-i-have-an-update-available-but-i-cant-apply-it)
+    * [I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!](#im-running-127-i-tried-to-update-to-a-newer-version-via-the-software-update-plugin-but-im-still-on-127-after-restart)
 
   * **OctoPi**
 
@@ -368,6 +369,14 @@ I'll look into somehow making a safe clean up part of the setup script.
 You probably are running OctoPrint on a setup you upgraded from an older version and simply [haven't yet set it up to be able to update itself](https://github.com/foosel/OctoPrint/wiki/Plugin:-Software-Update#making-octoprint-updateable-on-existing-installations).
 
 I can't ship this update configuration with OctoPrint's bundled Software Update plugin since there's no configuration that will work for everyone. People who installed OctoPrint themselves from source and did it differently than instructed would get a broken configuration if I shipped the OctoPi specific one.
+
+If you already have setup everything and are running into an issue where you can't upgrade OctoPrint version 1.2.7, [please see the next item](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why).
+
+### I'm running 1.2.7, I tried to update to a newer version via the software update plugin but I'm still on 1.2.7 after restart!
+
+There is a bug in 1.2.7 that prevents updating OctoPrint. It still detects that there's a new version available but upon trying to apply it all you get is a "update successful" message without anything actually happening. This bug is fixed in version 1.2.8 of OctoPrint and a plugin is provided for people running 1.2.7 that monkey patches the fix into 1.2.7 as well so an update via the software update plugin is possible.
+
+Please see [the release notes of 1.2.8](https://github.com/foosel/OctoPrint/releases/tag/1.2.8) and specifically the section "A bug in 1.2.7 prevents directly updating to 1.2.8, here's what to do" for how to proceed.
 
 ----
 

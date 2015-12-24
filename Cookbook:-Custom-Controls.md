@@ -169,4 +169,33 @@ There are three parametric commands here. The first is for updating the XYZ max 
 ```
 These controls were written for a delta printer using Repetier firmware on a rambo board. Please keep that in mind if you use them.
 
+## Filament Change
+
+Establishes a section to swap out filament easily.
+
+- name: Filament Change
+  type: section
+  children:
+  - name: Filament Out
+    type: command
+    commands:
+    - G91
+    - G1 E-600 F600
+    - G90
+  - name: Filament In
+    type: command
+    commands:
+    - G91
+    - G1 E550 F600
+    - G90
+  - name: Finish Load
+    type: command
+    commands:
+    - G91
+    - G1 E50 F300
+    - G90
+    - G92 E0
+
+Details: G1 Ennn is dependent on how long your path from extruder to hotend is in mm. Fnnn is feedrate for the extruder, which is in mm/min. It's handy to have this value be a higher number than you normally use for the Extrude/Retract buttons in OctoPrint to expedite filament swap. The Finish Load button is intended to allow for manipulation of a long bowden tube at the very end where the filament may jam up if not positioned accurately, and I'm not sure the G92 E0 is strictly necessary but I've found it helpful for doing other tweaks with the extrude/retract function in the terminal. You can easily do away with the whole Finish Load section if you're confident that your filament is not prone to jamming at the juncture of whatever feed tube you may have installed. Add "layout: horizontal" without the quotes below Filament Change to modify the menu appearance. Happy tweaking and printing!
+
 Source: [Configuration-Page](https://github.com/foosel/OctoPrint/wiki/Configuration) of this Wiki

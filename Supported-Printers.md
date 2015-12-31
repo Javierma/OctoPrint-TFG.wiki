@@ -19,8 +19,9 @@ Tested and works
   * tested by [KenKnapp](https://github.com/KenKnapp), Debian unstable accessing a RUMBA running Marlin v1.0 with baudrate of 115200.
   * tested by [xoan](https://github.com/xoan), Arch Linux accesing a Gen7 v1.5 running Teacup Firmware with baudrate of 115200
   * tested by [bambinz](https://github.com/bambinz), Raspberry pi under Raspian, Marlin Firmware with baudrate of 115200
-  * tested by [rhbourbonnais](https://github.com/rhbourbonnais), Raspberry pi, Marlin Firmware with baudrate of 250000.
+  * tested by [rhbourbonnais](https://github.com/rhbourbonnais), Raspberry pi, Marlin Firmware with baudrate of 250000
   * tested by [koldoartola](https://github.com/koldoartola), Raspberry Pi under Octopi (2014-01-07-wheezy-octopi-0.8.0), Marlin Firmware with baudrate of 115200.
+  * tested by [sanchosk](https://github.com/sanchosk), Nexx WT3020 under OpenWRT, Marlin Firmware with baudrate of 115200.
 * RepRapBCN 3d+
   * tested by [jbarberillo](https://github.com/jbarberillo), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * RepRapPro Huxley

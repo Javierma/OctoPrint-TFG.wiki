@@ -59,6 +59,7 @@ There are **further plugins** available that are not yet registered with the plu
 * [MatterSlicer](https://github.com/dattas/OctoPrint-MatterSlice): Allows slicing uploaded STL files via MatterSlicer
 * [AtCommands](https://github.com/dattas/OctoPrint-Atcommands): Allows @ commands to be read from gcode files. (Does not seem to be working with current versions of Octoprint - https://github.com/dattas/OctoPrint-Atcommands/issues/1).
 * [Filetab](https://gist.github.com/foosel/86157172899666cc0658): Moves the "Files" component from the sidebar to the tab area (needs some manual fumbling around since it's mostly provided as a proof of concept, README is included)
+* [Illuminatrix](https://github.com/docdawning/Illuminatrix): Grants Octoprint ability to control a printer lighting system, driven in response to print events.
 
 Additionally, OctoPrint **bundles** the following plugins:
 

@@ -23,7 +23,7 @@ Tested and works
   * tested by [koldoartola](https://github.com/koldoartola), Raspberry Pi under Octopi (2014-01-07-wheezy-octopi-0.8.0), Marlin Firmware with baudrate of 115200.
   * tested by [sanchosk](https://github.com/sanchosk), Nexx WT3020 under OpenWRT, Marlin Firmware with baudrate of 115200.
 * RepRap Micro delta 
-  * tested by [olivieretienne](https://github.com/olivieretienne) with on a raspberry pi model B
+  * tested by [olivier](https://github.com/olivieretienne) with on a raspberry pi model B
 * RepRapBCN 3d+
   * tested by [jbarberillo](https://github.com/jbarberillo), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * RepRapPro Huxley

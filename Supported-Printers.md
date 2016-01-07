@@ -145,6 +145,9 @@ Tested and works
 * [Renkforce RF1000] (http://www.conrad.de/ce/de/product/1007507/3D-Drucker-Bausatz-Renkforce-RF1000-Single-Extruder)
    *  tested by [r0oland](https://github.com/r0oland) with Octopi @250000 baudrate running on Model B+ and using Chrome
 
+* [Tinkerine Ditto Pro] (http://store.tinkerine.com/products/ditto-pro)
+   *  tested by [manticorp](https://github.com/manticorp) with all standard settings on a Raspberry Pi 2 Model B+ using Chrome
+
 Needs a plugin to work
 ----------------------
 
@@ -156,6 +159,7 @@ Tested and definitely do not work
 * Tinkerine [Ditto+](http://www.tinkerine.com/store/3d-printers/ditto-plus/)
   * Octopi cannot connect over usb out of the box.
   * Should probably work just fine though by [configuring an additional port pattern](https://github.com/foosel/OctoPrint/wiki/Configuration#serial) `/dev/cu.usbmodem*` like described [here](http://www.tinkerine.com/forum/?page_id=5/pronterface/using-pronterface-for-ditto#p109), can anyone confirm this (@rillian?)
+  * Tested with Tinkerine Ditto Pro - works fine out of the box, no extra configuration needed.
 * Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
 * Makerbot
   * Makerbot Gen 5: proprietary protocol, nothing to be done, please complain to Makerbot

@@ -54,7 +54,9 @@ nano ~/SmoothieUpload.sh
 
 Then insert the text in #4 as mentioned above ^.
 
-When you config.yaml file... make the destination: home/pi/SmoothieUpload.sh
+Then execute with chmod +x ~/SmoothieUpload.sh
+
+When you config.yaml file... make the command: /home/pi/SmoothieUpload.sh
 
 # Risky Method
 This is the method I originally used, which mounts the SD card automatically and uploads files directly to it by using it as OctoPrint's uploads folder. Slightly faster, and eliminates a button click, but it has two downsides. First, it means your server and your microcontroller both have access to the card at the same time, which could be dangerous (don't edit files while you're printing!), and second, it makes Octoprint a bit sluggish.

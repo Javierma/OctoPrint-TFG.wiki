@@ -32,7 +32,7 @@ Then save file ^X, Y (for yes), and then click enter to save under the name.
 ```bash
 chmod +x ~/Scripts/SmoothieUpload.sh
 ```
-5. Add the following to your config.yaml file.
+5. Add the following to your config.yaml file by typing: sudo nano ~/.octoprint/config.yaml
 ```yaml
 system:
   actions:

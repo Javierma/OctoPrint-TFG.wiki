@@ -25,6 +25,9 @@ cp /home/pi/.octoprint/uploads/*.g* /media/Smoothie
 sudo sync
 sudo umount /media/Smoothie
 ```
+
+Then save file ^X, Y (for yes), and then click enter to save under the name.
+
 5. Make the file executable.
 ```bash
 chmod +x ~/Scripts/SmoothieUpload.sh
@@ -43,6 +46,15 @@ system:
 8. Once the file or files are uploaded, press System -> Copy to SD.
 9. You will be notified when the upload is complete. This usually takes a minute or two for large (>10Mb) files.
 10. Refresh SD files, and you're ready to print! I recommend you delete the locally-stored copies of the files so later on you don't continually re-upload them.
+
+
+If you get an error when you try to save that says "No such file exists", save the SmoothieUpload.sh to home/pi by typing
+
+nano ~/SmoothieUpload.sh
+
+Then insert the text in #4 as mentioned above ^.
+
+When you config.yaml file... make the destination: home/pi/SmoothieUpload.sh
 
 # Risky Method
 This is the method I originally used, which mounts the SD card automatically and uploads files directly to it by using it as OctoPrint's uploads folder. Slightly faster, and eliminates a button click, but it has two downsides. First, it means your server and your microcontroller both have access to the card at the same time, which could be dangerous (don't edit files while you're printing!), and second, it makes Octoprint a bit sluggish.

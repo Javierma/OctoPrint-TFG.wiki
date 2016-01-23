@@ -48,7 +48,7 @@ system:
 10. Refresh SD files, and you're ready to print! I recommend you delete the locally-stored copies of the files so later on you don't continually re-upload them.
 
 
-If you get an error when you try to save that says "No such file exists", save the SmoothieUpload.sh to home/pi by typing
+If you get an error when you try to save that says "No such file exists", save the SmoothieUpload.sh to home/pi by typing:
 
 nano ~/SmoothieUpload.sh
 

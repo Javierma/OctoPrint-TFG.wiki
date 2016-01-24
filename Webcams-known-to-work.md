@@ -46,6 +46,8 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Trust Trino 720P | | [LangBalthazar] (https://github.com/LangBalthazar) | Tested on OctoPi; standard settings/no change) |
 | Xbox360 Vision Camera | | | Tested on OctoPi; (Standard settings/no changes needed) |
 | Raspberry Pi Camera | | | Tested on OctoPi |
+| LG AN-VC500 (043e:3012) | | [tapiau] (https://github.com/tapiau) | OctoPi, standard settings
+
 
 ## Unbranded Webcams
 * Inexpensive (can be found for <$5) Made in China webcam (USB device 1e4e:0110 Cubeternet), marked "zoom f=3.85mm Megapixel" around the lens, use same parameters as Hama PC-Webcam above to start.

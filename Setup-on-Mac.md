@@ -31,7 +31,7 @@ Download here: [OctoPrint Mac app](https://www.dropbox.com/s/5fislp419q702ug/Oct
 
 1. Start Mac terminal and navigate to the OctoPrint folder (where run file is located)
 
-2. Type the following `/usr/bin/python run.py` - This will start the OctoPrint server
+2. Type the following `/usr/bin/python run` - This will start the OctoPrint server
 
 3. Remember you can add args to the command for example: `/usr/bin/python run.py --host=127.0.0.1 --port=8080`
 

@@ -1,5 +1,11 @@
 # OctoPrint for Mac
 
+----
+
+**WARNING**: These installation instructions are not up to date with the current version of OctoPrint and its recommended way of installation. It needs an update desperately. If you run OctoPrint on a Mac and can provide updated instructions that ideally make use of a virtual environment, feel free to edit this page - it's a wiki after all.
+
+----
+
 ## Install OctoPrint
 
 1. Install brew with the following command: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` - This may also install Apple Command line Dev tools if they are not installed already

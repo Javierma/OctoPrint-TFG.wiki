@@ -46,11 +46,19 @@ Cut **one** of the two wires coming from your printers power supply. Bare the re
 In our case we only need "gpio -g mode xx out/in". For example (in your config.yaml):
 
     system:
-     actions:
+      actions:
       - action: printer off
-       command: gpio mode 7 in
-       confirm: You are about to turn off the printer.
-       name: Turn off printer
+        command: gpio mode 7 in
+        confirm: You are about to turn off the printer.
+        name: Turn off printer
+
+----
+
+**Hint:** You can also copy/paste the following string into the [YamlPatcher Plugin](http://plugins.octoprint.org/plugins/yamlpatcher/) for the same effect ([Screenshot for comparison](http://i.imgur.com/FsDsvMM.png)):
+
+    [["append", "system.actions", {"action": "printer off", "command": "gpio mode 7 in", "name": "Turn off printer", "confirm": "You are about to turn off the printer."}]]
+
+----
 
 ## Alternative solution
 
@@ -75,13 +83,23 @@ Where "18" is the GPIO pin you're using.
 
 Next, add to ~/.octoprint/config.yaml, in the system>actions section:
 
-    - action: printer on
-      command: gpio -g write 18 1
-      name: Turn on the printer
-    - action: printer off
-      command: gpio -g write 18 0
-      confirm: You are about to turn off the printer.
-      name: Turn off the printer
+    system:
+      actions:
+      - action: printer on
+        command: gpio -g write 18 1
+        name: Turn on the printer
+      - action: printer off
+        command: gpio -g write 18 0
+        confirm: You are about to turn off the printer.
+        name: Turn off the printer
+
+----
+
+**Hint:** You can also copy/paste the following string into the [YamlPatcher Plugin](http://plugins.octoprint.org/plugins/yamlpatcher/) for the same effect ([Screenshot for comparison](http://i.imgur.com/dt2Aib3.png)):
+
+    [["append", "system.actions", {"action": "printer on", "command": "gpio -g write 18 1", "name": "Turn on the printer"}], ["append", "system.actions", {"action": "printer off", "command": "gpio -g write 8 0", "name": "Turn off the printer", "confirm": "You are about to turn off the printer."}]]
+
+----
 
 Next, restart your Raspberry Pi. You should now have two options in the System menu. Test them by clicking the options - the relay should turn on and off, and the LED on the Grove Relay Board will light up. Once you have confirmed the relay is working as intended, you can connect the power supply. 
 

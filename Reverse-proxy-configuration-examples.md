@@ -122,7 +122,7 @@ If you want to serve OctoPrint on a different base URL than `/` (e.g. `/octoprin
         proxy_set_header X-Script-Name /octoprint;
     }
     
-    location /octoprint/sockjs/ {
+    location /octoprint/sockjs {
         proxy_pass http://octoprint/sockjs; # NO trailing slash here!
         proxy_http_version 1.1;
         proxy_redirect off;

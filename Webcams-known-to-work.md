@@ -42,6 +42,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Rocketfish 720p HD | | [jwygralak67](https://github.com/jwygralak67) | Tested on Raspberry Pi with Occidentalis (only tested at 640x480 resolution, so far) |
 | Gigaware - 25-496 (1.3MP) |  `./mjpg_streamer -i "./input_uvc.so -y -r 640x480 -f 10" -o "./output_http.so -w www"` | [engunneer](https://github.com/engunneer) |
 | Hama PC-Webcam "AC-150" on Raspberry Pi | `./mjpg_streamer -o output_http.so -w ./www -i input_uvc.so -y -r 640x480 -f 10` | [StefanBurger](https://github.com/StefanBurger) |
+| General Endoscope | `./mjpg_streamer -r 640x480 -y -n` | [(Johnny Lindén) http://www.ebay.com/itm/311441548429?_trksid=p2057872.m2749.l2649&var=610494544452&ssPageName=STRK%3AMEBIDX%3AIT| |
 | Sweex WC066 | | [Stefan73] (https://github.com/Stefan73) | Tested on Octopi (octopi.txt: camera_usb_options="-r 800x600 -f 15") |
 | Trust Spotlight | | | Tested on Octopi (octopi.txt: camera_usb_options="-r 640x480 -f 1 -y") |
 | Trust Trino 720P | | [LangBalthazar] (https://github.com/LangBalthazar) | Tested on OctoPi; standard settings/no change) |

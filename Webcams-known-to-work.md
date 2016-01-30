@@ -25,7 +25,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Logitech Webcam C170 | | [Joske447] (https://github.com/Joske447) | Tested on Raspberry Pi | Add to /boot/octopi.txt: `camera_usb_options="-r 1024x760 -f 30"` |
 | Logitech Webcam C210 | | [Wabba2] (https://github.com/Wabba2) |
 | Logitech Webcam C270 | | [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel) | Tested on Raspberry Pi
-| Logitech Webcam C310 | | [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner) | Tested on Raspberry Pi |
+| Logitech Webcam C310 | | [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner). | Tested on Raspberry Pi | confirmed by [quixotic120](https://github.com/quixotic120) on raspberry pi zero with default octopi settings (~15% cpu with no print but camera on and octoprint running) as well as 1280x720 25fps (~35% cpu same, ~50% if you bump it to 30fps)
 | Logitech Webcam C500 | ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"` | [mattgolt](https://github.com/mattgolt) | Tested on Raspberry Pi |
 | Logitech Webcam C525 | | [R1p2u] (https://github.com/R1p2u) | Tested on Raspberry Pi | 
 | Logitech Webcam C615 | ` ./mjpg_streamer -b -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 320x240 -f 30" -o "/usr/lib/output_http.so -p 8080 -w /tmp"` | [gmit2](https://github.com/gmit2) | Tested on Raspberry Pi |

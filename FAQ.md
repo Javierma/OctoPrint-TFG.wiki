@@ -404,7 +404,7 @@ In order to fix your permissions, please do the following (yes, here `sudo` is u
 
     sudo chown -R pi.pi ~/oprint ~/OctoPrint
     
-**DO NOT EDIT BELOW INSTRUCTIONS TO CONTAIN SUDO!**
+**DO NOT EDIT BELOW INSTRUCTIONS TO CONTAIN SUDO FOR ANYTHING BUT THE SERVER RESTART!**
 
 ----
 
@@ -437,7 +437,7 @@ In order to fix your permissions, please do the following (yes, here `sudo` is u
 
     sudo chown -R pi.pi ~/oprint ~/OctoPrint
     
-**DO NOT EDIT BELOW INSTRUCTIONS TO CONTAIN SUDO!**
+**DO NOT EDIT BELOW INSTRUCTIONS TO CONTAIN SUDO FOR ANYTHING BUT THE SERVER RESTART!**
 
 ----
 
@@ -469,6 +469,10 @@ If you get a permission error, you broke your file system permissions by using `
     sudo chown -R pi.pi ~/oprint ~/OctoPrint
 
 After that, the update/branch switch instructions from above should a) work without permission errors and b) also get you a properly setup OctoPrint install.
+
+### I cannot install plugins, I get something about permissions
+
+[See above](#i-cannot-updateswitch-branches-i-get-something-about-permissions).
 
 ### Why does OctoPi not load the WLAN?
 

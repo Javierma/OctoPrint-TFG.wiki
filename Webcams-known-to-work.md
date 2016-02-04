@@ -36,9 +36,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Microsoft LifeCam Cinema | `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "output_http.so -p 8080"` | [chron0](https://github.com/chron0) | Tested on CubieBoard2 1280x720 @ 10-15fps |
 | Microsoft Lifecam HD-3000 | `./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "./output_http.so -p 8080"` | Wade Hovind | (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work)  tested by [neurohide] and restart the Rpi.
 | Microsoft Lifecam VX-3000 | `"$MJPEG_STREAMER_HOME/input_uvc.so -r VGA -f 10" -o "$MJPEG_STREAMER_HOME/output_http.so" &` | [cjmarzano](https://github.com/cjmarzano) | | @cjmarzano, please share your settings. VX-3000 does not work by default for me. [I-AM-EXFOLIATING] (https://github.com/I-AM-EXFOLIATING) (use  to start) |
-
-| Microsoft Lifecam VX-5000 | | `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 640x480 " -o "output_http.so -p 8080"` |  | Tested on RasPi2 - Needed to remove -f parameter to get it working. |
-
+| Microsoft Lifecam VX-5000 | | `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 640x480 " -o "output_http.so -p 8080"` || Tested on RasPi2 - Needed to remove -f parameter to get it working. |
 | Mobius ActionCam 0603:1002| | [gweber] (https://github.com/gweber) | Just add the USB ID in /boot/octopi.txt additional_brokenfps_usb_devices=("046d:082b" "0603:1002"), and remove -f in camera_usb_options="-r 640x480 " |
 | Philips SPC300NC on Ubuntu 13.10 | `mjpg_streamer -i "/usr/local/lib/input_uvc.so -d /dev/video0 -r 352x288" -o "/usr/local/lib/output_http.so -w ./www"` | [superzerg](https://github.com/gluetolf) |
 | PlayStation Eye | `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` | [gluetolf](https://github.com/gluetolf) | Tested on Raspberry Pi; See talk below | 

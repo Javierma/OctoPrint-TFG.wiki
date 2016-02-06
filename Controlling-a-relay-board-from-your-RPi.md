@@ -37,7 +37,7 @@ The 6-pin-header is to be connected as follows:
 
 Cut **one** of the two wires coming from your printers power supply. Bare the resulting ends a little, twist, solder and screw into the designated relay (look this up if it's not obvious).
 
-(As an aside I would suggest to cut the live cable (normally Brown in the EU/UK) and switch that one. I was always told that would be saver and is how a wall switch works.)
+(As an aside I would suggest to cut the live cable (normally Brown in the EU/UK) and switch that one. I was always told that would be safer and is how a wall switch works.)
 
 ## Configuring OctoPrint:
 

@@ -12,7 +12,7 @@ The old instructions can still be found [in the history of this page](https://gi
 
   * `xcode-select --install`
   * `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
-  * `sudo xcodebuild`
+  * `sudo xcodebuild` (This might not be necessary if you already accepted the XCode license in the past)
   * `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * `brew install python`
   * `pip install virtualenv`

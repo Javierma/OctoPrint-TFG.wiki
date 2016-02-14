@@ -97,7 +97,7 @@ Next, add to ~/.octoprint/config.yaml, in the system>actions section:
 
 **Hint:** You can also copy/paste the following string into the [YamlPatcher Plugin](http://plugins.octoprint.org/plugins/yamlpatcher/) for the same effect ([Screenshot for comparison](http://i.imgur.com/dt2Aib3.png)):
 
-    [["append", "system.actions", {"action": "printer on", "command": "gpio -g write 18 1", "name": "Turn on the printer"}], ["append", "system.actions", {"action": "printer off", "command": "gpio -g write 8 0", "name": "Turn off the printer", "confirm": "You are about to turn off the printer."}]]
+    [["append", "system.actions", {"action": "printer on", "command": "gpio -g write 18 1", "name": "Turn on the printer"}], ["append", "system.actions", {"action": "printer off", "command": "gpio -g write 18 0", "name": "Turn off the printer", "confirm": "You are about to turn off the printer."}]]
 
 ----
 

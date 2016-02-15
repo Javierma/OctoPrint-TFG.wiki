@@ -34,6 +34,7 @@ For the basic package you'll need Python 2.7 (should be installed by default) an
     git clone https://github.com/foosel/OctoPrint.git
     cd OctoPrint
     virtualenv venv
+    ./venv/bin/pip install pip --upgrade
     ./venv/bin/python setup.py install
     mkdir ~/.octoprint
 

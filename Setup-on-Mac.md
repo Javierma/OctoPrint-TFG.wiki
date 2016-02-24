@@ -9,6 +9,7 @@ The old instructions can still be found [in the history of this page](https://gi
 ----
 
 ## Preparation
+_must be performed with a user with Administrative priveleges_
 
   * `xcode-select --install`
   * `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`

@@ -154,3 +154,5 @@ If you want to use a different base URL, the configuration needs to reflect this
     </Location>
 
 **Note** SockJS will not be able to communicate via native websockets with this, but it will fall back gracefully on XHR-Streaming.
+
+**Note** If your Apache uses SSL, the Request Header X-SCHEME must be https

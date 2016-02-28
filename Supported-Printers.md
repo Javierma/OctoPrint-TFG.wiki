@@ -166,6 +166,8 @@ Tested and definitely do not work
 * Afinia H series: proprietary protocol and connection, nothing to be done, please complain to Afinia
 * Makerbot
   * Makerbot Gen 5: proprietary protocol, nothing to be done, please complain to Makerbot
+  * earlier versions: see the [GPX plugin](http://plugins.octoprint.org/plugins/gpx/)
+* Flashforge Dreamer / Dremel: proprietary protocol and connection, nothing to be done, please complain to Flashforge or Dremel
 
 Table
 -----

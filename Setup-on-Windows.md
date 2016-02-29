@@ -33,13 +33,18 @@ To install OctoPrint from source under Windows, you'll need to do the following:
    (venv) C:\Devel\OctoPrint\OctoPrint>
    ```
 
-----
+   ----
 
-*Note*: At this point it might be a good idea to make sure you have the most current version of pip installed in your venv, so better update that now:
+   **Note**: At this point it might be a good 
+   idea to make sure you have the most current
+   version of pip installed in your venv, so
+   better update that now:
 
-    pip install --upgrade pip
+   ```
+   pip install --upgrade pip
+   ```
 
-----
+   ----
 
 5. Perform a `python setup.py install` (or if you intend to make changes, `python setup.py develop`)
  

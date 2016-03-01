@@ -24,6 +24,7 @@ _must be performed with a user with Administrative priveleges_
   * `cd OctoPrint`
   * `virtualenv venv`
   * `source venv/bin/activate`
+  * `pip install -U pyobjc`
   * `pip install -U pyobjc-core`
   * `python setup.py install`
 

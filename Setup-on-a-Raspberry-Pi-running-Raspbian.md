@@ -139,7 +139,96 @@ Restart the OctoPrint server, _clear the cache on your browser_ and reload the O
 
 ***
 
-If you want to be able to start and stop mjpeg-streamer from within OctoPrint, check out the solution here: [Start and Stop MJPG-streamer #441](https://github.com/foosel/OctoPrint/issues/441) (scroll down to the end of the page)
+If you want to be able to start and stop mjpeg-streamer from within OctoPrint, put the following in /home/pi/scripts/webcam:
+
+    #!/bin/bash
+    # Start / stop streamer daemon
+
+    case "$1" in
+        start)
+            /home/pi/scripts/webcamDaemon >/dev/null 2>&1 &
+            echo "$0: started"
+            ;;
+        stop)
+            pkill -x webcamDaemon
+            pkill -x mjpg_streamer
+            echo "$0: stopped"
+            ;;
+        *)
+            echo "Usage: $0 {start|stop}" >&2
+            ;;
+    esac
+
+Put this in /home/pi/scripts/webcamDaemon:
+
+    #!/bin/bash
+
+    MJPGSTREAMER_HOME=/home/pi/mjpg-streamer/mjpg-streamer-experimental
+    MJPGSTREAMER_INPUT_USB="input_uvc.so"
+    MJPGSTREAMER_INPUT_RASPICAM="input_raspicam.so"
+
+    # init configuration
+    camera="auto"
+    camera_usb_options="-r 640x480 -f 10"
+    camera_raspi_options="-d 100"
+
+    if [ -e "/boot/octopi.txt" ]; then
+        source "/boot/octopi.txt"
+    fi
+
+    # runs MJPG Streamer, using the provided input plugin + configuration
+    function runMjpgStreamer {
+        input=$1
+        pushd $MJPGSTREAMER_HOME
+        echo Running ./mjpg_streamer -o "output_http.so -w ./www" -i "$input"
+        LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input"
+        popd
+    }
+
+    # starts up the RasPiCam
+    function startRaspi {
+        logger "Starting Raspberry Pi camera"
+        runMjpgStreamer "$MJPGSTREAMER_INPUT_RASPICAM $camera_raspi_options"
+    }
+
+    # starts up the USB webcam
+    function startUsb {
+        logger "Starting USB webcam"
+        runMjpgStreamer "$MJPGSTREAMER_INPUT_USB $camera_usb_options"
+    }
+
+    # we need this to prevent the later calls to vcgencmd from blocking
+    # I have no idea why, but that's how it is...
+    vcgencmd version
+
+    # echo configuration
+    echo camera: $camera
+    echo usb options: $camera_usb_options
+    echo raspi options: $camera_raspi_options
+
+    # keep mjpg streamer running if some camera is attached
+    while true; do
+        if [ -e "/dev/video0" ] && { [ "$camera" = "auto" ] || [ "$camera" = "usb" ] ; }; then
+            startUsb
+        elif [ "`vcgencmd get_camera`" = "supported=1 detected=1" ] && { [ "$camera" = "auto" ] || [ "$camera" = "raspi" ] ; }; then
+            startRaspi
+        fi
+
+        sleep 120
+    done
+
+If you want different camera options put them in /boot/octopi.txt.
+
+Then, in the system: section of /home/pi/.octoprint/config.yaml put the following:
+
+       - action: streamon
+         command: /home/pi/scripts/webcam start
+         confirm: false
+         name: Start video stream
+       - action: streamoff
+         command: /home/pi/scripts/webcam stop
+         confirm: false
+         name: Stop video stream
 
 ***
 

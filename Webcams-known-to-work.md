@@ -18,7 +18,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 |
  GEMBIRD (cheap chinese cam id via lsusb) | camera_usb_options="-f 15 -r 320x200 -y"| [Paco](http://github.com/JupaCreations) | 19-2-2016 do not change any other setting except for /boot/octopi.txt|
 | Hercules Twist webcam | | nwalkner | Tested on Raspberry Pi standard settings |
-| Logitech Quickcam E3500 | | [foosel](https://github.com/foosel) | Tested on Raspberry Pi |
+| Logitech Quickcam E3500 | "-r 320x240 -f 35" | [foosel](https://github.com/foosel) | Tested on Raspberry Pi |
 | Logitech Quickcam for Notebooks Pro (model V-UAR38) | | OneEyeLeft | Tested on Raspberry Pi |
 | Logitech Quickcam Pro 9000 on a Raspberry Pi | | [voxSchurman](http://github.com/voxSchurman) & [jbarberillo](http://github.com/jbarberillo) | default settings 640x480 pretty good.  First Video: http://youtu.be/32B-ezaCKe8 |
 | Logitech QuickCam Ultra Vision SE | | [fractalclockwork] (https://github.com/fractalclockwork) | Tested on Raspberry Pi |

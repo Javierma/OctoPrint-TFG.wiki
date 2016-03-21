@@ -48,6 +48,7 @@
 
     * [How do I have to configure the webcam URLs in OctoPrint so that everything will work?](#how-do-i-have-to-configure-the-webcam-urls-in-octoprint-so-that-everything-will-work)
     * [How can I update the OctoPrint installation on my OctoPi image?](#how-can-i-update-the-octoprint-installation-on-my-octopi-image)
+    * [How can I revert to an older version of the OctoPrint installation on my OctoPi image?](#how-can-i-revert-to-an-older-version-of-the-octoprint-installation-on-my-octopi-image)
     * [How can I switch the branch of the OctoPrint installation on my OctoPi image?](#how-can-i-switch-the-branch-of-the-octoprint-installation-on-my-octopi-image)
     * [I cannot update/switch branches, I get something about permissions](#i-cannot-updateswitch-branches-i-get-something-about-permissions)
     * [Why does OctoPi not load the WLAN?](#why-does-octopi-not-load-the-wlan)
@@ -424,6 +425,33 @@ Also take a look at the section [Updating OctoPrint](#updating-octoprint) of thi
     git remote set-url origin https://github.com/foosel/OctoPrint.git
 
 ----
+
+### How can I revert to an older version of the OctoPrint installation on my OctoPi image?
+
+You'll first need to ssh into your Pi or optionally connect it to an external keyboard and monitor and open a command line terminal.
+
+----
+
+**DO NOT USE SUDO FOR ANY `git` OR `python` COMMANDS HERE!** If you need `sudo` in order to update your OctoPi, you broke something on your OctoPi installation (probably by using `sudo` accidentally earlier) and you need to fix your permissions, not just blindly put `sudo` in front of commands until stuff works. 
+
+In order to fix your permissions, please do the following (yes, here `sudo` is used intentionally):
+
+    sudo chown -R pi.pi ~/oprint ~/OctoPrint
+    
+**DO NOT EDIT BELOW INSTRUCTIONS TO CONTAIN SUDO FOR ANYTHING BUT THE SERVER RESTART!**
+
+----
+
+1. `cd ~/OctoPrint`
+2. `source ~/oprint/bin/activate`
+3. `git reset --hard <target version>`
+4. `python setup.py clean`
+5. `python setup.py install`
+6. `sudo service octoprint restart`
+
+Replace `<target version>` above by the version you want to downgrade to, e.g. `1.2.9`.
+
+You'll want to click "Ignore" on the update notification. If you want to update to the current OctoPrint version at a later date again, you can do so via the Software Update plugin in the Settings dialog or [manually](#how-can-i-update-the-octoprint-installation-on-my-octopi-image).
 
 ### How can I switch the branch of the OctoPrint installation on my OctoPi image?
 

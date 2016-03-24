@@ -73,5 +73,5 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Use input_testpicture if you can't get the streamer to run with your webcam. If you are able to get two alternating jpg frames with the following arguments then the output is working correctly and your input_uvc settings may be incorrect.
 ` ./mjpg_streamer -i "./input_testpicture.so -r 640x480" -o "./output_http.so -p 8080"`
 
-(Added frankv: input_testpicture.so doesn't exist for me. Try this instead:
-`./mjpg_streamer -i "./input_file.so -f plugins/input_testpicture/pictures/ -e" -o "./output_http.so -p 8080"`)
+(Added frankv: input_testpicture.so doesn't exist for me. And it seems that http output now also requires a -w=./www parameter. Try this instead:
+`./mjpg_streamer -i "./input_file.so -f plugins/input_testpicture/pictures/ -e" -o "./output_http.so -w ./www -p 8080"`)

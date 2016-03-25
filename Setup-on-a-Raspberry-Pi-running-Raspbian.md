@@ -219,7 +219,7 @@ Put this in /home/pi/scripts/webcamDaemon:
 
 If you want different camera options put them in /boot/octopi.txt.
 
-Then, in the system: section of /home/pi/.octoprint/config.yaml put the following:
+Then, in the system: actions: section of /home/pi/.octoprint/config.yaml put the following:
 
        - action: streamon
          command: /home/pi/scripts/webcam start

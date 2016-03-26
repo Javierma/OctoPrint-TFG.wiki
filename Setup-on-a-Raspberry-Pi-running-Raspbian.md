@@ -181,7 +181,7 @@ Put this in /home/pi/scripts/webcamDaemon:
         input=$1
         pushd $MJPGSTREAMER_HOME
         echo Running ./mjpg_streamer -o "output_http.so -w ./www" -i "$input"
-        LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input"
+        LD_LIBRARY_PATH=. $MJPGSTREAMER_HOME
         popd
     }
 

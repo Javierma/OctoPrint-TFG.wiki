@@ -12,6 +12,8 @@ Tested and works
   * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200.
 * Ultimaker2
   * tested by [ram00n](http://www.89grad.ch/wir/team/), OctoPi, default firmware (Marlin?) with baudrate of 250000 and [RaspiCam](http://www.raspberrypi.org/camera) (Januar 12, 2014)
+* Mondrian and Foldarap with marlin Software and Minitronics 
+ * tested by urruck, Raspberry Pi 2, Marlin firmware with baudrate auto. Windows, Ubuntu, all works Fine with Raspicam
 * Prusa i2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
   * tested by [Majkl](https://github.com/majklovec), Raspberry Pi under Raspbian, Marlin firmware on Gen7 with baudrate of 230400 & 250000

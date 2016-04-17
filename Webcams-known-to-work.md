@@ -61,6 +61,11 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
   * Try omitting the framerate parameter `-f ...` if USB device 1e4e:0110 doesn't seem to work with these settings - [tkoester](https://github.com/tkoester)
 
 * Inexpensive webcam with a clamp and 6 LED lights around the lens (recognized as Z-Star Microelectronics Corp. ZC0301 Webcam by `lsusb`), works. Simply add the line `camera_usb_options="-r 640x480 -f 30"` to `/boot/octopi.txt`
+
+*![Gsou Webcam](http://www.dhresource.com/albu_201686569_00-1.0x0/gsou-t21-pc-webcam-built-in-microphone-pc.jpg)
+Similar to the inexpensive webcam above.  Recognizes as 0ac8:3420 Z-Star Microelectronics Corp. Venus USB2.0 Camera
+Had to add the '"camera_usb_options="-r 640x480 -f 30 -y"' to the config file here: /boot/octopi.txt
+
 * The Raspberry Pi Camera 
 
 ## Playstation Eye

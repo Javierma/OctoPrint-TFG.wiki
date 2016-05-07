@@ -38,7 +38,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Microsoft Lifecam Cinema | | [foosel](https://github.com/foosel) | sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270 |
 | Microsoft LifeCam Cinema | `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "output_http.so -p 8080"` | [chron0](https://github.com/chron0) | Tested on CubieBoard2 1280x720 @ 10-15fps |
 | Microsoft Lifecam HD-3000 | `./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "./output_http.so -p 8080"` | Wade Hovind | (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work)  tested by [neurohide] and restart the Rpi.
-| Microsoft Lifecam Show | `./mjpeg_streamer -i "input_uvc.so -r 800x600 -f 40" -o "output_http.se -p 8080" | [gregington](http://github.com/gregington) |Tested on Raspberry Pi 3 |
+| Microsoft Lifecam Show | `./mjpeg_streamer -i "input_uvc.so -r 800x600 -f 40" -o "output_http.se -p 8080"` | [gregington](http://github.com/gregington) |Tested on Raspberry Pi 3 |
 | Microsoft Lifecam VX-3000 | `"$MJPEG_STREAMER_HOME/input_uvc.so -r VGA -f 10" -o "$MJPEG_STREAMER_HOME/output_http.so" &` | [cjmarzano](https://github.com/cjmarzano) | | @cjmarzano, please share your settings. VX-3000 does not work by default for me. [I-AM-EXFOLIATING] (https://github.com/I-AM-EXFOLIATING) (use  to start) |
 | Microsoft Lifecam VX-5000 ||| Tested on RasPi2 - Needed to remove -f parameter to get it working. |
 | Mobius ActionCam 0603:1002| | [gweber] (https://github.com/gweber) | Just add the USB ID in /boot/octopi.txt additional_brokenfps_usb_devices=("046d:082b" "0603:1002"), and remove -f in camera_usb_options="-r 640x480 " |

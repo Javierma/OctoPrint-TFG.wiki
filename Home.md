@@ -40,8 +40,9 @@ Addons
 * [OctoDroid](https://play.google.com/store/apps/details?id=de.moritz_zander.android.octoapp&hl=en) by Moritz Zander: An Android application remote control to monitor/control OctoPrint instances
 * [OctoDroid](https://play.google.com/store/apps/details?id=com.mariogrip.octoprint) by [Marius Gripsgard](https://github.com/mariogrip): An Opensource Android application remote control to monitor/control OctoPrint instances. [Source code](https://github.com/mariogrip/octodroid)
 * [Project LawnFig](https://github.com/quillford/LawnFig/tree/master/OctoPrint): Control your OctoPrint connected printer(s) with a joystick (tested with an Xbox controller)
-* [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura to your OctoPrint server with this plugin
-* [Print from Cura](https://github.com/scotthraban/octoprint-printer-connection-plugin-for-cura): Another plugin that allows you to print directly to an OctoPrint server from Cura
+* [OctoprintUpload](https://github.com/ad1217/OctoprintUpload): Plugin for new version of Cura for uploading gcode
+* [OctoUpload](https://github.com/quillford/OctoUpload): Automatically upload gcode from Cura (<=15.04) to your OctoPrint server with this plugin
+* [Print from Cura](https://github.com/scotthraban/octoprint-printer-connection-plugin-for-cura): Another plugin that allows you to print directly to an OctoPrint server from Cura (<=15.04)
 * [OctoControl](https://github.com/quillford/OctoControl): iOS app for OctoPrint
 * [PrinterView](https://github.com/quillford/PrinterView): a simple web app for viewing the status of multiple OctoPrint instances. Also works well on mobile.
 * [OctoControl (Pebble)](https://github.com/quillford/OctoControl-Pebble): A Pebble smartwatch app for controlling your printer

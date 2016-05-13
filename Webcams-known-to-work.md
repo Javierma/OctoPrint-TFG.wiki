@@ -76,7 +76,7 @@ Had to add the '"camera_usb_options="-r 640x480 -f 30 -y"' to the config file he
 `reboot`
 * NOTE:  (Added by triestelaporte) - For PS3 Playstation Eye I used camera_usb_options="-y -q 75 -f 1", nothing else seemed to work.  The -y made the big difference.
 
-Confirm settings with PS/3 eye and Pi 3. (- gzcwnk 13-05-16)
+* NOTE: Confirm settings with PS/3 eye and Pi 3. (- gzcwnk 13-05-16)
 
 # Troubleshooting
 * Use input_testpicture if you can't get the streamer to run with your webcam. If you are able to get two alternating jpg frames with the following arguments then the output is working correctly and your input_uvc settings may be incorrect.

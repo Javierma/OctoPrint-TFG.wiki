@@ -18,7 +18,8 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 |
  GEMBIRD (cheap chinese cam id via lsusb) |  camera_usb_options="-f 15 -r 320x200 -y" | [Paco](http://github.com/JupaCreations) | 19-2-2016 do not change any other setting except for /boot/octopi.txt|
 |
- GEMBIRD (cheap chinese cam id via lsusb) |camera_usb_options="-y -r 640x480 -f 15"| [gzcwnk]| 13-may-2016 do not change any other setting except for /boot/octopi.txt|
+ GEMBIRD (cheap chinese cam id via lsusb) |camera_usb_options="-y -r 640x480 -f 15"  $6USD
+http://www.aliexpress.com/item/Newest-12MP-Pixels-3-LED-HD-USB-Webcam-Camera-Web-Cam-Digital-Video-Webcamera-with-Microphone/32615701842.html | [gzcwnk]| 13-may-2016 do not change any other setting except for /boot/octopi.txt|
 | Hercules Twist webcam | | nwalkner | Tested on Raspberry Pi standard settings |
 | Kodak S101 Webcam (Jeilin Technology Corp)| "./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -y f 15 -r 320x240" -o "./output_http.so -n -w /usr/local/www"."|[morriscode](https://github.com/morriscode)| Tested on Raspberry Pi|
 | Logitech Quickcam E3500 | "-r 320x240 -f 35" | [foosel](https://github.com/foosel) | Tested on Raspberry Pi |

@@ -16,7 +16,9 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 | Digitech 720p (Jaycar QC3203) | `./mjpg_streamer -i "./input_uvc.so -y -d /dev/video0 -f 30 -r 640x480" -o "./output_http.so -w ./www"` | [Flirtle](https://github.com/Flirtle) | needed to disable webcamd and autorun script to get working. |
  GEMBIRD (cheap chinese cam id via lsusb) | `./mjpg_streamer -i "./input_uvc.so -f 15 -r 320x200 -y" -o "./output_http.so -w ./www"` | [Carsten3P](http://github.com/Carsten3P) | change /scripts/webcamdaemon to `camera_usb_options="-r 640x480 -f 15"` and `LD_LIBRARY_PATH=. ./mjpg_streamer -o "output_http.so -w ./www" -i "$input -y"`|
 |
- GEMBIRD (cheap chinese cam id via lsusb) | camera_usb_options="-f 15 -r 320x200 -y"| [Paco](http://github.com/JupaCreations) | 19-2-2016 do not change any other setting except for /boot/octopi.txt|
+ GEMBIRD (cheap chinese cam id via lsusb) |  camera_usb_options="-f 15 -r 320x200 -y" | [Paco](http://github.com/JupaCreations) | 19-2-2016 do not change any other setting except for /boot/octopi.txt|
+|
+ GEMBIRD (cheap chinese cam id via lsusb) |camera_usb_options="-y -r 640x480 -f 15"| [gzcwnk]| 13-may-2016 do not change any other setting except for /boot/octopi.txt|
 | Hercules Twist webcam | | nwalkner | Tested on Raspberry Pi standard settings |
 | Kodak S101 Webcam (Jeilin Technology Corp)| "./mjpg_streamer -i "./input_uvc.so -d /dev/video0 -y f 15 -r 320x240" -o "./output_http.so -n -w /usr/local/www"."|[morriscode](https://github.com/morriscode)| Tested on Raspberry Pi|
 | Logitech Quickcam E3500 | "-r 320x240 -f 35" | [foosel](https://github.com/foosel) | Tested on Raspberry Pi |

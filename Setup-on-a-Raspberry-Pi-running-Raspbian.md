@@ -220,7 +220,7 @@ Put this in /home/pi/scripts/webcamDaemon:
 
 Make sure both files are executable:
 
-    chmod +x /home/pi/script/webcam
+    chmod +x /home/pi/scripts/webcam
     chmod +x /home/pi/scripts/webcamDaemon
 
 If you want different camera options put them in /boot/octopi.txt.

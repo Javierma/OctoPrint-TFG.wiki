@@ -170,7 +170,7 @@ Put this in /home/pi/scripts/webcamDaemon:
     # init configuration
     camera="auto"
     camera_usb_options="-r 640x480 -f 10"
-    camera_raspi_options="-d 100"
+    camera_raspi_options="-fps 10"
 
     if [ -e "/boot/octopi.txt" ]; then
         source "/boot/octopi.txt"
@@ -218,18 +218,25 @@ Put this in /home/pi/scripts/webcamDaemon:
         sleep 120
     done
 
+Make sure both files are executable:
+
+    chmod +x /home/pi/script/webcam
+    chmod +x /home/pi/scripts/webcamDaemon
+
 If you want different camera options put them in /boot/octopi.txt.
 
 Then, in the system: actions: section of /home/pi/.octoprint/config.yaml put the following:
 
-       - action: streamon
-         command: /home/pi/scripts/webcam start
-         confirm: false
-         name: Start video stream
-       - action: streamoff
-         command: /home/pi/scripts/webcam stop
-         confirm: false
-         name: Stop video stream
+``` yaml
+   - action: streamon
+     command: /home/pi/scripts/webcam start
+     confirm: false
+     name: Start video stream
+   - action: streamoff
+     command: /home/pi/scripts/webcam stop
+     confirm: false
+     name: Stop video stream
+```
 
 ***
 

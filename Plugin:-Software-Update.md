@@ -196,7 +196,7 @@ def get_update_information(*args, **kwargs):
             user="someUser",
             repo="OctoPrint-UpdatePluginDemo",
 
-            pip="https://github.com/someUser/OctoPrint-UpdatePluginDemo/archive/{target}.zip"
+            pip="https://github.com/someUser/OctoPrint-UpdatePluginDemo/archive/{target_version}.zip"
         )
     )
 

@@ -54,6 +54,7 @@
     * [Why does OctoPi not load the WLAN?](#why-does-octopi-not-load-the-wlan)
     * [How can I change the webcam resolution on OctoPi?](#how-can-i-change-the-webcam-resolution-on-octopi)
     * [I can't reach my OctoPi under octopi.local under Windows, why?](#i-cant-reach-my-octopi-under-octopilocal-under-windows-why)
+    * [I need to change the port OctoPrint is listening on because I want to do a port forward and that port is already used in my router!](#i-need-to-change-the-port-octoprint-is-listening-on-because-i-want-to-do-a-port-forward-and-that-port-is-already-used-in-my-router)
 
 ----
 
@@ -570,3 +571,20 @@ You'll have to download the [Bonjour Print Services for Windows](http://support.
 **Note:** This will only work if you home LAN is not set up to use ``.local`` as it's own LAN specific top level domain. This should usually not be the case, but if it is and you can't get your home LAN setup differently (e.g. by switching to ``.lan``) you'll need to access your OctoPi instance by its IP address, sorry.
 
 ----
+
+### I need to change the port OctoPrint is listening on because I want to do a port forward and that port is already used in my router!
+
+A proper router should actually allow you to create a port forward that forwards to your internal host "hostA" and port "x" from external port "y": route:y->hostA:x. So something like router:8080->octoprint:80 should be possible. Same goes for a scenario where you do something like router:8080->octopi1:80, router:8081->octopi2:80, etc.
+
+These are standard network administration tasks your router should allow you to do. If it doesn't, it doesn't justify being called a router and you should complain to the manufacturer. OctoPrint is not a replacement for a proper network infrastructure.
+
+That being said: Using OctoPi you are accessing OctoPrint on port 80 or 443 through haproxy, so you need to change the port number of that instead of the port number OctoPrint itself is listening on (which is port 5000 on localhost only). You'll need to edit `/etc/haproxy/haproxy.cfg` for that. There are lines that look like this:
+
+```
+frontend public
+        bind *:80
+        bind 0.0.0.0:443 ssl crt /etc/ssl/snakeoil.pem
+```
+
+You'll need to change the 80 in `bind *:80` if you want to change the http port, and the 443 in `bind 0.0.0.0:443 ssl crt /etc/ssl/snakeoil.pem` if you want to change the https port. After a reboot, haproxy should then listen on the new port. Note that that means it will ONLY listen on those ports - you'll need to provide the new port when accessing your OctoPi instance from inside of your network now!
+

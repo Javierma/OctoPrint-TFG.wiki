@@ -73,7 +73,7 @@ plugins:
         type: github_release
         user: someUser
         repo: OctoPrint-SomePlugin
-        pip: 'https://github.com/someUser/OctoPrint-SomePlugin/archive/{target}.zip' 
+        pip: 'https://github.com/someUser/OctoPrint-SomePlugin/archive/{target_version}.zip' 
 ```
 
 The same, but tracking all commits pushed to branch `devel` (thus allowing "bleeding edge" updates):
@@ -87,7 +87,7 @@ plugins:
         user: someUser
         repo: OctoPrint-SomePlugin
         branch: devel
-        pip: 'https://github.com/someUser/OctoPrint-SomePlugin/archive/{target}.zip' 
+        pip: 'https://github.com/someUser/OctoPrint-SomePlugin/archive/{target_version}.zip' 
 ```
 
 Example for a setup that allows "bleeding edge" updates of OctoPrint under OctoPi (the `update_script` gets configured correctly automatically by the plugin itself):

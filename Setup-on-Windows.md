@@ -22,7 +22,7 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 
 3. Acquire OctoPrint's source, either by cloning the Git respository at `https://github.com/foosel/OctoPrint.git` (you can use e.g. [TortoiseGit](https://code.google.com/p/tortoisegit/), [Git for Windows](http://msysgit.github.io/) or [Github for Windows](http://windows.github.com/)) or by downloading the current tarball of either the [`master`](https://github.com/foosel/OctoPrint/archive/master.zip) (for the stable version) or the [`development`](https://github.com/foosel/OctoPrint/archive/devel.zip) branch (for a less stable version including the most recent features being developed). If you are unsure, choose `master`.
 
-4. On a command prompt (and) change into OctoPrint's source folder and create a new `virtualenv`: `virtualenv venv`. Activate it: `venv\Scripts\activate.bat`.
+4. On a command prompt (to get one, hit Win+R and type in `cmd`) change into OctoPrint's source folder and create a new `virtualenv`: `virtualenv venv`. Activate it: `venv\Scripts\activate.bat`.
 
    ```
    C:\Devel\OctoPrint\OctoPrint>virtualenv venv

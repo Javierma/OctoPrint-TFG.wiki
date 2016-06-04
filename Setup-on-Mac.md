@@ -11,9 +11,10 @@ Edited 2016-06-05 by @gruvin. Corrections welcomed!
 ----
 
 ## Preparation
-_Must be performed with a user with Administrative privileges._
 
-_ Requires the latest version of Xcode suitable for your OS X. For example. OS X 10.11 (El Capitan) requires Xcode 7. Specifically, this is to ensure that locally compiled components of Python libraries (such as `pyobjc`) can be installed successfully._
+  * _Must be performed with a user with Administrative privileges._
+
+  * _Requires the latest version of Xcode suitable for your OS X. For example. OS X 10.11 (El Capitan) requires Xcode 7. Specifically, this is to ensure that locally compiled components of Python libraries (such as `pyobjc`) can be installed successfully._
 
 ### Install Xcode's Command Line Tools 
 

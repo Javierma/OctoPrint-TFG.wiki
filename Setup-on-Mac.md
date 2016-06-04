@@ -2,11 +2,9 @@
 
 ----
 
-**Note**: These installation instructions are based on the steps I (@foosel) took in order to get OctoPrint up and running on a MacMini running OS X 10.9.5. I'm an absolute beginner when it comes to Macs (I'm at home on Linux and Windows), so please improve on these instructions where necessary - this is a wiki anyone with a Github account can edit, so please, contribute!
+**Note**: These installation instructions are based on the steps I (@foosel) took in order to get OctoPrint up and running on a MacMini running OS X 10.9.5. I'm an absolute beginner when it comes to Macs (I'm at home on Linux and Windows), so please improve these instructions where necessary - this is a wiki anyone with a Github account can edit, so please, contribute!
 
 The old instructions can still be found [in the history of this page](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac/382a8c16fea6823c3a2ce61dba5b5c7c70833690) but were very much outdated by now.
-
-Updated 2016-06-05 by @gruvin. Corrections welcomed!
 
 ----
 
@@ -27,14 +25,14 @@ Updated 2016-06-05 by @gruvin. Corrections welcomed!
 
 ### Install [Homebrew](http://brew.sh/) and use it to install Python
 
-A version of Python comes pre-packaged as part of OS X. However, it's best to run with a more actively maintained, up to date and community supported version. OctoPrint employs Python 2.7, the default version installed by Homebrew, as follows:
+A version of Python is already installed within OS X. However, it's best to run with a more actively maintained, up to date and community supported version. OctoPrint employs Python 2.7, the default version installed by Homebrew, as follows:
 
   * `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * `brew install python`
 
 ### Install virtualenv
 
-We utilise [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Python environment for OctoPrint development. This prevents other, global Python libraries or updates from breaking OctoPrint. While not strictly required, `virtualenv` can save us from headaches, down the road. See the [virtualdev docs](https://virtualenv.pypa.io/) for more detail.
+We utilize [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Python environment for OctoPrint development. This prevents other, global Python libraries or updates from breaking OctoPrint. While not strictly required, `virtualenv` can save us from headaches, down the road. See the [virtualdev docs](https://virtualenv.pypa.io/) for more detail.
 
   * `pip install virtualenv`
 
@@ -49,10 +47,14 @@ We utilise [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Pyt
 
 ## Running OctoPrint
 
-  * `cd OctoPrint` – the foloder created from the above, `git clone`
+  * `cd OctoPrint` – the folder created from the above, `git clone`
   * `source venv/bin/activate`
   * `octoprint`
 
 or
 
   * `path/to/OctoPrint/venv/bin/octoprint`
+
+-----
+
+Updated 2016-06-05 by @gruvin. Corrections welcomed!

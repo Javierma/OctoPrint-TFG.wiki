@@ -32,9 +32,9 @@ A version of Python comes pre-packaged as part of OS X. However, it's best to ru
   * `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * `brew install python`
 
-### Install `virtualenv`
+### Install virtualenv
 
-We utilise [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Python environment. This prevents other, global Python libraries or updates from breaking OctoPrint. While not strictly required, `virtualenv` can save us from headaches, down the road. See the [virtualdev docs](https://virtualenv.pypa.io/) for more detail.
+We utilise [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Python environment for OctoPrint development. This prevents other, global Python libraries or updates from breaking OctoPrint. While not strictly required, `virtualenv` can save us from headaches, down the road. See the [virtualdev docs](https://virtualenv.pypa.io/) for more detail.
 
   * `pip install virtualenv`
 

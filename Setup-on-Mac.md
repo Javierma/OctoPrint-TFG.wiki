@@ -9,32 +9,47 @@ The old instructions can still be found [in the history of this page](https://gi
 ----
 
 ## Preparation
-_must be performed with a user with Administrative priveleges_
+_Must be performed with a user with Administrative privileges._
 
-  * `xcode-select --install`
-  * `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
-  * `sudo xcodebuild` (This might not be necessary if you already accepted the XCode license in the past)
+_ Requires the latest version of Xcode suitable for your OS X. For example. OS X 10.11 (El Capitan) requires Xcode 7. Specifically, this is to ensure that locally compiled components of Python libraries (such as `pyobjc`) can be installed successfully._
+
+### Install Xcode's Command Line Tools 
+
+  * `xcode-select --install` – this may ask you to accept the Xcode user license.
+  * It doesn't hurt to also run `sudo xcodebuild`, to be sure the license acceptance process completed.
+
+  * If you have more than one version of Xcode installed (unlikely -- you will know if you do) then ...
+
+    `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
+
+### Install [Homebrew](http://brew.sh/) and use it to install Python
+
+A version of Python comes pre-packaged as part of OS X. However, it's best to run with a more actively maintained, up to date and community supported version. OctoPrint employs Python 2.7, the version installed by Homebrew, as follows:
+
   * `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * `brew install python`
+
+### Install `virtualenv`
+
+We utilise [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Python environment. This prevents other, global Python libraries or updates from breaking OctoPrint. While not strictly required, `virtualenv` can save us from headaches, down the road. See the [virtualdev docs](https://virtualenv.pypa.io/) for more detail.
+
   * `pip install virtualenv`
 
-## Installation
+## OctoPrint Installation
 
   * `git clone https://github.com/foosel/OctoPrint.git`
   * `cd OctoPrint`
   * `virtualenv venv`
-  * `source venv/bin/activate`
+  * `source venv/bin/activate` (assumes you're using the default BASH shell. `active.csh` is also available.)
   * `pip install -U pyobjc`
-  * `pip install -U pyobjc-core`
   * `python setup.py install`
 
-## Running
+## Running OctoPrint
 
-From your OctoPrint checkout folder:
-
+  * `cd OctoPrint` – the foloder created from the above, `git clone`
   * `source venv/bin/activate`
   * `octoprint`
 
 or
 
-    path/to/OctoPrint/venv/bin/octoprint
+  * `path/to/OctoPrint/venv/bin/octoprint`

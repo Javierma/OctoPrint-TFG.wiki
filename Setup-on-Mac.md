@@ -27,7 +27,7 @@ Edited 2016-06-05 by @gruvin. Corrections welcomed!
 
 ### Install [Homebrew](http://brew.sh/) and use it to install Python
 
-A version of Python comes pre-packaged as part of OS X. However, it's best to run with a more actively maintained, up to date and community supported version. OctoPrint employs Python 2.7, the version installed by Homebrew, as follows:
+A version of Python comes pre-packaged as part of OS X. However, it's best to run with a more actively maintained, up to date and community supported version. OctoPrint employs Python 2.7, the default version installed by Homebrew, as follows:
 
   * `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * `brew install python`

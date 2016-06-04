@@ -6,6 +6,8 @@
 
 The old instructions can still be found [in the history of this page](https://github.com/foosel/OctoPrint/wiki/Setup-on-Mac/382a8c16fea6823c3a2ce61dba5b5c7c70833690) but were very much outdated by now.
 
+Edited 2016-06-05 by @gruvin. Corrections welcomed!
+
 ----
 
 ## Preparation

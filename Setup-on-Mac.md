@@ -38,7 +38,7 @@ We utilise [virtualenv](https://virtualenv.pypa.io/) to maintain an isolated Pyt
 
   * `pip install virtualenv`
 
-## OctoPrint Installation
+## Installing OctoPrint
 
   * `git clone https://github.com/foosel/OctoPrint.git`
   * `cd OctoPrint`

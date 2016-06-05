@@ -18,11 +18,17 @@ To install OctoPrint from source under Windows, you'll need to do the following:
    Successfully installed virtualenv-13.1.2
    ```
 
-   If you get a message about `pip` not having been found, your `PATH` hasn't yet been updated to include. Do it manually for now: `C:\Users\Gina>PATH=%PATH%;C:\Python27\Scripts`.
+   If you get a message about `pip` not having been found, your `PATH` hasn't yet been updated to include. Do it manually for now on the active prompt by redefining `PATH`:
 
-3. Acquire OctoPrint's source, either by cloning the Git respository at `https://github.com/foosel/OctoPrint.git` (you can use e.g. [TortoiseGit](https://code.google.com/p/tortoisegit/), [Git for Windows](http://msysgit.github.io/) or [Github for Windows](http://windows.github.com/)) or by downloading the current tarball of either the [`master`](https://github.com/foosel/OctoPrint/archive/master.zip) (for the stable version) or the [`development`](https://github.com/foosel/OctoPrint/archive/devel.zip) branch (for a less stable version including the most recent features being developed). If you are unsure, choose `master`.
+   ```
+   C:\Users\Gina>PATH=%PATH%;C:\Python27\Scripts
+   ```
 
-4. On a command prompt (to get one, hit Win+R and type in `cmd`) change into OctoPrint's source folder and create a new `virtualenv`: `virtualenv venv`. Activate it: `venv\Scripts\activate.bat`.
+   Do not close the window with the prompt, keep it open!
+
+3. Acquire OctoPrint's source, either by cloning the Git respository at `https://github.com/foosel/OctoPrint.git` (you can use e.g. [TortoiseGit](https://code.google.com/p/tortoisegit/), [Git for Windows](http://msysgit.github.io/) or [Github for Windows](http://windows.github.com/)) to a directory in your disk or by downloading the current tarball of either the [`master`](https://github.com/foosel/OctoPrint/archive/master.zip) (for the stable version) or the [`development`](https://github.com/foosel/OctoPrint/archive/devel.zip) branch (for a less stable version including the most recent features being developed) and unpacking it to a directory on your disk. If you are unsure, choose `master`.
+
+4. On the command prompt change into OctoPrint's source folder you just created (here that is located at `C:\Devel\OctoPrint\OctoPrint`) and create a new `virtualenv`: `virtualenv venv`. Activate it: `venv\Scripts\activate.bat`.
 
    ```
    C:\Devel\OctoPrint\OctoPrint>virtualenv venv

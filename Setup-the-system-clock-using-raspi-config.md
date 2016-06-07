@@ -10,7 +10,7 @@ If running OctoPrint in a Raspberry Pi, it is required to set up the system cloc
 
 3. Select your geographic area (i.e. Europe) and press 'Ok'
 
-![Screenshot](http://i.imgur.com/INsOZ5U.png)
+![Screenshot](http://i.imgur.com/INsOZ5U.png?2)
 
 4. Select the time zone (i.e. Madrid) and press 'Ok'
 
@@ -18,6 +18,6 @@ If running OctoPrint in a Raspberry Pi, it is required to set up the system cloc
 
 5. Select finish. If the configuration is correct, you will see that local time has changed and is the current date and time.
 
-![Screenshot](http://imgur.com/2AkVYQd.png)
+![Screenshot](http://imgur.com/2AkVYQd.png?1)
 
 ![Screenshot](http://imgur.com/ZmZFDOf.png)

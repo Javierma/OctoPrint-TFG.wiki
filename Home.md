@@ -29,6 +29,8 @@ Assorted Guides
 * [Cura integration: adding Cura as a slicing engine to OctoPrint] (https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
 * [Reverse proxy configuration examples] (https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples)
 * [Translating OctoPrint](https://github.com/foosel/OctoPrint/wiki/Translating-OctoPrint)
+* [Set up the system clock using raspi-config](https://github.com/Javierma/OctoPrint-TFG/wiki/Setup-the-system-clock-using-raspi-config)
+* [Set up the system clock using a Real Time Clock](https://github.com/Javierma/OctoPrint-TFG/wiki/Set-up-the-system-clock-using-a-Real-Time-Clock-(RTC))
 
 Addons
 ------

@@ -4,7 +4,7 @@ For the cases when an Internet connection is not available, it is possible to se
 
  a. Execute the command ‘sudo raspi-config’. In the menu, select the option 9 ‘Advanced Options’:
 
-![Screenshot](http://imgur.com/MgZgRvB.png?1)
+![Screenshot](http://i.imgur.com/5wC9315.png?1)
 
  b. In the options menu, select the option ‘A7 I2C’:
 
@@ -49,7 +49,7 @@ For the cases when an Internet connection is not available, it is possible to se
 ```
  ls /dev/i2c*
 ```
-![Screenshot](http://imgur.com/zxfXycn.png?1)
+![Screenshot](http://i.imgur.com/zFQdzZ4.png?1)
 
 4. Next, execute the command ‘sudo modprobe rtc-ds1307’ (the parameter included will vary depending on the model).
 
@@ -63,7 +63,7 @@ For the cases when an Internet connection is not available, it is possible to se
  sudo nano /etc/modules
 ```
 
-![Screenshot](http://imgur.com/mQByxra.png?1)
+![Screenshot](http://i.imgur.com/rLDQQsS.png?1)
 
 6. With the file saved, edit the file rc.local file by executing the command ‘sudo nano /etc/rc.local’, adding the three lines avobe ‘exit 0’ that adds the i2c device and gets the hardware date during the boot process. If the RTC used is not the same as in the example, it is possible for the device address (0x68 in this case) to be different.
 
@@ -71,4 +71,4 @@ For the cases when an Internet connection is not available, it is possible to se
  sudo nano /etc/rc.local
 ```
 
-![Screenshot](http://imgur.com/IdomwHy.png?1)
+![Screenshot](http://i.imgur.com/YcqKNCK.png?1)
